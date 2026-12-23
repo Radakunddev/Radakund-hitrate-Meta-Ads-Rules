@@ -14,7 +14,7 @@ import openai from "./logos/openai.svg";
 
 /** The logo for a model, found by its name in any text. */
 const LOGOS: [name: string, logo: string][] = [
-  ["Claude", claude], ["SOUL 2", higgsfield], ["GPT Image", openai], ["Nano Banana", nanobanana], ["Omni Flash", gemini],
+  ["Claude", claude], ["SOUL 2", higgsfield], ["GPT Image", openai], ["Nano Banana", nanobanana], ["Omni Flash", gemini], ["Veo", gemini],
   ["Happy Wan", alibaba], ["Seedance", bytedance], ["Kling", kling], ["ElevenLabs", elevenlabs], ["Resolve", davinci], ["After Effects", adobe], ["code", code],
 ];
 export const logosIn = (text: string) => LOGOS.filter(([name]) => text.includes(name));

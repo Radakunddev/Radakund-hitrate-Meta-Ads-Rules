@@ -220,9 +220,9 @@ the target and the true peak is at or under the limit (the pipeline aims at −1
 the changed part, and run verify on all of them again. Keep the verify report next to the exports.
 
 ### Copies and checksums
-- Keep one combined folder with the newest export of every video, next to the per-item folders. Old versions go
-  only into versioned subfolders, never into the combined folder.
-- On every re-export, replace the file in every place it lives, backup disk included, and check each copy by MD5.
+- Keep one combined folder with the newest export of every video. The concept folders only link to it, and old
+  versions go into the concept's `old/` folder ([output folders](/rules/output-folders)).
+- On every re-export, replace the file there and on the backup disk, and check the backup by MD5.
   Matching checksums are the pass.
 - Before changing a build for a fix, keep a copy of the build as delivered, so the delivered version can be rebuilt.
 

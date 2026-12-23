@@ -21,8 +21,9 @@ SET UP THE FOLDERS
 7. Make one project folder, outside the playbook:
    brand.md: facts, offer, banned words, logo, fonts. Everyone reads it, only you change it.
    status.md: one line for each concept: step, waiting for, credits spent. Only you change it.
-   concept-1/, concept-2/ …: script.md, state.json, sheets/, frames/, clips/, voice/, edit/, export/
-   latest/: the newest export of every video, in one place.
+   concept-1/, concept-2/ …: script.md, state.json, sheets/, frames/, clips/, voice/, edit/, export/, old/
+   all-exports/: the newest version of every finished video, in one list.
+   Each video is stored once, in all-exports/. A concept's export/ holds only links to it. How: content/rules/output-folders.md.
 8. Estimate the cost of each concept: pictures, clips, voices and room for retakes. Give me the total and wait for my yes.
 
 RUN THEM SIDE BY SIDE
@@ -36,7 +37,7 @@ RUN THEM SIDE BY SIDE
 14. Send what failed back to its concept agent. After two failed rounds on the same fault, stop and show me.
 
 DELIVER
-15. Copy the checked files to latest/. Report for each concept: the files, what was checked with the numbers, what is still open, credits spent against the plan.
+15. Move the checked files from edit/ to all-exports/, the version they replace to the concept's old/, and put a link in the concept's export/. Never copy. Report for each concept: the files, what was checked with the numbers, what is still open, credits spent against the plan.
 16. When my notes come, use content/agents/notes.md.
 
 ALWAYS STOP AND ASK BEFORE: spending more than I approved, posting or sending anything, using a real person's face or voice, or making a claim that is not in brand.md.

@@ -51,6 +51,8 @@ export const TIPS = PRO_TIPS!.body.split(/^### /m).slice(1).map((part) => ({
   text: part.slice(part.indexOf("\n")).replace(FENCE, "").trim(),
   prompt: FENCE.exec(part)?.[1],
 }));
+/** The project's folders, drawn once in the rules and shown on the Agents page. */
+export const FOLDERS = /^```text\n([\s\S]*?)\n```$/m.exec(RULES.find(({ id }) => id === "output-folders")!.body)![1]!;
 export type Step = { name: string; model: string; from: string; result: string; text: string; prompt: string };
 export const steps = (doc: Doc): Step[] =>
   doc.body.split(/^## /m).slice(1).map((part) => {

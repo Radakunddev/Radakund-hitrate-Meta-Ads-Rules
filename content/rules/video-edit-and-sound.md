@@ -301,11 +301,11 @@ Claude can't hear. No sound, track or ambience is picked because its file name l
 - Delivery file: 1080×1920, 24 fps, H.264 (CRF about 14, slow preset, max rate 20 Mbit/s), yuv420p, tagged BT.709, AAC 320 kbit/s at 48 kHz, `faststart` for web playback.
 - A smaller preview (540×960) is fine for review, never for delivery.
 - One name pattern for every file, version included, for example `<Batch> Concept<N>.<hook> <Brand>.mp4`. The same name in every folder.
-- Folders per batch: one folder per concept with its newest exports; older versions in `_vN_<what changed>` subfolders inside it.
+- Folders per batch: one folder per concept with its sources and links to its newest exports; older versions in its `old/` folder. The whole layout: [output folders](/rules/output-folders).
 - **One combined latest-export folder per batch**, flat, holding the newest export of every video. Why: the person in charge looks for the finished videos in one place, not in concept folders and their old-version subfolders.
-  - When a video is exported or re-exported, replace its file in the combined folder too.
+  - This is the only real copy. When a video is re-exported, replace it here; the concept folder only links to it.
   - Old versions never go in the combined folder.
-  - Keep every copy (local and backup drive) in step and compare them by checksum (MD5).
+  - Keep the backup drive in step and compare them by checksum (MD5).
 
 ## Checks and feedback
 

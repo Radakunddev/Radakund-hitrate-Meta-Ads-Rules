@@ -12,7 +12,7 @@ Project folder: [path]
 2. Tell me which changes need new clips and what they cost. Wait for my yes before you spend. Start the free ones now.
 3. Keep a copy of the delivered version. Then give each concept's changes to one agent, side by side, with content/agents/concept.md, its state.json and only its own notes.
 4. Change what the note asks for and nothing else. When versions share a shot, fix it in all of them.
-5. Run content/agents/checker.md again on every version that changed. Replace the files in latest/.
+5. Run content/agents/checker.md again on every version that changed. Replace the files in all-exports/ and move the old versions to the concept's old/.
 6. For each note ask: could this happen again? If yes, write it as a rule: what to do, why, and how to check it. Brand rules go into brand.md. A general rule goes into the playbook page it belongs to: show me the wording first, and leave out every client, product and person.
 
 GIVE BACK: each note, what changed, the version and the time where I can see it, and the rules you want to add.

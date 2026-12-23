@@ -114,7 +114,7 @@ Real customer words beat the scan. Use them as a voice, never as a testimonial, 
 - Good starting sizes at 1080×1920: hook text 54 px, boxed captions 64 px, outlined captions 74 px.
 - Someone introduces a new character or product before it speaks.
 - The end card uses the brand's real logo, colours, fonts and button. It names the segment, says "free" when it is free, and doesn't repeat a line the body already said.
-- Export 1080×1920. Keep one flat folder with the newest version of every video.
+- Export 1080×1920. Keep the newest version of every video in one flat folder, and store each video only once ([output folders](/rules/output-folders)).
 
 ## Before you hand it over
 

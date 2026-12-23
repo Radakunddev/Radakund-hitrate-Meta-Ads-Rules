@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  AGENTS, ANIMATION, CONCEPTS, PRO_TIPS, REPOS, TIPS, RULES, SAMPLES, WORKFLOWS,
+  AGENTS, ANIMATION, CONCEPTS, FOLDERS, PRO_TIPS, REPOS, TIPS, RULES, SAMPLES, WORKFLOWS,
   animationPrompt, conceptPrompt, list, rulePrompt, steps, workflowPrompt, type Doc,
 } from "./content";
 import { Flow, Logos } from "./flow";
@@ -104,6 +104,16 @@ const animationCard = (doc: Doc) => (
   />
 );
 
+/** The concept types under the name of their group, on the start page and on their own. */
+function ConceptGroups() {
+  return [...new Set(CONCEPTS.map((item) => item.head.group))].map((group) => (
+    <section key={group} className="group">
+      <h2>{group}</h2>
+      <div className="wall">{CONCEPTS.filter((item) => item.head.group === group).map(conceptCard)}</div>
+    </section>
+  ));
+}
+
 function Rows({ docs, folder, prompt }: { docs: readonly Doc[]; folder: string; prompt: (doc: Doc) => string }) {
   return (
     <ul className="rows">
@@ -148,7 +158,7 @@ function Home({ tool, setTool }: ToolProps) {
       </section>
       <section className="block">
         <h2>Concept types</h2>
-        <div className="wall">{CONCEPTS.map(conceptCard)}</div>
+        <ConceptGroups />
         <Link className="more" to="/concepts">See all {CONCEPTS.length} concept types</Link>
       </section>
       <section className="block">
@@ -338,6 +348,10 @@ function Agents() {
         ))}
       </dl>
       <Link className="more loops-more" to="/rules/agent-feedback-loops">See every check in detail</Link>
+      <h2>Where the files go</h2>
+      <p className="lead">Every finished video is in one folder. Each concept keeps its own sources and only links to its videos, so nothing is stored twice.</p>
+      <pre className="folders" tabIndex={0} aria-label="The project's folders">{FOLDERS}</pre>
+      <Link className="more loops-more" to="/rules/output-folders">See the folder rules</Link>
       <ol className="path">
         {AGENTS.map(({ id, head, body }) => (
           <li key={id}>
@@ -452,12 +466,7 @@ function Page({ path, ...tools }: { path: string } & ToolProps) {
     return (
       <>
         <Head title="Concept types">Pick the format before the script. Each prompt carries the rules of its format.</Head>
-        {[...new Set(CONCEPTS.map((item) => item.head.group))].map((group) => (
-          <section key={group} className="group">
-            <h2>{group}</h2>
-            <div className="wall">{CONCEPTS.filter((item) => item.head.group === group).map(conceptCard)}</div>
-          </section>
-        ))}
+        <ConceptGroups />
       </>
     );
   if (path === "/rules")

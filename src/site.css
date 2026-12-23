@@ -199,3 +199,8 @@ h2 .aside { font-size: .55em; }
 .tips > div + div { margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
 .tips h3 { font-size: 1.2rem; margin-bottom: .5rem; }
 .tips .prompt { background: var(--bg); margin-top: 1rem; }
+.block .group { padding-top: 1.8rem; }
+.block .group:first-of-type { padding-top: 0; }
+.block .group h2 { font-size: 1.15rem; margin-bottom: .8rem; color: var(--soft); }
+.folders { max-width: 52rem; max-height: none; overflow-x: auto; white-space: pre; margin-top: 1rem; }
+.text pre:has(.language-text) { white-space: pre; }
