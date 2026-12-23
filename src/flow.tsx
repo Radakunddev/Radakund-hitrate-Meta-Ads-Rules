@@ -7,6 +7,7 @@ import { Link } from "./router";
 const wave = [10, 22, 34, 18, 40, 26, 12, 30, 20, 36, 14];
 const DRAWINGS: Partial<Record<Making, ReactNode>> = {
   voice: <g className="line">{wave.map((height, at) => <path key={at} d={`M${15 + at * 8} ${36 - height / 2}v${height}`} />)}</g>,
+  screen: <g className="line">{[8, 27, 46].map((y, at) => <g key={y}><rect x="8" y={y} width="94" height="16" rx="3" /><path d={`M26 ${y}v16`} /><rect x={32 + at * 14} y={y + 3} width="10" height="10" rx="2" /></g>)}</g>,
   edit: <><g className="line"><rect x="8" y="14" width="40" height="12" rx="3" /><rect x="52" y="14" width="50" height="12" rx="3" /><rect x="8" y="31" width="62" height="12" rx="3" /><rect x="8" y="48" width="94" height="12" rx="3" /></g><path d="M64 6h8l-3 5v55h-2V11z" /></>,
 };
 

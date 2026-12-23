@@ -20,7 +20,7 @@ const LOGOS: [name: string, logo: string][] = [
 ];
 export const logosIn = (text: string) => LOGOS.filter(([name]) => text.includes(name));
 
-export type Making = "sheet" | "frame" | "clip" | "voice" | "edit";
+export type Making = "sheet" | "frame" | "clip" | "voice" | "screen" | "edit";
 /** Sheets and frames show the original picture: public/media/steps/<concept>-<kind>.webp. */
 export type MakingStep = { kind: Making; name: string; model: string; note: string };
 const step = (kind: Making, name: string, model: string, note: string): MakingStep => ({ kind, name, model, note });
@@ -39,6 +39,7 @@ const silent = step("clip", "Video", models.video, "The sheets go in as referenc
 const edit = step("edit", "Edit", ANY_EDITOR, "Captions, phone screens, music and the end card.");
 const textEdit = step("edit", "Edit", ANY_EDITOR, "Text, screens, logo and the end card.");
 const start = step("frame", "Starting frame", "GPT Image 2", "The first moment of the shot, with calm space for the text.");
+const closeUp = step("clip", "Video", models.video, "The clip starts from the frame. One line per clip, in the same voice, looking into the lens.");
 const cartoon = [
   step("sheet", "Element frame: the character", "GPT Image 2.6 Sunburst", "One sheet per character, drawn in the chosen look."),
   step("frame", "Starting frame", "GPT Image 2.6 Sunburst", "One per hook: the first moment of the action."),
@@ -66,6 +67,24 @@ const RECIPES: [steps: MakingStep[], ids: string][] = [
       edit,
     ],
     "talking-head",
+  ],
+  [
+    [
+      step("frame", "Starting frame", "GPT Image 2", "The person at their desk, close up. Every clip starts from this picture."),
+      closeUp,
+      step("screen", "The board", "Claude, in code or After Effects", "Claude builds the tier list and times every logo to the voice. Never generated."),
+      edit,
+    ],
+    "tier-list",
+  ],
+  [
+    [
+      step("frame", "Starting frame", "GPT Image 2", "A selfie with empty wall above the head, where the tiles go."),
+      closeUp,
+      step("screen", "Tiles and screen", "Claude, in code or After Effects", "Claude builds the three tiles and the product demo, timed to the voice. Never generated."),
+      edit,
+    ],
+    "bad-okay-great",
   ],
   [[sheet, narrator, step("frame", "Starting frame", "GPT Image 2", "One picture per shot, made with the sheet."), still, edit], "nature-documentary"],
   [
@@ -112,6 +131,7 @@ const EARLIER: Record<string, string> = {
   "before-and-after-narrated": "One of these samples was made with Seedance 2.5",
   "retro-cartoon": "These samples were made with Seedance 2.5",
   "black-and-white-cartoon": "These samples were made with Seedance 2.5",
+  "bad-okay-great": "These samples were made with Gemini Omni Flash 1.1",
   holiday: "This sample was made with Seedance 2.5",
   "movie-trailer": "This sample was made with Seedance 2.5",
   "reality-show": "This sample was made with Seedance 2.5",
