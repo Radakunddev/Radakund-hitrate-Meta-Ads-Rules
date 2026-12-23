@@ -2,6 +2,7 @@
 title: 3D reels in Blender
 order: 14
 summary: Characters, scenes, light, timing and rendering for short 3D films.
+skill: Use when building, rendering or fixing a short vertical 3D film in Blender with a narrator: characters and rigs, scenes, screens as textures, camera and light, colour management, word timing that drives every shot, captions drawn in code, music and sound levels, render settings and times, encoding and checks. The technical setup only: the idea, the script and the look come from the brief.
 ---
 
 A vertical film rendered in Blender: 1080 × 1920, 30 fps, about 20–30 s, with an English narration (ElevenLabs v4) under

@@ -2,6 +2,7 @@
 title: AI video production
 order: 10
 summary: From an approved script to clips: character sheets, choosing a model, voices, light, and the checks for every clip.
+skill: Use when an approved script is about to become AI pictures, clips and voices for a video ad: character sheets, element frames, choosing the video model for each shot, podcast, skit, walk-around and talking-head setups, voices, 2D cartoon ads, cost estimates and the checks every clip passes before the edit. Also when a clip opens on a white sheet, comes back landscape, has music in it, shows golden-hour light or sounds like a different person. Pair with ugc-prompt-engineering for the wording and video-edit-and-sound for the cut.
 ---
 
 The production step between an approved script and the edit. It covers the pictures (character sheets, element frames), the clips (which model for which shot), the voices, the credits, and the checks a clip passes before anyone cuts it.

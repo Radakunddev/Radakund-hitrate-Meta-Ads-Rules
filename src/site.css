@@ -178,6 +178,13 @@ dd .mark { display: inline-block; vertical-align: -5px; margin-right: .45rem; }
 .flow .model { flex-wrap: wrap; } .flow .model span { display: inline-flex; gap: .4rem; }
 .aside { font-size: .42em; font-weight: 500; font-stretch: 100%; letter-spacing: 0; color: var(--soft); display: inline-block; vertical-align: middle; }
 h2 .aside { font-size: .55em; }
+.skills { margin-bottom: 3rem; }
+.skills .command { max-width: 46rem; margin: 1rem 0; }
+.skills .command .copy { min-width: 6rem; }
+.made-for { color: var(--soft); font-size: .875rem; max-width: 62ch; margin: 0.4rem 0 1.25rem; }
+.made-for a { color: inherit; text-decoration: none; white-space: nowrap; }
+.made-for a:hover, .made-for a:focus-visible { text-decoration: underline; }
+.made-for img { display: inline-block; vertical-align: -4px; margin-right: 4px; }
 .crew { list-style: none; padding: 0; display: grid; gap: 1.6rem; margin: .5rem 0 3.5rem; }
 .crew > li:not(.side-by-side), .crew .side-by-side > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; }
 .crew > li { position: relative; }

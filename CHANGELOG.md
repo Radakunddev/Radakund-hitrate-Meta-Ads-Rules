@@ -8,6 +8,7 @@
 - Every editing prompt with sound says which sound plays when, how loud, and which free tools to install for it.
 - Seven new animation styles: Cozy pixel art, White lines on black, Animal action film, Action comedy short film, Tiny crew at work, Real street with impossible changes, and One product, five worlds.
 - Happy Wan is the recommended video model everywhere, also where the sample was made with an older one. For talking heads Gemini Omni Flash 1.2 is just as welcome. It is set in one file, `content/models.json`.
+- Six skills to install in Claude, in `skills/`: ad concepts and hooks, AI video production, UGC prompts, edit and sound, checks and feedback loops, 3D reels in Blender.
 - Two new concept types with samples: Tier list, and Bad, okay, great. Claude builds the board and the tiles, and the prompt for that is on the page.
 - Every concept type says which niches and ages it is recommended for, how much AI the viewer notices, and when it works well.
 - Concept types and animation styles are broader: the format and the look, not one story. Titles use the names people ask by, such as Disney, Looney Tunes or GTA 6. The copied prompts describe the technique and never carry the name.

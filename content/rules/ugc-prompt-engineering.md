@@ -2,6 +2,7 @@
 title: UGC prompts
 order: 11
 summary: Prompts for video that looks filmed on a phone: light, framing, skin, voices, movement.
+skill: Use for AI photos and videos that must look filmed on a phone: talking heads, podcast and skit clips, day-in-my-life footage, selfie and hidden camera videos, handheld recordings, before and after hooks. Prompt wording, light, framing, skin, voices and movement for Happy Wan, Gemini Omni Flash, GPT Image 2, SOUL 2, Nano Banana Pro and ElevenLabs. Trigger on "UGC style", "unpolished", "selfie video", "handheld", "feels real", "talking head", "element frame", or any request to avoid a polished, stock or studio look.
 ---
 
 This page holds the learned principles for convincingly authentic UGC stills and videos, and which model does which job. The model picks below are the ones a full production batch shipped with in December 2026: SOUL 2, GPT Image 2, Nano Banana Pro and GPT Image 2.6 Sunburst for pictures; Happy Wan, Gemini Omni Flash 1.2 and Seedance 2.0 for clips; ElevenLabs v3 and the ElevenLabs voice changer for voices. Run them on any hub or API that has them (the keys below are for Lumen Brain); the same models on Higgsfield or a direct API take the same prompts.

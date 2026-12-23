@@ -5,6 +5,7 @@ The Hitrate team's rules, concept types and video styles for Meta ads, with a we
 | Folder | What is in it |
 |---|---|
 | `content/rules/` | The rules. `base-rules.md` is the start; the others go deeper, one step each. |
+| `skills/` | Six of the rule pages as Claude skills, ready to install. Made from `content/rules/`, so change the rule page, never the skill. |
 | `content/agents/` | The prompts agents work from: the lead, one agent for each concept, the checker, the notes round. |
 | `content/pro-tips.md` | Extras, not rules: copying a style from a Pinterest or YouTube link, two computers, a server, working from a phone. |
 | `content/workflow/` | The tutorial: every step in order, with the model for each. One file for live action, one for animation. |
@@ -20,7 +21,7 @@ Read [`AGENTS.md`](AGENTS.md) and follow it. The playbook is made to be run by a
 
 ## Add something
 
-- **A rule:** find the page it belongs to and change the rule that is there, or add one bullet with its reason. Never leave two rules that disagree.
+- **A rule:** find the page it belongs to and change the rule that is there, or add one bullet with its reason. Never leave two rules that disagree. If the page has a `skill:` line, run `npm run skills` after the change.
 - **A concept type:** add `content/concepts/<id>.md` with the same head as the others. The site builds its prompt from the text. For sample videos, put `<id>-1.mp4`, `<id>-1.loop.mp4` and `<id>-1.webp` in `public/media/concepts/` and the count in `content/samples.json`. Give it its steps and models in `src/making.ts`, and put the original character sheet and starting frame in `public/media/steps/` as `<id>-sheet.webp` and `<id>-frame.webp` (or write `pictures: none` in the head if it was made from the prompt alone). All samples of one type are made the same way: a film with a narrator over silent clips and one where the people speak are two types. The website shows only concept types that have a sample video; the others wait here as ideas.
 - **An animation style:** add `content/animation/<id>.md`, and `<id>.mp4`, `<id>.loop.mp4` and `<id>.webp` to `public/media/animation/`. With no video yet, write `sample: none` in the head, and it stays off the website.
 - Add a line to `CHANGELOG.md`.

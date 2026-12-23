@@ -2,6 +2,7 @@
 title: Checks and feedback loops
 order: 13
 summary: How an assistant checks its own work: look, listen, read, compare voices, verify, learn.
+skill: Use when an agent checks its own video work or learns from feedback: opening every still and clip before placing it, frame sheets at the cuts, listening tools before saying anything about sound, transcripts against the script, same-voice checks, checks of the finished render, testing a new video model, and turning a reviewer's notes into fixes and lasting rules. Use it before handing over any clip, edit or export, after every note, and before every new batch.
 ---
 
 The agent cannot watch or hear a video the way a viewer does. It can open pictures, read measurements and read

@@ -8,6 +8,7 @@
     "typecheck": "tsc --noEmit",
     "check": "node scripts/check.mjs",
     "models": "node scripts/models.mjs",
+    "skills": "node scripts/skills.mjs",
     "media": "sh scripts/media.sh",
     "build": "tsc --noEmit && vite build && node scripts/routes.mjs",
     "preview": "vite preview"

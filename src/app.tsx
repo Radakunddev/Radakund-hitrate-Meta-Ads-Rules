@@ -4,6 +4,7 @@ import {
   animationPrompt, conceptPrompt, fit, list, rulePrompt, steps, workflowPrompt, type Doc,
 } from "./content";
 import { Flow, Logos } from "./flow";
+import lumenBrain from "./logos/lumenbrain.webp";
 import { Link, usePath } from "./router";
 import { STYLES, STYLE_MUSIC, stylePrompt, type VideoStyle } from "./styles";
 import { EDIT_TOOLS, VIDEO_STYLE_THEMES, isEditTool, type EditTool } from "./styles/options";
@@ -39,6 +40,10 @@ const COMMANDS = [
     text: "Run git -C ~/hitrate-playbook pull --ff-only, then read its CHANGELOG.md and tell me what is new.",
   },
 ];
+
+/** The rule pages that are also skills, in skills/. */
+const SKILLS = RULES.filter(({ head }) => head.skill);
+const INSTALL = "npx skills add Radakunddev/Radakund-hitrate-Meta-Ads-Rules";
 
 /** The program the prompts are written for, kept between visits. */
 function useTool() {
@@ -132,6 +137,14 @@ function Rows({ docs, folder, prompt }: { docs: readonly Doc[]; folder: string; 
   );
 }
 
+/** The sample videos name the app the styles were first made for. */
+const MadeFor = () => (
+  <p className="made-for">
+    I first made these styles for my own app, <a href="https://lumenbrain.app" target="_blank" rel="noreferrer"><img src={lumenBrain} alt="" width="18" height="18" />Lumen Brain</a>,
+    so the voice in the videos mentions it. Here I share them with everyone: you don't need the app to use them.
+  </p>
+);
+
 /** The types with a sample video first, as cards; the others as rows. */
 function Home({ tool, setTool }: ToolProps) {
   return (
@@ -172,6 +185,7 @@ function Home({ tool, setTool }: ToolProps) {
           <h2>Editing styles <small className="aside">(Works with every tool)</small></h2>
           <ToolSwitch tool={tool} onChange={setTool} />
         </div>
+        <MadeFor />
         <div className="wall">{STYLES.slice(0, 12).map((style) => styleCard(style, tool))}</div>
         <Link className="more" to="/editing">See all {STYLES.length} editing styles</Link>
       </section>
@@ -203,6 +217,7 @@ function Editing({ tool, setTool }: ToolProps) {
       <Head title="Editing styles" aside="(Works with every tool)">
         Each one is shown on the same sample video. Pick your program, then copy the prompt.
       </Head>
+      <MadeFor />
       <div className="tools">
         <ToolSwitch tool={tool} onChange={setTool} />
         <input type="search" placeholder="Search styles" aria-label="Search styles" value={query} onChange={(event) => setQuery(event.target.value)} />
@@ -431,8 +446,19 @@ function Repos() {
   return (
     <>
       <Head title="Repositories">
-        The open tools the pipeline uses. We link to them and copy none of their code: check each licence before you build on it.
+        Our own skills to install, and the open tools the pipeline uses.
       </Head>
+      <section className="skills">
+        <h2>Our own skills</h2>
+        <p>Install all six in Claude Code with one line, or copy a single one.</p>
+        <div className="command">
+          <code>{INSTALL}</code>
+          <CopyButton small label="Copy" name="the install command" text={() => INSTALL} />
+        </div>
+        <Rows docs={SKILLS} folder="rules" prompt={rulePrompt} />
+      </section>
+      <h2>Tools by others</h2>
+      <p className="made-for">We link to them and copy none of their code. Check each licence before you build on it.</p>
       <ul className="rows">
         {REPOS.map((repo) => (
           <li key={repo.url}>

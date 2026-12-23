@@ -2,6 +2,7 @@
 title: Edit and sound
 order: 12
 summary: The edit as code: cutting, captions, inserts, end cards, music, effects and exports.
+skill: Use when building, re-cutting or finishing a short vertical video: the edit written as code, choosing DaVinci Resolve, After Effects or Python with ffmpeg to render it, tight cuts at word edges, captions, inserts, end cards, music, ducking, sound effects on the exact frame, loudness and export names. Also when a reviewer's note must become a one-line change and every version renders again. Use it even when nobody mentions sound.
 ---
 
 This page is how Claude turns approved clips and voice files into finished 9:16 ads and reels. Code writes the edit. An editing app renders it. A note from a reviewer becomes a one-line change, and every version renders again.

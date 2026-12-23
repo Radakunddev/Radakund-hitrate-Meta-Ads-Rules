@@ -2,6 +2,7 @@
 title: Ad concepts and hooks
 order: 2
 summary: The full craft: hooks, overlays, spoken lines, the audience scan, formats, end cards and the final pass.
+skill: Use when pitching, writing or revising paid-social video ad concepts for any brand (Meta, TikTok, Reels): hooks, hook text overlays, scripts, end cards and word walls. Covers the four jobs of a hook, hooks a six-year-old gets, short overlays that are not the spoken line, lines that sound natural read aloud, the audience scan before writing, starting from a proven reference ad, the format menu, end cards, and the pass that cuts, simplifies and makes it memorable. Pair with the brand's own brief.
 ---
 
 This is the cross-brand craft for paid-social video ad concepts. It is not a brand guide. It covers how a hook works, how copy should read and sound, where ideas come from, which formats exist, and how copy is checked. The brand's brief or brand guide supplies the rest: ICP, pain points, product facts, offer wording, validated hooks, banned words, look.
