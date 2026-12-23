@@ -1,6 +1,6 @@
 /** The themes the wall is filtered by. */
 export type VideoStyleTheme =
-  "Simple captions" | "Objects & type" | "Paper & print" | "Space & light" | "Eras & worlds";
+  "Simple captions" | "Objects & type" | "Paper & print" | "Space & light" | "Eras & worlds" | "Beauty & glam";
 
 /** Where the text stands compared with the person on camera. */
 export type VideoStylePlacement =
@@ -82,6 +82,8 @@ export type BuiltStyle = StyleBase & {
   images?: readonly StyleImage[];
   /** Only the voice of the video is used: the person is never on screen. */
   voiceOnly?: true;
+  /** The footage stays whole, with its own background: nothing is cut out, masked or tracked. */
+  asFilmed?: true;
   /** Left out when the footage stays as filmed. */
   grade?: VideoStyleGrade;
   builds: string;

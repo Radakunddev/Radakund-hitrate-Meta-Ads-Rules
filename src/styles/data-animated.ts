@@ -4,7 +4,8 @@ const CUTOUT_LIGHT = "soft light from the upper left";
 const ON_GREEN =
   "Background: perfectly flat, even chroma green #00FF00, no floor, no shadow, no logo, no text.";
 
-const cutout = (name: string, subject: string): StyleImage => ({
+/** A subject to cut out of a flat green background. */
+export const cutout = (name: string, subject: string): StyleImage => ({
   name,
   prompt: `${subject} Whole subject in frame with a margin on all sides, ${CUTOUT_LIGHT}. ${ON_GREEN}`,
   cutout: true,

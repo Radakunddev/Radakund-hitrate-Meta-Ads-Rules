@@ -204,6 +204,7 @@ The platform's own text look: each phrase in sentence case, dark text on a white
 
 ### UI cards and screens
 
+- An app people know looks exactly like the real one (ChatGPT, iMessage), built from a current screenshot: “Base rules”.
 - Plain, clean UI and modest motion. Overdone AI-style motion graphics read as fake.
 - No "Example" label on any UI. The data stays illustrative: no real customer, no claimed result.
 - Over live footage, UI is a clean lower third or a full-screen card, not tracked onto a moving screen in the shot, so it never drifts.

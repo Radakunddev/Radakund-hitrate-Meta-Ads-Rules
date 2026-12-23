@@ -1,4 +1,5 @@
 import { publicMedia } from "../media";
+import { SAMPLE_SOUNDS } from "./sounds";
 import type { EditTool } from "./options";
 import type { BuiltStyle, CaptionStyle, StyleImage, VideoStyle, VideoStyleGrade } from "./types";
 
@@ -27,7 +28,11 @@ const SETUP: Record<EditTool, string> = {
   code: "Build it as a Remotion project in React and TypeScript, 1080×1920 at 30 fps, with Three.js through @remotion/three where the style needs 3D. Every value must be a pure function of the frame, with seeded randomness, so any frame renders the same on its own. Keep my words and their timings in one data file.",
 };
 
-/** Said only when the person is on screen. */
+/** Said when everything is laid over the footage, so the person keeps their own background. */
+const AS_FILMED =
+  "\n\nMY FOOTAGE STAYS AS FILMED\n- Keep my own background: it is part of the video. Do not cut me out, rotoscope, key, track, blur or replace anything.\n- Pictures, graphics and captions are plain layers on top of the footage, in the free space around me. No layer goes behind me.\n- When the layout changes, only crop the whole shot into a rounded window. Everything has to work with nothing but position, scale, opacity and a rounded rectangle.";
+
+/** Said only when the person is cut out of the footage. */
 const CUT_OUT_IN_CODE =
   " For the cut-out of me, use a person-segmentation matte rendered from the same footage.";
 
@@ -107,12 +112,37 @@ CUT AND SOUND
 - Cuts: ${style.cuts}
 - Zooms move only the footage, never the captions.
 - Cut the silences, so the pauses between words last 40–100 ms.
-- Sound: ${style.sound} Use real recorded sounds. Master to −14 LUFS.
+- Sound: ${style.sound} Use real recorded sounds. Master to −14 LUFS.${soundText(style)}
 
 RULES
 ${CAPTION_RULES.map((rule, index) => `${index + 1}. ${rule}`).join("\n")}
 
 Before you finish, check a still frame in the middle of every group and on every cut, and fix whatever breaks a rule.`;
+}
+
+/**
+ * The free tools for the sound, and what the sample plays. An assistant that
+ * can run commands installs them; one that cannot lists the sounds to add.
+ */
+function soundText({ id, kind }: VideoStyle): string {
+  const cues = SAMPLE_SOUNDS[id] ?? [];
+  if (kind === "captions" && !cues.length) return "";
+  return `
+
+SOUND EFFECTS
+Use real sounds, placed with these free tools. If you can run commands, install them before you edit; ask me first if something needs my permission.
+- Real SFX, places recorded sounds on the exact frame: https://github.com/Clipwing/skills (the skills/real-sfx folder; its README has the steps)
+- earshot, listens to a sound and tells whether it fits: https://github.com/Leonxlnx/earshot
+- uisfx, clicks, pops and other small interface sounds, all CC0: https://github.com/romainsimon/uisfx
+- Whooshes, hits, paper and other recorded sounds: my own sound folder if I have one, else free recordings from https://freesound.org or https://openverse.org. Take only CC0 ones, and list each with its link when you finish.
+If you cannot install anything, give me the list of sounds with their times, and I will add the files.
+${
+  cues.length
+    ? `What the sample plays, with the word it falls on:
+${cues.map((cue) => `- ${cue}`).join("\n")}
+Put the same kinds of sounds on the same kinds of moments in my video. The times are the sample's; use mine.`
+    : "The sample has no sound effects: keep it to my voice, unless something moves on screen."
+}`;
 }
 
 /** The whole brief for one style in one tool, ready to paste to an assistant. */
@@ -122,7 +152,10 @@ export const stylePrompt = (style: VideoStyle, tool: EditTool): string =>
 /** The brief for a style whose titles are built in the scene. */
 function builtPrompt(style: BuiltStyle, tool: EditTool): string {
   const fonts = style.fonts.filter((font) => !/^(custom|hand-drawn)/i.test(font));
-  const { voiceOnly } = style;
+  const { voiceOnly, asFilmed } = style;
+  const setup = asFilmed
+    ? SETUP[tool].replace(/, such as (Roto Brush|Magic Mask \([^)]*\))/, "")
+    : SETUP[tool];
   return `${
     voiceOnly
       ? `Turn my talking-head video into a fully animated vertical video in the "${style.name}" style. Only my voice is used: I am never on screen.`
@@ -138,7 +171,7 @@ MY VIDEO
 - Hook, the first 3 seconds: [the words of the hook, and which one is the main word]
 
 TOOL
-${SETUP[tool]}${tool === "code" && !voiceOnly ? CUT_OUT_IN_CODE : ""}
+${setup}${tool === "code" && !voiceOnly && !asFilmed ? CUT_OUT_IN_CODE : ""}${asFilmed ? AS_FILMED : ""}
 
 HOW TO BUILD THIS STYLE
 ${style[tool]}${style.images ? imagesText(style.images) : ""}
@@ -173,10 +206,14 @@ Use two to four of them in 20 seconds, where I list, name or turn to something n
 
 CAPTIONS BETWEEN THE TITLES
 ${style.captions}`
-}
+}${soundText(style)}
 
 RULES
-1. The text is an object in the scene, with material, weight and light. It is never a caption laid on top.
+1. ${
+    asFilmed
+      ? "Captions, cards and drawings share one set of colours, corners and shadows, so they read as one design."
+      : "The text is an object in the scene, with material, weight and light. It is never a caption laid on top."
+  }
 2. One word is one event, on the moment it is spoken. The first word is readable on frame 0, the main word is the largest, and every word stays clear for at least 8 frames.
 3. ${
     voiceOnly

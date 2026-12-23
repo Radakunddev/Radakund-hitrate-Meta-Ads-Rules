@@ -1,6 +1,8 @@
 [
   { "name": "earshot", "url": "https://github.com/Leonxlnx/earshot", "use": "Lets an assistant judge sound it cannot hear: pick an effect, compare takes, check a mix. Use it before saying how audio sounds.", "licence": "MIT" },
-  { "name": "Clipwing skills (Real SFX)", "url": "https://github.com/Clipwing/skills", "use": "Skills for sound design with real recorded effects placed on the exact frame.", "licence": "No licence stated. Ask the author before you reuse the code." },
+  { "name": "Clipwing skills (Real SFX)", "url": "https://github.com/Clipwing/skills", "use": "Places real recorded sound effects on the exact frame of an edit. It is in the skills/real-sfx folder, and its README has the steps.", "licence": "No licence stated. Ask the author before you reuse the code." },
+  { "name": "uisfx", "url": "https://github.com/romainsimon/uisfx", "use": "Clicks, pops and other small interface sounds, for an app or a cursor on screen.", "licence": "MIT for the code, CC0 for the sounds" },
+  { "name": "Freesound", "url": "https://freesound.org", "use": "Recorded whooshes, hits, paper and room sounds. Filter for CC0 and note the link of each file you use.", "licence": "Each file has its own licence. Take CC0 only." },
   { "name": "flow-mcp", "url": "https://github.com/GTAI-1/flow-mcp", "use": "Runs Google Flow from an assistant, so clips are generated and downloaded without clicking through the page.", "licence": "ISC" },
   { "name": "video-shotcraft", "url": "https://github.com/Vincentwei1021/video-shotcraft", "use": "Shot recipes for product promos in Remotion. Look through its gallery for camera moves before you build UI animation.", "licence": "Apache 2.0" },
   { "name": "Remotion", "url": "https://github.com/remotion-dev/remotion", "use": "Video made in React code. The Code version of every editing prompt is written for it.", "licence": "Its own licence: free for people and small companies, paid above that. Read it first." },

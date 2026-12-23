@@ -10,6 +10,7 @@ export const VIDEO_STYLE_THEMES: readonly VideoStyleTheme[] = [
   "Paper & print",
   "Space & light",
   "Eras & worlds",
+  "Beauty & glam",
 ];
 
 /** The three places a style can be built, each with a prompt of its own. */

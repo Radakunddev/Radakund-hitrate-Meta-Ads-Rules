@@ -113,6 +113,7 @@ RULES FOR EVERY CONCEPT
 4. Every spoken line sounds natural read aloud. No jargon, no slogans, no tidy moral.
 5. Never invent a number, a result, a customer or a quote.
 6. Full-screen vertical 9:16, plain daylight or indoor light. All text, screens and logos are added in the edit, never generated.
+7. An app on screen looks exactly like the real one, such as ChatGPT or iMessage: rebuild it from a current screenshot, with invented content.
 
 HOW IT WILL BE MADE
 ${makingOf(doc.id).map(({ name, model, note }, at) => `${at + 1}. ${name}, with ${model}: ${note}`).join("\n")}

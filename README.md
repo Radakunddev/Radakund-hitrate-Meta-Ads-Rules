@@ -34,6 +34,12 @@ This repository is public. No client, product or person's name, no quote from th
 - `npm run dev` opens the site.
 - `npm run build` writes it to `dist/`.
 
+## Sound effects
+
+The editing prompts say which sound falls on which moment, and ask the assistant to install these free tools: [Real SFX](https://github.com/Clipwing/skills) places recorded sounds on the exact frame, [earshot](https://github.com/Leonxlnx/earshot) checks how a sound fits, and [uisfx](https://github.com/romainsimon/uisfx) has small interface sounds. For other sounds use [Freesound](https://freesound.org) or [Openverse](https://openverse.org), CC0 only.
+
+The sounds in our sample videos are not a sound library: do not cut them out and reuse them.
+
 ## Videos
 
 Videos are too large to keep in the code history, so `public/media/` is not committed. They are in the release called `media`, and every push to `main` rebuilds the website with them on GitHub Pages. After adding or changing a video, run `npm run media`. To work on the site with its videos, run `gh release download media --pattern media.tar` and unpack it into `public/`. For another storage, set `VITE_MEDIA_BASE` to its address when you build.

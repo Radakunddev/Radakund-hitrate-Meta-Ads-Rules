@@ -95,6 +95,16 @@ Real customer words beat the scan. Use them as a voice, never as a testimonial, 
 - **Podcast concepts stay in the studio,** and nobody looks into the camera.
 - When something is wrong, remake that scene, not the whole take. Ask before a second long render.
 
+## Apps on screen look like the real app
+
+- **When you rebuild an app's screen, it looks like the real one.** A chat with ChatGPT looks like ChatGPT, a text message looks like iMessage. Why: people know these screens by heart, and a made-up one gives the ad away.
+- **Work from a current screenshot of the real app,** never from memory. Match the layout, font, colours, spacing, icons, message bubbles, the typing state and the phone's status bar.
+- **Build it in the edit,** never with an image or video model. Put your build beside the screenshot and fix every difference you see.
+- Only the content is yours: invented names and data, no real customer, no claimed result, no "Example" label.
+- It fills the screen and stays long enough to read.
+- The brand's own product is a real screen or an exact copy of it. Never show a feature it does not have.
+- Show another company's app only as the place where the story happens. No rival's screen as the bad side.
+
 ## Edit defaults
 
 - **The spoken hook starts on frame 0.** No breath, pause or reaction before it.
@@ -103,7 +113,6 @@ Real customer words beat the scan. Use them as a voice, never as a testimonial, 
 - **Captions on every video,** exact words, never on a face, never ahead of the voice. Check drawn and puppet heads by eye.
 - Good starting sizes at 1080×1920: hook text 54 px, boxed captions 64 px, outlined captions 74 px.
 - Someone introduces a new character or product before it speaks.
-- A phone message fills the screen, looks real, and stays long enough to read.
 - The end card uses the brand's real logo, colours, fonts and button. It names the segment, says "free" when it is free, and doesn't repeat a line the body already said.
 - Export 1080×1920. Keep one flat folder with the newest version of every video.
 

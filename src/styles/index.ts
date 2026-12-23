@@ -2,6 +2,7 @@ import { STYLES_1 } from "./data-1";
 import { STYLES_2 } from "./data-2";
 import { STYLES_3 } from "./data-3";
 import { ANIMATED_STYLES } from "./data-animated";
+import { BEAUTY_STYLES } from "./data-beauty";
 import { CAPTION_STYLES } from "./data-captions";
 import { STYLES_NEW } from "./data-new";
 import type { VideoStyle } from "./types";
@@ -13,6 +14,7 @@ const ALL: readonly VideoStyle[] = [
   ...CAPTION_STYLES,
   ...STYLES_NEW,
   ...ANIMATED_STYLES,
+  ...BEAUTY_STYLES,
   ...STYLES_1,
   ...STYLES_2,
   ...STYLES_3,
@@ -20,9 +22,11 @@ const ALL: readonly VideoStyle[] = [
 
 /** The first rows of the wall; the rest follow in the order of the files. */
 const FIRST: readonly string[] = [
-  "soft-focus", "studio-collage", "rotating-billboard", "lime-punch", "museum-wall",
-  "red-documentary", "accent-stack", "three-steps", "floating-phone", "side-notes",
-  "clean-outline", "stretch-type", "gold-line", "torn-label", "plain-text",
+  "soft-focus", "studio-collage", "silk-petals", "rotating-billboard", "rouge",
+  "lime-punch", "glow-diary", "museum-wall", "soft-glam", "red-documentary",
+  "accent-stack", "love-letter", "three-steps", "floating-phone", "blush-rise",
+  "side-notes", "clean-outline", "stretch-type", "gold-line", "torn-label",
+  "plain-text",
 ];
 
 export const STYLES: readonly VideoStyle[] = [
