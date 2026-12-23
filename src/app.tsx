@@ -317,6 +317,13 @@ function Agents() {
         <li><h2>Checker</h2><p>Did not make it, so it sees the faults.</p></li>
         <li><h2>You</h2><p>Judge the finished videos.</p></li>
       </ol>
+      <h2>Fast on one computer</h2>
+      <ul className="fast">
+        <li>Pictures, clips and voices are made on the models’ servers, so every concept can wait for them at the same time.</li>
+        <li>While one concept’s clips are being made, another is written, checked or edited.</li>
+        <li>Only the edit and the final render use your computer. The concepts take turns.</li>
+        <li>Questions come to you together, so one answer moves the whole batch.</li>
+      </ul>
       <ol className="path">
         {AGENTS.map(({ id, head, body }) => (
           <li key={id}>

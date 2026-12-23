@@ -29,8 +29,9 @@ HOW TO WORK
 7. If a call times out, look in the job list before you send it again, or you pay twice. If several calls at once keep failing, send them one by one.
 8. Look at each clip's first second, middle and last frame. Transcribe every spoken line and compare it with the script. Retake only the broken line, as a short clip.
 9. Write the edit as a plan first: each shot, its file, in and out, the caption and the text on screen. Then build it: one shared body, one version for each hook.
-10. Ask the lead for a turn before you open the editing program or start a heavy render.
-11. Export 1080×1920 to export/. Run the export checks in content/rules/agent-feedback-loops.md.
+10. Do not sit and wait for a clip. Meanwhile check the ones that arrived, write the edit plan, and prepare the captions and the end card.
+11. Ask the lead for a turn before you open the editing program or start a heavy render.
+12. Export 1080×1920 to export/. Run the export checks in content/rules/agent-feedback-loops.md.
 
 STOP AND RETURN to the lead when you need a decision, when the budget would run out, or when the same shot failed twice. Say what you need in one sentence and give your suggestion. Do not guess a fact about the brand.
 

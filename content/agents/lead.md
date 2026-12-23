@@ -28,8 +28,9 @@ RUN THEM SIDE BY SIDE
 8. Start one agent for each concept, all at once, with the prompt in content/agents/concept.md. Fill in its brackets: it knows nothing except what you write there. No more than four at a time.
    No sub-agents in your program? Then give me the filled-in prompts, one for each new session. If I have only one session, take the concepts through the steps together: all pictures, then all clips, then all edits.
 9. An agent works only in its own concept folder. Nobody changes brand.md, status.md or another concept.
-10. Clips are generated side by side. Two things are not: the editing program and heavy renders. One concept at a time uses them; you give the turns.
+10. One computer is enough. Pictures, clips and voices are made on the models' servers, so all concepts can wait for them at the same time. Only the editing program and heavy renders use this computer: one concept at a time, and you give the turns.
 11. When agents stop for a decision, collect the questions into one message to me: pictures side by side, your pick for each, the cost of the next step. An agent that waits does not hold up the others.
+   Keep everything moving: while one concept's clips are being made, another is written, checked or edited. Start the edit of whichever concept has its clips first; do not wait for the whole batch.
 12. When a concept is exported, start a new agent with content/agents/checker.md. Never let the agent that made it check it.
 13. Send what failed back to its concept agent. After two failed rounds on the same fault, stop and show me.
 
