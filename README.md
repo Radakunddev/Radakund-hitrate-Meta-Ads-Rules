@@ -5,6 +5,7 @@ The Hitrate team's rules, concept types and video styles for Meta ads, with a we
 | Folder | What is in it |
 |---|---|
 | `content/rules/` | The rules. `base-rules.md` is the start; the others go deeper, one step each. |
+| `content/agents/` | The prompts agents work from: the lead, one agent for each concept, the checker, the notes round. |
 | `content/workflow/` | The tutorial: every step in order, with the model for each. One file for live action, one for animation. |
 | `content/concepts/` | One file per concept type: structure, rules, what worked. |
 | `content/animation/` | One system prompt per animation style. |
@@ -14,10 +15,7 @@ The Hitrate team's rules, concept types and video styles for Meta ads, with a we
 
 ## If you are an AI assistant
 
-1. Read `content/rules/base-rules.md` now. It holds for every ad.
-2. To make a video, follow `content/workflow/live-action.md` or `content/workflow/animation.md` step by step. The model is what counts; run it on any hub or API that has it.
-3. For each task open only the page you need: the concept type from `content/concepts/`, the style from `content/animation/` or `src/styles/`, the rule page for the step you are on.
-4. Ask for the brand's facts, offer and banned words. Never invent them. The brand's own brief wins over these rules.
+Read [`AGENTS.md`](AGENTS.md) and follow it. The playbook is made to be run by agents, several concepts at once.
 
 ## Add something
 

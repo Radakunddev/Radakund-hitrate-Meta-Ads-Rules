@@ -13,7 +13,7 @@ for (const name of await readdir("src/styles"))
   if (name.startsWith("data-"))
     for (const [, id] of (await readFile(`src/styles/${name}`, "utf8")).matchAll(/^    id: "([^"]+)"/gm)) styles.push(`editing/${id}`);
 
-const routes = ["workflow", ...(await ids("workflow")), "editing", "animation", "concepts", "rules", "repos", ...styles, ...animation, ...concepts, ...(await ids("rules"))];
+const routes = ["agents", "workflow", ...(await ids("workflow")), "editing", "animation", "concepts", "rules", "repos", ...styles, ...animation, ...concepts, ...(await ids("rules"))];
 for (const route of routes) {
   await mkdir(`dist/${route}`, { recursive: true });
   await copyFile("dist/index.html", `dist/${route}/index.html`);

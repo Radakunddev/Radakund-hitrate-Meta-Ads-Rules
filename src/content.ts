@@ -36,6 +36,10 @@ export const ANIMATION = read(
 export const WORKFLOWS = read(
   import.meta.glob("../content/workflow/*.md", { eager: true, query: "?raw", import: "default" }),
 );
+/** The prompts the agents work from: the body of each file is the prompt. */
+export const AGENTS = read(
+  import.meta.glob("../content/agents/*.md", { eager: true, query: "?raw", import: "default" }),
+);
 export type Step = { name: string; model: string; from: string; result: string; text: string; prompt: string };
 export const steps = (doc: Doc): Step[] =>
   doc.body.split(/^## /m).slice(1).map((part) => {

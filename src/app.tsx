@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  ANIMATION, CONCEPTS, REPOS, RULES, SAMPLES, WORKFLOWS,
+  AGENTS, ANIMATION, CONCEPTS, REPOS, RULES, SAMPLES, WORKFLOWS,
   animationPrompt, conceptPrompt, list, rulePrompt, steps, workflowPrompt, type Doc,
 } from "./content";
 import { Flow, Logos } from "./flow";
@@ -13,6 +13,7 @@ const sampleClips = (id: string) =>
   Array.from({ length: SAMPLES[id] ?? 0 }, (_, index) => clip("concepts", `${id}-${index + 1}`));
 
 const SECTIONS = [
+  { to: "/agents", name: "Agents" },
   { to: "/workflow", name: "Workflow" },
   { to: "/concepts", name: "Concept types" },
   { to: "/editing", name: "Editing styles" },
@@ -29,7 +30,11 @@ const REPO = "https://github.com/Radakunddev/Radakund-hitrate-Meta-Ads-Rules.git
 const COMMANDS = [
   {
     label: "Copy everything to Claude",
-    text: `Run git clone ${REPO} ~/hitrate-playbook, then read its README.md and follow it.`,
+    text: `Run git clone ${REPO} ~/hitrate-playbook, then read its AGENTS.md and follow it.`,
+  },
+  {
+    label: "Start several concepts",
+    text: "Read ~/hitrate-playbook/content/agents/lead.md and lead a batch of 3 concepts at once for my brand.",
   },
   {
     label: "Make it up to date",
@@ -125,7 +130,10 @@ function Home({ tool, setTool }: ToolProps) {
     <>
       <section className="hero">
         <h1>AI Video Ads Workflows</h1>
-        <p>The Hitrate team’s rules, concept types and video styles. Copy a prompt and paste it to your AI assistant.</p>
+        <p>
+          Built to be run by agents. Each concept gets its own agent, so several are made at once. You pick the ideas and
+          approve the pictures and the budget. <Link to="/agents">See how it works</Link>
+        </p>
         <div className="commands">
           {COMMANDS.map(({ label, text }) => (
             <div key={label} className="command">
@@ -290,6 +298,45 @@ function Workflow({ doc }: { doc: Doc }) {
   );
 }
 
+/** Who hands work to whom, then each agent's prompt. */
+function Agents() {
+  return (
+    <>
+      <Head title="Agents">
+        The whole workflow runs in agents, and several concepts are made at once. You make the decisions; they write the
+        prompts, make the videos and check them.
+      </Head>
+      <ol className="crew">
+        <li><h2>You</h2><p>Pick the ideas. Approve the pictures and the budget.</p></li>
+        <li><h2>Lead</h2><p>Plans the batch and collects the questions.</p></li>
+        <li className="side-by-side">
+          {[1, 2, 3].map((number) => (
+            <div key={number}><h2>Concept {number}</h2><p>Script to export, in its own folder.</p></div>
+          ))}
+        </li>
+        <li><h2>Checker</h2><p>Did not make it, so it sees the faults.</p></li>
+        <li><h2>You</h2><p>Judge the finished videos.</p></li>
+      </ol>
+      <ol className="path">
+        {AGENTS.map(({ id, head, body }) => (
+          <li key={id}>
+            <h2>{head.title}</h2>
+            <p className="lead">{head.summary}</p>
+            <dl>
+              <dt>Who uses it</dt>
+              <dd>{head.who}</dd>
+            </dl>
+            <div className="prompt">
+              <CopyButton small label="Copy prompt" name={head.title!} text={() => body} />
+              <pre tabIndex={0} aria-label={`Prompt: ${head.title}`}>{body}</pre>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </>
+  );
+}
+
 function AnimationPage({ doc }: { doc: Doc }) {
   return (
     <div className="detail">
@@ -355,6 +402,7 @@ function Page({ path, ...tools }: { path: string } & ToolProps) {
   const doc = (docs: Doc[]) => docs.find((item) => item.id === id);
   if (path === "/") return <Home {...tools} />;
   if (path === "/editing") return <Editing {...tools} />;
+  if (path === "/agents") return <Agents />;
   if (path === "/repos") return <Repos />;
   if (path === "/animation")
     return (

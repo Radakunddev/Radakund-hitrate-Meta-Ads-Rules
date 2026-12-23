@@ -178,3 +178,14 @@ dd .mark { display: inline-block; vertical-align: -5px; margin-right: .45rem; }
 .flow .model { flex-wrap: wrap; } .flow .model span { display: inline-flex; gap: .4rem; }
 .aside { font-size: .42em; font-weight: 500; font-stretch: 100%; letter-spacing: 0; color: var(--soft); display: inline-block; vertical-align: middle; }
 h2 .aside { font-size: .55em; }
+.crew { list-style: none; padding: 0; display: grid; gap: 1.6rem; margin: .5rem 0 3.5rem; }
+.crew > li:not(.side-by-side), .crew .side-by-side > div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; }
+.crew > li { position: relative; }
+.crew > li + li::before { content: "↓"; position: absolute; left: 0; right: 0; top: -1.5rem; text-align: center; line-height: 1.4rem; color: var(--yellow); }
+.crew .side-by-side { display: grid; gap: .5rem; }
+.crew h2 { font-size: 1.1rem; }
+.crew p { color: var(--soft); font-size: .92rem; margin-top: .25rem; }
+@media (min-width: 900px) {
+  .crew { grid-template-columns: 1fr 1fr 1.3fr 1fr 1fr; align-items: center; gap: 2rem; }
+  .crew > li + li::before { content: "→"; left: -2rem; right: auto; width: 2rem; top: 50%; translate: 0 -50%; }
+}
