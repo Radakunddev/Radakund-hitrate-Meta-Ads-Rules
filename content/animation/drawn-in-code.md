@@ -5,6 +5,7 @@ pictures: None, Python draws every frame
 video: None, ffmpeg joins the frames
 best: Tests with no credits, Fixed characters, Exact timing
 summary: An inked cartoon that Claude draws as code, with no image or video model.
+sample: none
 ---
 
 ## The look
@@ -28,7 +29,7 @@ When the exact timing or a completely fixed character matters more than rich mov
 
 ## How the sample was made
 
-Python for every frame, ffmpeg for the video. The sample is a silent look test.
+Python for every frame, ffmpeg for the video. It does not look good enough yet, so it is off the website.
 
 ## Never
 
