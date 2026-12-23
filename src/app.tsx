@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  AGENTS, ANIMATION, CONCEPTS, PRO_TIPS, REPOS, RULES, SAMPLES, WORKFLOWS,
+  AGENTS, ANIMATION, CONCEPTS, PRO_TIPS, REPOS, TIPS, RULES, SAMPLES, WORKFLOWS,
   animationPrompt, conceptPrompt, list, rulePrompt, steps, workflowPrompt, type Doc,
 } from "./content";
 import { Flow, Logos } from "./flow";
@@ -357,7 +357,18 @@ function Agents() {
       <section className="tips">
         <h2>{PRO_TIPS!.head.title}</h2>
         <p>{PRO_TIPS!.head.summary}</p>
-        <Text>{PRO_TIPS!.body}</Text>
+        {TIPS.map(({ name, text, prompt }) => (
+          <div key={name}>
+            <h3>{name}</h3>
+            <Text>{text}</Text>
+            {prompt && (
+              <div className="prompt">
+                <CopyButton small label="Copy prompt" name={name} text={() => prompt} />
+                <pre tabIndex={0} aria-label={`Prompt: ${name}`}>{prompt}</pre>
+              </div>
+            )}
+          </div>
+        ))}
       </section>
     </>
   );

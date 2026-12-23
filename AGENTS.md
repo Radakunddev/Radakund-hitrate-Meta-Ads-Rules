@@ -22,6 +22,6 @@ This playbook is made to be run by agents: one lead, one agent for each concept,
 - Make the ads in a project folder of their own, never inside this repository.
 - Say what you checked and what you could not check.
 
-Two computers, a server, or working from a phone: `content/pro-tips.md`. These are extras for people who have them. Do not suggest them as the normal way.
+A link to a video whose style they want, two computers, a server, or working from a phone: `content/pro-tips.md`. These are extras, not the normal way.
 
 To change this repository itself, read `README.md`.

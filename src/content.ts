@@ -44,6 +44,13 @@ export const AGENTS = read(
 export const [PRO_TIPS] = read(
   import.meta.glob("../content/pro-tips.md", { eager: true, query: "?raw", import: "default" }),
 );
+const FENCE = /^```\n([\s\S]*?)\n```$/m;
+/** Each "### " part of the tips, with its prompt if it has one. */
+export const TIPS = PRO_TIPS!.body.split(/^### /m).slice(1).map((part) => ({
+  name: part.split("\n")[0]!,
+  text: part.slice(part.indexOf("\n")).replace(FENCE, "").trim(),
+  prompt: FENCE.exec(part)?.[1],
+}));
 export type Step = { name: string; model: string; from: string; result: string; text: string; prompt: string };
 export const steps = (doc: Doc): Step[] =>
   doc.body.split(/^## /m).slice(1).map((part) => {
@@ -53,7 +60,7 @@ export const steps = (doc: Doc): Step[] =>
       return found[1]!;
     };
     const text = part.slice(part.indexOf("\n\n")).trim();
-    const prompt = /^```\n([\s\S]*?)\n```$/m.exec(text);
+    const prompt = FENCE.exec(text);
     return {
       name: part.split("\n")[0]!,
       model: field("Model"),

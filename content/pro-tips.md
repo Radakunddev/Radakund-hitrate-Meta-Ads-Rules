@@ -1,7 +1,30 @@
 ---
 title: Pro tips
-summary: Not for everyone, and nothing here is needed. For people who have the extra machine or want to work from anywhere.
+summary: Extras, not rules. Some need a second machine or a special setup, so take only what fits you.
 ---
+
+### Copy a style from Pinterest or YouTube
+
+Found a video whose style you love? Send Claude the link and ask for your video in exactly that style. One to three videos in the same style work better than a long description.
+
+- If Claude cannot open the link, send a screen recording or a few screenshots of it.
+- Take the style, not the content: no faces, characters, logos, footage or music from the reference.
+
+```
+Make my video in exactly the same style as this reference.
+
+REFERENCE: [Pinterest or YouTube link, one to three of them]
+MY VIDEO: [what it is about, or the script]
+WHAT I LIKE IN IT: [optional: the light, the pace, the captions]
+
+1. Open the reference and look at it before you write anything: the first second, one frame from every shot, and the frames around the cuts. If you cannot open it, say so and ask me for a screen recording. Never guess the style from the title.
+2. Write down what you see, in measurable words: light and its direction, colours with hex codes, lens and camera height, camera movement, framing, materials and texture, how things move, the length of each shot, the kind of cuts, the font, size and place of the text, and the sound.
+3. Tell me in one line what makes this style recognisable. Name the technique, and say which picture model, video model or editing program can make it.
+4. Write every prompt from that description. Make one test picture or one short shot first, and put it beside a frame of the reference. List the differences and fix them. Show me both and wait for my yes before you make the rest.
+5. Make the whole video in the same style, 1080×1920, and compare it with the reference again at the end.
+
+Copy only the style. Do not reuse the reference's people, characters, logos, footage, music or words.
+```
 
 ### Run it on two computers
 

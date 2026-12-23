@@ -6,7 +6,7 @@ The Hitrate team's rules, concept types and video styles for Meta ads, with a we
 |---|---|
 | `content/rules/` | The rules. `base-rules.md` is the start; the others go deeper, one step each. |
 | `content/agents/` | The prompts agents work from: the lead, one agent for each concept, the checker, the notes round. |
-| `content/pro-tips.md` | Extras for special setups: two computers, a server, working from a phone. Not rules. |
+| `content/pro-tips.md` | Extras, not rules: copying a style from a Pinterest or YouTube link, two computers, a server, working from a phone. |
 | `content/workflow/` | The tutorial: every step in order, with the model for each. One file for live action, one for animation. |
 | `content/concepts/` | One file per concept type: structure, rules, what worked. |
 | `content/animation/` | One system prompt per animation style. |
