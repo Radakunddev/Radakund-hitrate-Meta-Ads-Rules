@@ -57,7 +57,7 @@ You get: 9:16 clips, one take each
 
 | What is in the shot | Model |
 |---|---|
-| One person talks straight to the lens, close up | Gemini Omni Flash 1.2 |
+| One person talks straight to the lens, close up | Gemini Omni Flash 1.2 or Happy Wan: both are good, Omni is a little better |
 | People talk in a scene: skit, podcast, car, walk-around | Happy Wan |
 | Nobody talks: a reaction, an action, b-roll | Happy Wan |
 | Several shots in one clip, or a designed camera move | Happy Wan |

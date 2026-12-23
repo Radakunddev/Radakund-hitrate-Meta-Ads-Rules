@@ -62,7 +62,7 @@ const RECIPES: [steps: MakingStep[], ids: string][] = [
     [
       sheet,
       step("frame", "Starting frame", "GPT Image 2", "The person at their desk, as their propped phone sees them."),
-      step("clip", "Video", models.video, "One line per clip of 5 to 6 seconds, for the best lip sync."),
+      step("clip", "Video", models.video, "Both are good, so pick for the shot. Omni is a little better up close to the lens. One line per clip of 5 to 6 seconds."),
       edit,
     ],
     "talking-head",

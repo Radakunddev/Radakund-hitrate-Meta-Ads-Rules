@@ -3,7 +3,7 @@ title: Talking head
 order: 1
 group: People on camera
 summary: One person talks to a propped phone, the way they would tell a colleague.
-video: Gemini Omni Flash 1.2
+video: Gemini Omni Flash 1.2 or Happy Wan
 fits: Any B2B niche: trades, clinics, agencies, insurance, tax, mortgage, software. Apps too.
 age: All ages. Cast someone close to the viewer's own age.
 ai: real

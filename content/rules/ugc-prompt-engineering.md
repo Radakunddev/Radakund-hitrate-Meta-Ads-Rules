@@ -22,7 +22,7 @@ The goal is to make AI-generated content indistinguishable from real phone foota
 | UGC stills, element frames, location frames | GPT Image 2 | `gptImage2` | 9:16. Follow the STILL IMAGES rules below. |
 | Edit a picture and keep the face | Nano Banana Pro | `pro` | One pass from the original, never output-of-output. |
 | Stylised look (game, cartoon) frames and sheets | GPT Image 2.6 Sunburst | `sunburst` | Used for a video-game cutscene look. |
-| One person talking straight to camera, close up (UGC talking head) | Gemini Omni Flash 1.2 | `omni12` | Best lip sync up close. 3–15 s. The first reference picture is the first frame. |
+| One person talking straight to camera, close up (UGC talking head) | Gemini Omni Flash 1.2 or Happy Wan | `omni12` / `happyWan` | Both are good, so choose by the shot. Omni has slightly better lip sync up close. 3–15 s. The first reference picture is the first frame. |
 | People talking in a scene: skit, podcast, walk-around, car | Happy Wan | `happyWan` | 9:16, 720p, 2–45 s, sound, up to 10 reference pictures. Keep speaking clips 5–10 s. |
 | Nobody talks, one shot: reaction, action, b-roll | Happy Wan | `happyWan` | Mouth closed, said plainly (see Mouth Control). |
 | Several shots in one clip, or a designed camera move | Happy Wan | `happyWan` | Labelled CUT blocks. |
@@ -31,7 +31,7 @@ The goal is to make AI-generated content indistinguishable from real phone foota
 | Music bed | ElevenLabs Music v2.5 (Higgsfield `elevenlabs_music_v2_5`) or a licensed track | | Instrumental, about 45 s, 2 takes. |
 
 **Which video model:**
-- One person talking straight to the lens, close up → **Omni Flash 1.2**.
+- One person talking straight to the lens, close up → **Omni Flash 1.2 or Happy Wan**. Both are good; Omni is a little better.
 - People talking in a scene (skit, podcast, walk-around, in a car) → **Happy Wan**.
 - Nobody talks: one silent shot → **Happy Wan**; several shots or a camera move → **Happy Wan** too, with labelled CUT blocks.
 
@@ -295,7 +295,7 @@ For a spoken line in a moving scene, replace the silent line with the voice desc
 
 ### When the Character DOES Talk
 
-Close-up to the lens → Omni Flash 1.2. Talking inside a scene → Happy Wan. Seedance (and the retired Kling) lip sync is unreliable and often uncanny: keep their characters silent and put the voice-over or captions on in post.
+Close-up to the lens → Omni Flash 1.2 or Happy Wan. Talking inside a scene → Happy Wan. Seedance (and the retired Kling) lip sync is unreliable and often uncanny: keep their characters silent and put the voice-over or captions on in post.
 
 #### Female Voice Delivery — UGC Speech Style
 
@@ -488,7 +488,7 @@ Not our recommended model any more: new videos go to Happy Wan, which does multi
 - A moving POV goes through a space (hallway → offices), or the shot needs a designed camera move
 - Complex action where character continuity matters less than scene authenticity
 
-Not for close-up talking (lip sync unreliable): talking heads go to Omni Flash 1.2, talking scenes to Happy Wan. The CUT-block structure below works for Happy Wan multi-shot clips as well.
+Not for close-up talking (lip sync unreliable): talking heads go to Omni Flash 1.2 or Happy Wan, talking scenes to Happy Wan. The CUT-block structure below works for Happy Wan multi-shot clips as well.
 
 ### Seedance Prompt Structure
 

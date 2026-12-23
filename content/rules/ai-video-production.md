@@ -89,7 +89,7 @@ Walk-arounds, skits, day-in-the-life stories and dialogue scenes that move throu
 
 | What's in the shot | Model | Key in Lumen Brain |
 |---|---|---|
-| One person talking straight to camera, close up | Gemini Omni Flash 1.2 | `omni12` |
+| One person talking straight to camera, close up | Gemini Omni Flash 1.2 or Happy Wan: both are good, Omni is a little better | `omni12` / `happyWan` |
 | People talking in a scene: skit, podcast, walk-around, in a car | Happy Wan | `happyWan` |
 | Nobody talks, one shot: reaction, action, b-roll | Happy Wan | `happyWan` |
 | Several shots in one clip, or a designed camera move | Happy Wan | `happyWan` |
