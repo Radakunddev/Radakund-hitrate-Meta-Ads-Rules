@@ -3,6 +3,10 @@ title: UGC skit, from sheets
 order: 13
 group: Stories and conversations
 summary: Real-looking people play one conflict straight, in one place.
+fits: Home services, trades, trucking, office teams, local businesses. Buyers who trust people more than brands.
+skip: Luxury, beauty and fashion that live on looks. Topics where a joke hurts, such as illness, debt or loss.
+when: A problem that shows up as an argument, a missed call or a lost job.
+seen: Our strongest format with home service owners: top watch time and conversions.
 ---
 
 ## Structure

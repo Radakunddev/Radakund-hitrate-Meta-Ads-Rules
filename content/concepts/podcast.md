@@ -3,6 +3,10 @@ title: Podcast
 order: 16
 group: Stories and conversations
 summary: Two people talk in a studio, and the listener asks what the viewer would.
+fits: Products that need belief and explanation: software, finance, health, business services, courses.
+skip: Impulse buys, and products whose whole point is how they look.
+when: A new idea, a doubt to answer, or a higher price. Good for people who already know the problem.
+seen: Strong with home service owners. Reviewers rated it best for being believed and understood.
 ---
 
 ## Structure

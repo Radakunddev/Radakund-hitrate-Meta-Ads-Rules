@@ -3,6 +3,9 @@ title: Microdrama
 order: 14
 group: Stories and conversations
 summary: A short soap opera about love, jealousy, betrayal or pride.
+fits: Audiences that like soaps and gossip: beauty, dating, home, family, consumer apps. Owners too, when the drama starts at home.
+skip: Formal niches such as law, medicine or banking. Products that need a long explanation.
+when: A product that causes a happy misunderstanding, or solves something between two people.
 ---
 
 ## Structure

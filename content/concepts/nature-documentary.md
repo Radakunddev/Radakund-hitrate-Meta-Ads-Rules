@@ -4,6 +4,10 @@ asked: National Geographic, Planet Earth, David Attenborough
 order: 31
 group: Mock formats
 summary: People doing everyday things, filmed and narrated like wildlife.
+fits: Trades and offices with habits everyone recognises. Pets, parents, hobbies.
+skip: Serious or sensitive subjects, and offers that must be explained fast.
+when: People who don't yet know they have the problem.
+seen: We use it at the earliest stage, for people who don't see the problem yet.
 ---
 
 ## Structure

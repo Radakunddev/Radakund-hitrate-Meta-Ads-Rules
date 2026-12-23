@@ -5,6 +5,10 @@ asked: Mickey Mouse, Steamboat Willie, Cuphead, Betty Boop
 order: 36.5
 group: Animated and impossible
 summary: Rubber limbs, white gloves and film grain, with a very modern problem.
+fits: Trades, small offices, coffee, food, barbers. Buyers over about 30 who like old things.
+skip: Products sold by colour, very young audiences, serious medical subjects.
+when: Family trouble, gossip and quick gags with a modern product in the middle.
+seen: Reviewers loved this look and say people enjoy nostalgia now.
 ---
 
 ## Structure

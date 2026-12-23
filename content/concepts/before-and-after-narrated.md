@@ -3,6 +3,9 @@ title: Before and after, narrated
 order: 18.7
 group: Stories and conversations
 summary: Two lives on one split screen, and one narrator who compares them.
+fits: Cleaning, renovation, organising, office work, education.
+skip: Weight, skin or medical results: ad platforms limit before and after there.
+when: A change you can see, plus a reason that needs a voice.
 ---
 
 ## Structure

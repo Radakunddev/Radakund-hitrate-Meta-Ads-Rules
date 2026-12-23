@@ -253,3 +253,11 @@ h2 .aside { font-size: .55em; }
   .scene > * + *::before { content: "↓"; left: 50%; top: -1.6rem; translate: -50% -50%; }
   .pair { flex-direction: column; gap: 1.2rem; }
 }
+
+.fit { margin-top: 2.6rem; }
+.fit dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 1rem 2.4rem; margin: 1rem 0 0; }
+.fit div { border-top: 1px solid var(--line); padding-top: .8rem; }
+.fit dt { color: var(--text); font-weight: 700; margin-bottom: .2rem; }
+.fit dd { color: var(--soft); }
+.fit .yes dt::before { content: "✓ "; color: #4bd07f; }
+.fit .no dt::before { content: "✕ "; color: #ff6b6b; }

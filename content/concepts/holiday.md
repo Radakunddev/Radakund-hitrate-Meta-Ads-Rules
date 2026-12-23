@@ -3,6 +3,9 @@ title: Seasonal story, spoken
 order: 61
 group: Choosing and offers
 summary: The usual problem, in the days when time off matters most. The sample is Christmas.
+fits: Family, gifts, food, travel, and any business with a year-end rush.
+skip: Businesses where the season changes nothing, and ads that must run all year.
+when: Two to six weeks before the season, when time matters most.
 ---
 
 ## Structure

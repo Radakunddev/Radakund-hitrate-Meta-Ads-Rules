@@ -4,6 +4,10 @@ order: 25
 group: Text on screen
 summary: Two columns over one moving clip, with music and no voice. A lesson in every line.
 pictures: none
+fits: Owners, sales, fitness, skincare, cooking, any skill people want to improve.
+skip: Products with no right way to use them, and luxury brands.
+when: Tips you can read without sound. Good at the first touch.
+seen: Comparisons of good and bad convert, because people want to learn something.
 ---
 
 ## Structure

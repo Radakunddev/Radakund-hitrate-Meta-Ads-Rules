@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import {
   AGENTS, ANIMATION, CONCEPTS, FOLDERS, REPOS, RULES, SAMPLES, WORKFLOWS,
-  animationPrompt, conceptPrompt, list, rulePrompt, steps, workflowPrompt, type Doc,
+  animationPrompt, conceptPrompt, fit, list, rulePrompt, steps, workflowPrompt, type Doc,
 } from "./content";
 import { Flow, Logos } from "./flow";
 import { Link, usePath } from "./router";
@@ -405,6 +405,19 @@ function DocPage({ doc, docs, folder, prompt, label }: { doc: Doc; docs: Doc[]; 
         <div className="samples">
           {sampleClips(doc.id).map((files) => <Player key={files.video} files={files} />)}
         </div>
+      )}
+      {folder === "concepts" && (
+        <section className="fit">
+          <h2>Who it is for</h2>
+          <dl>
+            {fit(doc).map(([name, text], at) => (
+              <div key={name} className={["yes", "no"][at]}>
+                <dt>{name}</dt>
+                <dd>{text}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
       )}
       {folder === "concepts" && <Flow id={doc.id} />}
       <Text>{doc.body}</Text>

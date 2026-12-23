@@ -3,6 +3,10 @@ title: Wrong and right, spoken
 order: 18.5
 group: Stories and conversations
 summary: Two people do the same job. One does it the hard way and is proud of it, the other knows better.
+fits: People who want to get better at something: owners, sales, fitness, skincare, cooking, parenting.
+skip: Pure entertainment or fashion, and subjects where "wrong" sounds like blame.
+when: A common mistake with a simple fix.
+seen: Comparisons of good and bad convert, because people want to learn something.
 ---
 
 ## Structure

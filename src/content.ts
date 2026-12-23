@@ -108,6 +108,14 @@ const TEXT_LIST = `TEXT ON SCREEN (1080×1920)
 const plain = (doc: Doc) => doc.head.plain ?? doc.head.title;
 const NAMES = "If I name a studio, film, game or character, I only mean its look. Think about what makes that look, and write the technique, materials, light and movement into the picture and video prompts, never the name.";
 
+/** Who a concept type suits. "seen" is only there when our own work showed it; the rest is advice. */
+export const fit = ({ head }: Doc): [name: string, text: string][] => [
+  ["Recommended for", head.fits!],
+  ["Not recommended for", head.skip!],
+  ["Works well when", head.when!],
+  head.seen ? ["What we have seen", head.seen] : ["How sure we are", "Our advice. We have made it, but have no results to show yet."],
+];
+
 /** A concept type as a brief to paste: my product first, then the rules of the format. */
 export const conceptPrompt = (doc: Doc) => `Write a vertical video ad concept for Meta in this format: ${plain(doc)}.
 ${doc.head.summary}
@@ -119,6 +127,10 @@ MY BRAND
 - Offer and call to action: [what they get, and whether it is free]
 - Words and claims to avoid: [banned words, claims without a source]
 If a line is empty, ask me for it before you write.
+
+WHO THIS FORMAT SUITS
+${fit(doc).map(([name, text]) => `- ${name}: ${text}`).join("\n")}
+If my brand or audience is on the not recommended side, say so first and suggest a better format. I decide.
 
 THE FORMAT
 ${doc.body}

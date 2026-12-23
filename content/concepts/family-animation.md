@@ -5,6 +5,10 @@ asked: Disney, Pixar, DreamWorks
 order: 37
 group: Animated and impossible
 summary: A story in the big-studio 3D look: rounded, expressive characters and one real feeling. Any audience, any topic.
+fits: Family, home, education, health, insurance, local services. Broad audiences.
+skip: Brands that need an edge, and niche experts who want proof first.
+when: One real feeling: missing someone, being tired, being proud.
+seen: Many brands use this look, so watch for fatigue.
 ---
 
 ## Structure

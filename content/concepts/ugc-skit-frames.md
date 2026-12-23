@@ -3,6 +3,9 @@ title: UGC skit, from frames
 order: 13.5
 group: Stories and conversations
 summary: The same kind of skit, shot by shot: every clip starts from a finished picture of the person in the place.
+fits: The same buyers as the other skit: services, trades, office teams.
+skip: Stories that move through many places, and luxury products.
+when: One room, a short exchange, and a scene that must look exactly as you planned it.
 ---
 
 ## Structure

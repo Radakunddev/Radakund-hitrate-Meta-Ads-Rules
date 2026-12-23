@@ -3,6 +3,9 @@ title: Talking head
 order: 1
 group: People on camera
 summary: One person talks to a propped phone, the way they would tell a colleague.
+fits: Nearly every niche. Strongest for local services, software for small teams, and health or beauty sold on trust.
+skip: Products people must see working, and brands with no speaker the buyer would believe.
+when: One clear problem and one change. Good as the plain, safe version in any set.
 ---
 
 ## Structure

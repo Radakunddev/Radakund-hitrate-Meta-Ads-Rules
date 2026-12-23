@@ -5,6 +5,10 @@ asked: GTA, GTA 6, Grand Theft Auto
 order: 39
 group: Animated and impossible
 summary: Any everyday problem played as a mission in an open-world game.
+fits: Younger men, drivers, sales, trades, games, food delivery, cars.
+skip: Older audiences who don't play, luxury, health, products for children.
+when: Daily tasks with a goal, a deadline and a reward.
+seen: The look was liked. No results yet.
 ---
 
 ## Structure

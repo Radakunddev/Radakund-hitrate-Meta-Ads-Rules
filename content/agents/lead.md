@@ -14,7 +14,7 @@ START
 4. Check that each tool answers. Tell me what is missing and what you would use instead.
 
 PITCH, THEN WRITE
-5. Pitch one-line ideas, about twice as many as we need. Each names its concept type from content/concepts/ and one audience segment. Stop and let me pick.
+5. Pitch one-line ideas, about twice as many as we need. Each names its concept type from content/concepts/ and one audience segment. Read the top of the type's file first: fits, skip and when say which niches and products it suits. If a type is on the skip side for this brand, leave it out or tell me why you would still try it. Stop and let me pick.
 6. Write all the ones I picked: one body, the hooks and the end card each. Correct them until I have approved every one. Production starts only then. That is why it is fast: nobody stops in the middle to rewrite a script.
 
 SET UP THE FOLDERS

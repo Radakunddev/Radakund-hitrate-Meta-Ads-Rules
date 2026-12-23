@@ -3,6 +3,9 @@ title: Walk-around
 order: 17
 group: Stories and conversations
 summary: Someone walks and talks through the place while the product gets on with the job.
+fits: Places with something to see: workshops, warehouses, clinics, restaurants, offices, gyms.
+skip: Businesses that are only a laptop, and products with a single use.
+when: One product that does several jobs in one place.
 ---
 
 ## Structure

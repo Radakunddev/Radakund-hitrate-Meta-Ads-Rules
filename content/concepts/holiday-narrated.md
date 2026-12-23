@@ -3,6 +3,9 @@ title: Seasonal story, narrated
 order: 61.5
 group: Choosing and offers
 summary: One person tells their own holiday season over silent clips.
+fits: Owners and parents who miss the holiday because of work. Family, gifts, travel.
+skip: Businesses where the season changes nothing, and ads that must run all year.
+when: A quieter seasonal story about getting home on time.
 ---
 
 ## Structure

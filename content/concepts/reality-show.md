@@ -4,6 +4,10 @@ asked: Love Island, The Bachelor
 order: 33
 group: Mock formats
 summary: The options people choose between turn up as contestants.
+fits: Markets with many similar options: agencies, apps, insurance, dating, beauty.
+skip: Formal niches, and products without rivals.
+when: Showing why the usual choices fail, one by one.
+seen: Made at a reviewer's request. No results yet.
 ---
 
 ## Structure

@@ -3,6 +3,9 @@ title: Narrated 3D film
 order: 40
 group: Animated and impossible
 summary: A short 3D film in any look, carried by one voice.
+fits: Finance, insurance, security, software, health. Subjects with something at stake.
+skip: Small, funny problems, and products people want to see on real people.
+when: A problem nobody can film: lost files, risk, data, time.
 ---
 
 ## Structure

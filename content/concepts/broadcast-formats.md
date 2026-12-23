@@ -3,6 +3,10 @@ title: TV and camera formats
 order: 34
 group: Mock formats
 summary: A format everyone knows at once, such as a weather report, a dashcam or a game show, used for your message.
+fits: Trades with daily surprises: roofing, delivery, driving, restaurants, shops.
+skip: Luxury and beauty, and products that need a calm explanation.
+when: People who know the problem but don't look for a solution yet.
+seen: We used the weather report for people who already feel the problem.
 ---
 
 ## Structure

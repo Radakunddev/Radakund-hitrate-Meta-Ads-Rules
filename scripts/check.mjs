@@ -55,7 +55,12 @@ for (const folder of ["content/animation", "content/concepts"])
 const styles = readdirSync("src/styles").filter((name) => name.startsWith("data-"))
   .flatMap((name) => [...readFileSync(`src/styles/${name}`, "utf8").matchAll(/^    id: "([^"]+)"/gm)].map((match) => match[1]));
 const samples = Object.entries(JSON.parse(readFileSync("content/samples.json", "utf8")));
-for (const [id] of samples) if (!existsSync(`content/concepts/${id}.md`)) problems.push(`samples.json: no concept type "${id}"`);
+for (const [id] of samples) {
+  const file = `content/concepts/${id}.md`;
+  if (!existsSync(file)) problems.push(`samples.json: no concept type "${id}"`);
+  else for (const key of ["fits", "skip", "when"])
+    if (!new RegExp(`^${key}: \\S`, "m").test(readFileSync(file, "utf8"))) problems.push(`${file}: no "${key}" line`);
+}
 const fan = [...readFileSync("src/app.tsx", "utf8").match(/const FAN = \[(.*?)\]/s)[1].matchAll(/"([^"]+)"/g)].map((match) => match[1]);
 const animation = readdirSync("content/animation").map((name) => name.replace(".md", ""));
 const played = animation.filter((id) => !/^sample: none$/m.test(readFileSync(`content/animation/${id}.md`, "utf8")));
