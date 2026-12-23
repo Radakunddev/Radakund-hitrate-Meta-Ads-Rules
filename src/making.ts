@@ -48,8 +48,9 @@ const located = [sheet, place, step("clip", "Video", "Happy Wan", "The sheets an
 const behindText = [start, still, textEdit];
 
 const RECIPES: [steps: MakingStep[], ids: string][] = [
-  [moving, "microdrama the-best-person-quits day-in-my-life walk-around holiday"],
-  [[sheet, scene, textEdit], "before-and-after wrong-and-right"],
+  [moving, "microdrama the-best-person-quits day-in-my-life walk-around holiday wrong-and-right-talk"],
+  [[sheet, scene, textEdit], "before-and-after"],
+  [[step("clip", "Video", "Happy Wan", "One phone clip with movement in the top part. Made from the prompt alone, with no picture."), textEdit], "wrong-and-right"],
   [placed, "podcast ugc-skit broadcast-formats product-against-the-usual"],
   [located, "movie-trailer reality-show"],
   [
@@ -74,7 +75,7 @@ export const makingOf = (id: string): MakingStep[] => {
 };
 
 /** The sample the pictures belong to, when it is not the first one. */
-const SAMPLE: Record<string, number> = { microdrama: 2, "nature-documentary": 3, "talking-head": 2, "wrong-and-right": 2 };
+const SAMPLE: Record<string, number> = { microdrama: 2, "nature-documentary": 3, "talking-head": 2 };
 export const madeSample = (id: string) => `${id}-${SAMPLE[id] ?? 1}`;
 
 /** Samples on the page that were made before we moved to Happy Wan. */

@@ -129,10 +129,10 @@ export function Text({ children }: { children: string }) {
   return <div className="text" dangerouslySetInnerHTML={{ __html: html }} />;
 }
 
-export function Head({ title, children }: { title: string; children?: ReactNode }) {
+export function Head({ title, aside, children }: { title: string; aside?: string; children?: ReactNode }) {
   return (
     <header className="head">
-      <h1>{title}</h1>
+      <h1>{title}{aside && <> <small className="aside">{aside}</small></>}</h1>
       {children && <p>{children}</p>}
     </header>
   );

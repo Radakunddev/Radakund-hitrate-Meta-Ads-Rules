@@ -1,8 +1,9 @@
 ---
-title: Wrong and right
+title: Wrong and right, text list
 order: 25
 group: Text on screen
-summary: Two columns, one pair per row, and a lesson in every line.
+summary: Two columns over one moving clip, with music and no voice. A lesson in every line.
+pictures: none
 ---
 
 ## Structure
@@ -15,7 +16,9 @@ summary: Two columns, one pair per row, and a lesson in every line.
 - Parallel sentences.
 - The right side is advice, not praise.
 - Two or three rows are enough on a phone.
-- Labels on top.
+- A red label over the wrong column, a green one over the right.
+- The whole list is there from the first frame to the last. The clip moves above and behind it.
+- Music only, at full level from the first frame.
 - Hook near the lower edge but in the safe area.
 - No recognisable rival UI.
 - A mirrored sentence is easy to remember: "You take notes, then forget them." / "The app takes notes, then reminds you."

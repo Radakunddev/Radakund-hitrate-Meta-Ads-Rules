@@ -51,7 +51,7 @@ const played = animation.filter((id) => !/^sample: none$/m.test(readFileSync(`co
 const steps = samples.flatMap(([id]) => ["sheet", "frame"].map((kind) => `public/media/steps/${id}-${kind}.webp`));
 if (existsSync("public/media")) {
   for (const [id] of samples)
-    if (!steps.some((file) => file.includes(`/${id}-`) && existsSync(file))) problems.push(`${id} has no sheet or frame in public/media/steps`);
+    if (!/^pictures: none$/m.test(readFileSync(`content/concepts/${id}.md`, "utf8")) && !steps.some((file) => file.includes(`/${id}-`) && existsSync(file))) problems.push(`${id} has no sheet or frame in public/media/steps`);
   const want = [
     ...styles.flatMap((id) => ["mp4", "loop.mp4", "webp", "jpg"].map((end) => `public/media/editing/${id}.${end}`)),
     ...samples.flatMap(([id, count]) => Array.from({ length: count }, (_, at) => `${id}-${at + 1}`))

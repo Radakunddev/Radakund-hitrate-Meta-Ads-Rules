@@ -153,7 +153,7 @@ function Home({ tool, setTool }: ToolProps) {
       </section>
       <section className="block">
         <div className="bar">
-          <h2>Editing styles</h2>
+          <h2>Editing styles <small className="aside">(Works with every tool)</small></h2>
           <ToolSwitch tool={tool} onChange={setTool} />
         </div>
         <div className="wall">{STYLES.slice(0, 12).map((style) => styleCard(style, tool))}</div>
@@ -184,7 +184,7 @@ function Editing({ tool, setTool }: ToolProps) {
   });
   return (
     <>
-      <Head title="Editing styles">
+      <Head title="Editing styles" aside="(Works with every tool)">
         Each one is shown on the same sample video. Pick your program, then copy the prompt.
       </Head>
       <div className="tools">
