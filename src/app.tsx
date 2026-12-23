@@ -131,8 +131,8 @@ function Home({ tool, setTool }: ToolProps) {
       <section className="hero">
         <h1>AI Video Ads Workflows</h1>
         <p>
-          Built to be run by agents. Each concept gets its own agent, so several are made at once. You pick the ideas and
-          approve the pictures and the budget. <Link to="/agents">See how it works</Link>
+          Built to be run by agents. Each concept gets its own agent, so several are made at once. You approve
+          every concept first, then the pictures and the budget. <Link to="/agents">See how it works</Link>
         </p>
         <div className="commands">
           {COMMANDS.map(({ label, text }) => (
@@ -298,6 +298,16 @@ function Workflow({ doc }: { doc: Doc }) {
   );
 }
 
+/** The checks of content/rules/agent-feedback-loops.md, in a line each. */
+const LOOPS = [
+  ["Look", "Opens every picture and clip, and the frames at every changed cut."],
+  ["Listen", "Measures music, sound effects and loudness. Never guesses."],
+  ["Read", "Transcribes every clip and export, and compares it with the script."],
+  ["Same voice", "Compares all the clips of one person."],
+  ["Verify", "Size, length, black frames and loudness of every export."],
+  ["Learn", "Turns each note into a rule, so the fault does not come back."],
+] as const;
+
 /** Who hands work to whom, then each agent's prompt. */
 function Agents() {
   return (
@@ -307,11 +317,11 @@ function Agents() {
         prompts, make the videos and check them.
       </Head>
       <ol className="crew">
-        <li><h2>You</h2><p>Pick the ideas. Approve the pictures and the budget.</p></li>
-        <li><h2>Lead</h2><p>Plans the batch and collects the questions.</p></li>
+        <li><h2>You</h2><p>Pick the ideas and approve every concept, before production starts.</p></li>
+        <li><h2>Lead</h2><p>Starts an agent for each concept and collects the questions.</p></li>
         <li className="side-by-side">
           {[1, 2, 3].map((number) => (
-            <div key={number}><h2>Concept {number}</h2><p>Script to export, in its own folder.</p></div>
+            <div key={number}><h2>Concept {number}</h2><p>Pictures, clips, edit, export.</p></div>
           ))}
         </li>
         <li><h2>Checker</h2><p>Did not make it, so it sees the faults.</p></li>
@@ -319,11 +329,19 @@ function Agents() {
       </ol>
       <h2>Fast on one computer</h2>
       <ul className="fast">
+        <li>All concepts are written and approved before production starts, so nobody stops to rewrite a script.</li>
         <li>Pictures, clips and voices are made on the models’ servers, so every concept can wait for them at the same time.</li>
-        <li>While one concept’s clips are being made, another is written, checked or edited.</li>
+        <li>While one concept’s clips are being made, another is checked or edited.</li>
         <li>Only the edit and the final render use your computer. The concepts take turns.</li>
         <li>Questions come to you together, so one answer moves the whole batch.</li>
       </ul>
+      <h2>How the agents check their own work</h2>
+      <dl className="loops">
+        {LOOPS.map(([name, text]) => (
+          <div key={name}><dt>{name}</dt><dd>{text}</dd></div>
+        ))}
+      </dl>
+      <Link className="more loops-more" to="/rules/agent-feedback-loops">See every check in detail</Link>
       <ol className="path">
         {AGENTS.map(({ id, head, body }) => (
           <li key={id}>

@@ -14,7 +14,7 @@ START
 
 PITCH, THEN WRITE
 4. Pitch one-line ideas, about twice as many as we need. Each names its concept type from content/concepts/ and one audience segment. Stop and let me pick.
-5. Write only the ones I picked: one body, the hooks and the end card. Show them together. Wait for my yes.
+5. Write all the ones I picked: one body, the hooks and the end card each. Correct them until I have approved every one. Production starts only then. That is why it is fast: nobody stops in the middle to rewrite a script.
 
 SET UP THE FOLDERS
 6. Make one project folder, outside the playbook:
@@ -30,8 +30,8 @@ RUN THEM SIDE BY SIDE
 9. An agent works only in its own concept folder. Nobody changes brand.md, status.md or another concept.
 10. One computer is enough. Pictures, clips and voices are made on the models' servers, so all concepts can wait for them at the same time. Only the editing program and heavy renders use this computer: one concept at a time, and you give the turns.
 11. When agents stop for a decision, collect the questions into one message to me: pictures side by side, your pick for each, the cost of the next step. An agent that waits does not hold up the others.
-   Keep everything moving: while one concept's clips are being made, another is written, checked or edited. Start the edit of whichever concept has its clips first; do not wait for the whole batch.
-12. When a concept is exported, start a new agent with content/agents/checker.md. Never let the agent that made it check it.
+   Keep everything moving: while one concept's clips are being made, another is checked or edited. Start the edit of whichever concept has its clips first; do not wait for the whole batch.
+12. Every agent checks its own work after every step, with the loops in content/rules/agent-feedback-loops.md. Then, when a concept is exported, start a new agent with content/agents/checker.md. Never let the agent that made it check it.
 13. Send what failed back to its concept agent. After two failed rounds on the same fault, stop and show me.
 
 DELIVER
