@@ -1,8 +1,8 @@
 ---
-title: Puppets, clay and wool
+title: Puppets, spoken
 order: 38
 group: Animated and impossible
-summary: Handmade-looking characters in a tiny set.
+summary: Handmade puppets in a tiny set who say every line themselves.
 ---
 
 ## Structure
@@ -13,7 +13,7 @@ A tiny workplace, one problem, a gentle joke, a calm ending.
 
 - Keep the material consistent.
 - Mark heads by hand for captions.
-- Narration or a song suits it.
+- The puppets speak. No narrator.
 
 ## What worked and what did not
 

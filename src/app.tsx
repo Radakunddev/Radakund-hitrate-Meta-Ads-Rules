@@ -22,7 +22,7 @@ const SECTIONS = [
 ];
 
 /** The hooks that play in the start page's fan, each with its concept type. */
-const FAN = ["microdrama", "reality-show", "game-look", "retro-cartoon", "family-animation", "handmade-worlds", "nature-documentary"];
+const FAN = ["microdrama", "reality-show", "game-look", "retro-cartoon", "family-animation", "handmade-worlds", "nature-documentary-animated"];
 
 const REPO = "https://github.com/Radakunddev/Radakund-hitrate-Meta-Ads-Rules.git";
 /** What to paste to Claude Code: the whole repository, and later its newest version. */

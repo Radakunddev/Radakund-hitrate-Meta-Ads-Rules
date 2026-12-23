@@ -1,8 +1,8 @@
 ---
-title: Before and after
+title: Before and after, text list
 order: 26
 group: Text on screen
-summary: The same person or place in two states.
+summary: The same person in two states, side by side, with the lists on screen and only music.
 ---
 
 ## Structure
@@ -22,7 +22,6 @@ summary: The same person or place in two states.
 - Same object, scale and angle.
 - No unrelated beauty shot.
 - Loud labels: a red "Before", a green "After", bold white text.
-- In a stacked split, the dividing line sits exactly on the seam and the names stay up to the end.
 
 ## What worked and what did not
 

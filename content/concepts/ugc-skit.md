@@ -1,5 +1,5 @@
 ---
-title: UGC skit
+title: UGC skit, from sheets
 order: 13
 group: Stories and conversations
 summary: Real-looking people play one conflict straight, in one place.

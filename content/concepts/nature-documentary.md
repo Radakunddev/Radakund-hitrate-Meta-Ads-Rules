@@ -1,5 +1,5 @@
 ---
-title: Nature documentary
+title: Nature documentary, live action
 order: 31
 group: Mock formats
 summary: People at work, filmed and narrated like wildlife.
@@ -16,7 +16,7 @@ The creature in its habitat, its struggle, a new species of helper, peace.
 - Don't copy a famous presenter's voice.
 - One narrator voice for the whole film, hooks included.
 - People on screen keep their mouths closed.
-- Works in live action, wool, clay or 3D: see the animation styles.
+- Real-looking people in real workplaces. The animated version is its own type.
 
 ## What worked and what did not
 

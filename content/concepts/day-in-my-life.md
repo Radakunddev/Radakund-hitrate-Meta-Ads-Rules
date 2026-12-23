@@ -11,6 +11,7 @@ summary: A vlog with time stamps through one working day, problems included.
 
 ## Rules
 
+- One voice, the person's own, over clips where nobody speaks.
 - One trade only.
 - Problems come from research.
 - Each stop shows a new pain.

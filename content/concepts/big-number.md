@@ -1,8 +1,8 @@
 ---
-title: Big number confession
-order: 4
-group: People on camera
-summary: An owner opens with one absolute figure and tells what they did.
+title: Big number, text list
+order: 24.5
+group: Text on screen
+summary: One absolute figure and the list of what they did, over one moving clip with only music.
 ---
 
 ## Structure
