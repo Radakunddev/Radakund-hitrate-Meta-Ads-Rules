@@ -5,6 +5,7 @@ asked: Looney Tunes, Tom and Jerry, Tex Avery
 order: 1
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
+made: Seedance 2.5
 best: Skits, Trades, Comic arguments
 summary: Hand-inked cel cartoon with big caricatures and today's phones in their hands.
 ---
@@ -30,7 +31,7 @@ Dialogue only, with no narrator. Every line belongs to a character on screen. Op
 
 ## How the sample was made
 
-Sheets and frames in Sunburst at 1K, clips in Seedance 2.5. Happy Wan is the pick now.
+Sheets and frames in Sunburst at 1K, clips in Seedance 2.5.
 
 ## Never
 

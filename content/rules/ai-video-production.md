@@ -92,7 +92,7 @@ Walk-arounds, skits, day-in-the-life stories and dialogue scenes that move throu
 | One person talking straight to camera, close up | Gemini Omni Flash 1.2 | `omni12` |
 | People talking in a scene: skit, podcast, walk-around, in a car | Happy Wan | `happyWan` |
 | Nobody talks, one shot: reaction, action, b-roll | Happy Wan | `happyWan` |
-| Several shots in one clip, or a designed camera move | Happy Wan or Seedance 2.0 | `happyWan` / `seedance` |
+| Several shots in one clip, or a designed camera move | Happy Wan | `happyWan` |
 | 2D animated hooks and bodies | Happy Wan | `happyWan` |
 
 | Stills and sound | Model | Key in Lumen Brain |
@@ -105,7 +105,7 @@ Walk-arounds, skits, day-in-the-life stories and dialogue scenes that move throu
 | One voice for an on-camera person | ElevenLabs voice changer | `change_video_voice` |
 | Music bed | A licensed track or Eleven Music | |
 
-Picks as of December 2026. Models change monthly: re-test the shortlist every few weeks.
+Picks as of December 2026. The recommended video model is written in `content/models.json`. Models change monthly: re-test the shortlist every few weeks, and change the recommendation when a new one is better, for everything or for one type of video.
 
 ### Happy Wan
 
@@ -128,10 +128,12 @@ Picks as of December 2026. Models change monthly: re-test the shortlist every fe
 
 ### Seedance 2.0
 
+Not recommended for new videos any more: use Happy Wan. What we learned with it:
+
 - Multi-shot clips, cuts between rooms, a POV through a space, cinematic camera moves. Write labelled CUT blocks with times. Up to 9 reference pictures, named @Image1, @Image2 ….
 - Lip sync is unreliable: keep its characters silent or wide. Talking close-ups go to Omni, talking scenes to Happy Wan.
 - In reference mode, put a wide sheet on a 9:16 background first: with a 16:9 sheet it can return a 16:9 clip even when 9:16 is asked.
-- Happy Wan keeps the sheet faces better. For multi-shot, pick by look and test both.
+- Happy Wan keeps the sheet faces better, and does multi-shot clips too.
 
 ### Kling
 

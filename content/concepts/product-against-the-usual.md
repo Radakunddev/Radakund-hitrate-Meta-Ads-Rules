@@ -3,6 +3,7 @@ title: Product against the usual tool
 order: 18
 group: Stories and conversations
 summary: Two characters stand for the product and the thing people use now.
+video: Happy Wan
 fits: Crowded software markets, where everyone already uses some tool.
 age: 25 to 50, people who already use apps or AI tools.
 ai: real

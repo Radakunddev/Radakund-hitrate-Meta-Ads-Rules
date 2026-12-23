@@ -3,6 +3,7 @@ title: Seasonal story, spoken
 order: 61
 group: Choosing and offers
 summary: The usual problem, in the days when time off matters most. The sample is Christmas.
+video: Happy Wan
 fits: Any B2B niche with a year-end rush: trucking, tax, insurance, home services.
 age: 30 to 60, parents above all.
 ai: real

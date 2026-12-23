@@ -3,6 +3,7 @@ title: Wrong and right, spoken
 order: 18.5
 group: Stories and conversations
 summary: Two people do the same job. One does it the hard way and is proud of it, the other knows better.
+video: Happy Wan
 fits: People who want to get better at their work: owners, sales, office teams, creators.
 age: 25 to 60.
 ai: real

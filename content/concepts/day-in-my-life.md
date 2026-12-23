@@ -3,6 +3,7 @@ title: Day in my life
 order: 2
 group: People on camera
 summary: A vlog with time stamps through one day, problems included.
+video: Happy Wan
 fits: Owners of one trade: trucking, mortgage, tax, insurance, salons, trades. Creators, when the app is part of their day.
 age: 25 to 55.
 ai: real

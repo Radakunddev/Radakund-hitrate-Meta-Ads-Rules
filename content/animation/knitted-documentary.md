@@ -4,6 +4,7 @@ asked: Laika
 order: 3
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
+made: Happy Wan and Seedance 2.5
 best: Customer stories, Gentle humour, Older audiences
 summary: People, houses and trees all knitted from wool, filmed like a real tiny set.
 ---

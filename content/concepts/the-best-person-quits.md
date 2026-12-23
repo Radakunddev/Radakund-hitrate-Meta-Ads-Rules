@@ -3,6 +3,7 @@ title: Workplace drama
 order: 15
 group: Stories and conversations
 summary: A quiet, realistic scene in which someone at work has had enough. In the samples the best person hands in their notice.
+video: Happy Wan
 fits: Businesses with a team and routine paperwork: insurance, tax, mortgage, trucking, clinics, agencies.
 age: 35 to 60, people who have employees.
 ai: real

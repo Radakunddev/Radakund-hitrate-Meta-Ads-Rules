@@ -383,8 +383,9 @@ function AnimationPage({ doc }: { doc: Doc }) {
         <dl>
           <dt>Pictures</dt>
           <dd><Logos of={doc.head.pictures!} />{doc.head.pictures}</dd>
-          <dt>Video</dt>
+          <dt>{doc.head.made ? "Video, recommended now" : "Video"}</dt>
           <dd><Logos of={doc.head.video!} />{doc.head.video}</dd>
+          {doc.head.made && <><dt>This sample was made with</dt><dd>{doc.head.made}</dd></>}
           <dt>Best for</dt>
           <dd>{list(doc.head.best).join(", ")}</dd>
           {doc.head.asked && <><dt>Also asked for as</dt><dd>{doc.head.asked}</dd></>}

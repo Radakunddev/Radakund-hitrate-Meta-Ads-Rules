@@ -5,6 +5,7 @@ asked: Muppets, Sesame Street
 order: 4
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
+made: Seedance 2.5
 best: Skits, Learning something new, Gentle humour
 summary: Fleece puppets with foam eyes and yarn hair on a tiny set, filmed like a real puppet sketch.
 ---
@@ -28,7 +29,7 @@ Dialogue only, with no narrator. Every line belongs to a character on screen. Op
 
 ## How the sample was made
 
-Sheets and frames in Sunburst, clips in Seedance 2.5 with a voice sample for each puppet. Happy Wan is the pick now.
+Sheets and frames in Sunburst, clips in Seedance 2.5 with a voice sample for each puppet.
 
 ## Never
 

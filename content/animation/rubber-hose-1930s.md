@@ -5,6 +5,7 @@ asked: Mickey Mouse, Steamboat Willie, Cuphead, Betty Boop
 order: 2
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
+made: Seedance 2.5
 best: Microdramas, Gossip, Quick gags
 summary: Rubber limbs, pie-cut eyes and film grain, with today's phones in their hands.
 ---
@@ -29,7 +30,7 @@ Dialogue only, with no narrator. Every line belongs to a character on screen. Op
 
 ## How the sample was made
 
-Sheets and frames in Sunburst at 1K, clips in Seedance 2.5. Happy Wan is the pick now.
+Sheets and frames in Sunburst at 1K, clips in Seedance 2.5.
 
 ## Never
 

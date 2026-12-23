@@ -24,6 +24,7 @@ The name never goes into a picture, video or voice prompt. Write the technique, 
 
 - Ask for the brand's facts, offer and banned words. Never invent them. The brand's own brief wins over these rules.
 - Nothing that costs money starts without a yes to a stated amount.
+- Use the video model in `content/models.json`, which is also the `video:` line of every concept type and animation style. A `made:` line or a note on how a sample was made is history, not advice.
 - The model is what counts. Run it on any hub or API that has it, and edit in any program or in code.
 - Make the ads in a project folder of their own, never inside this repository.
 - Say what you checked and what you could not check.

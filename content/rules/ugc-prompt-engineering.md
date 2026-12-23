@@ -25,7 +25,7 @@ The goal is to make AI-generated content indistinguishable from real phone foota
 | One person talking straight to camera, close up (UGC talking head) | Gemini Omni Flash 1.2 | `omni12` | Best lip sync up close. 3–15 s. The first reference picture is the first frame. |
 | People talking in a scene: skit, podcast, walk-around, car | Happy Wan | `happyWan` | 9:16, 720p, 2–45 s, sound, up to 10 reference pictures. Keep speaking clips 5–10 s. |
 | Nobody talks, one shot: reaction, action, b-roll | Happy Wan | `happyWan` | Mouth closed, said plainly (see Mouth Control). |
-| Several shots in one clip, or a designed camera move | Happy Wan or Seedance 2.0 | `happyWan` / `seedance` | Both do multi-shot. Labelled CUT blocks. Seedance lip sync is unreliable: no close-up talking there. |
+| Several shots in one clip, or a designed camera move | Happy Wan | `happyWan` | Labelled CUT blocks. |
 | Narrator or product voice (never on camera) | ElevenLabs v3 | `elevenV3` | All of a character's lines for one video in ONE take, then cut. |
 | One voice for an on-camera person | ElevenLabs voice changer | `change_video_voice` | Or keep the clip's own voice: one pipeline per person. |
 | Music bed | ElevenLabs Music v2.5 (Higgsfield `elevenlabs_music_v2_5`) or a licensed track | | Instrumental, about 45 s, 2 takes. |
@@ -33,11 +33,11 @@ The goal is to make AI-generated content indistinguishable from real phone foota
 **Which video model:**
 - One person talking straight to the lens, close up → **Omni Flash 1.2**.
 - People talking in a scene (skit, podcast, walk-around, in a car) → **Happy Wan**.
-- Nobody talks: one silent shot → **Happy Wan**; several shots or a camera move → **Happy Wan or Seedance 2.0** (both do multi-shot).
+- Nobody talks: one silent shot → **Happy Wan**; several shots or a camera move → **Happy Wan** too, with labelled CUT blocks.
 
-**Kling 3.0 is not recommended**. Silent single shots go to Happy Wan too. The Kling-era wording below (camera moves, mouth control, action timing) still works as general prompt language for any model.
+**Kling, Seedance and MiniMax are not recommended any more.** Some samples were made with them, but new videos go to Happy Wan. Silent single shots go to Happy Wan too. The Kling-era wording below (camera moves, mouth control, action timing) still works as general prompt language for any model.
 
-**Newer models appear monthly.** Hubs already list Seedance 2.5, Kling 4.5 Preview, MAGI-2 and Happy Wan Edit / Extend, none of them tested by us yet. Before switching, run this test: the same frame and the same line, one take per model, checked for lip sync (p, b, m sounds), the same face across clips, physics (hands, sitting down, paper that appears from nowhere), length per generation, native 9:16, sound, cost × retakes, and content filters.
+**Newer models appear monthly.** The recommended one is written in `content/models.json`. Before switching, run this test: the same frame and the same line, one take per model, checked for lip sync (p, b, m sounds), the same face across clips, physics (hands, sitting down, paper that appears from nowhere), length per generation, native 9:16, sound, cost × retakes, and content filters.
 
 ---
 
@@ -482,7 +482,7 @@ camera drops slightly then corrects. Very imperfect framing throughout.
 
 ## VIDEO — Seedance 2.0
 
-Seedance 2.0. Happy Wan does multi-shot too, so pick by look and test: Happy Wan keeps the sheet faces, Seedance gives cinematic camera moves. Use Seedance when:
+Not our recommended model any more: new videos go to Happy Wan, which does multi-shot and keeps the sheet faces. This section stays because its CUT-block structure works there too, for:
 - Multi-shot / multi-location scenes are needed in one clip
 - The scene cuts between different rooms
 - A moving POV goes through a space (hallway → offices), or the shot needs a designed camera move

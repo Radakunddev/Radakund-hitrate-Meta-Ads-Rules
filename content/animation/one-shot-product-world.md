@@ -2,7 +2,8 @@
 title: One product, changing worlds
 order: 19
 pictures: GPT Image 2
-video: MiniMax H3
+video: Happy Wan
+made: MiniMax H3
 best: Perfume, Drinks, Skincare, Shoes
 summary: The product stays still while the whole set changes around it, request by request.
 ---

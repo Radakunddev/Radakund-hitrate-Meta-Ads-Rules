@@ -3,6 +3,7 @@ title: UGC skit, from frames
 order: 13.5
 group: Stories and conversations
 summary: The same kind of skit, shot by shot: every clip starts from a finished picture of the person in the place.
+video: Happy Wan
 fits: The same buyers as the other skit: services, trades, office teams.
 age: 30 to 60.
 ai: real

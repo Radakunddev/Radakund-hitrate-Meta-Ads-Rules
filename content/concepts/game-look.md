@@ -5,6 +5,7 @@ asked: GTA, GTA 6, Grand Theft Auto
 order: 39
 group: Animated and impossible
 summary: Any everyday problem played as a mission in an open-world game.
+video: Happy Wan
 fits: Trucking, sales, trades, realtors, field service. People who play games.
 age: 20 to 45.
 ai: animated

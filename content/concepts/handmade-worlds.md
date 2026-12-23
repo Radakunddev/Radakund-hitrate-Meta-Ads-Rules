@@ -5,6 +5,7 @@ asked: Muppets, Sesame Street
 order: 38
 group: Animated and impossible
 summary: Handmade puppets on a tiny set who say every line themselves.
+video: Happy Wan
 fits: Office teams, trucking, insurance, tax, education.
 age: 30 and over.
 ai: animated

@@ -4,7 +4,7 @@ plain: Loose hand-drawn action anime
 asked: MAPPA, Jujutsu Kaisen, Chainsaw Man
 order: 10
 pictures: GPT Image 2
-video: Kling 4.5
+video: Happy Wan
 best: Fights and chases, Big reactions, Launches
 summary: Loose, fast hand-drawn action with one completely still moment. There is no sample yet.
 sample: none

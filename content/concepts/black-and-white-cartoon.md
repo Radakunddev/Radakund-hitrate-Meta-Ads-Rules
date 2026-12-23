@@ -5,6 +5,7 @@ asked: Mickey Mouse, Steamboat Willie, Cuphead, Betty Boop
 order: 36.5
 group: Animated and impossible
 summary: Rubber limbs, white gloves and film grain, with a very modern problem.
+video: Happy Wan
 fits: Trades, small offices, trucking, insurance, tax. People who like old things.
 age: 30 and over. Nostalgia is the point.
 ai: animated

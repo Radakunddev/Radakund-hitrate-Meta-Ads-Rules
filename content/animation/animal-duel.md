@@ -4,7 +4,8 @@ plain: Polished 3D animals with big expressions
 asked: Illumination, Minions, Zootopia, Kung Fu Panda
 order: 15
 pictures: None, text only
-video: Seedance 2.5
+video: Happy Wan
+made: Seedance 2.5
 best: Big openings, Funny rivalries, Any two sides of a story
 summary: Animals with real fur and feathers, big expressions and film light. The sample is a fight; any story works.
 ---

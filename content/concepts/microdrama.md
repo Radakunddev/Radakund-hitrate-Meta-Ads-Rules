@@ -3,6 +3,7 @@ title: Microdrama
 order: 14
 group: Stories and conversations
 summary: A short soap opera about love, jealousy, betrayal or pride.
+video: Happy Wan
 fits: Owners whose work follows them home: trades, trucking, insurance, tax. People who watch short dramas.
 age: 30 to 60.
 ai: real

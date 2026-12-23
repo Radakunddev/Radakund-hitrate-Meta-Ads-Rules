@@ -27,6 +27,13 @@ Read [`AGENTS.md`](AGENTS.md) and follow it. The playbook is made to be run by a
 
 This repository is public. No client, product or person's name, no quote from them, no offer, price or result in the text. Client videos never go into the repository: they are shown on the website, only with a yes, and live in the media storage. Write the general lesson with an invented business.
 
+## When a better video model comes out
+
+1. Test it first: the same frame and the same line in both models.
+2. Write it into `content/models.json`: under `video` for every kind of video, or under `types` for one, for example `"game-look": "New model"`.
+3. Run `npm run models`. It updates every page and prompt, and lists the lines in the guides that still name the old model.
+4. If an older sample stays, say what made it: `made:` in the animation style, or the list at the end of `src/making.ts` for a concept type.
+
 ## Check and run
 
 `npm install`, then:

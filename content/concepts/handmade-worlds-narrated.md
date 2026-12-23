@@ -5,6 +5,7 @@ asked: Aardman, Wallace and Gromit, Shaun the Sheep
 order: 38.5
 group: Animated and impossible
 summary: Silent clay characters on a tiny set, and one warm narrator.
+video: Happy Wan
 fits: Small teams, family businesses, trucking, local services.
 age: 30 and over.
 ai: animated

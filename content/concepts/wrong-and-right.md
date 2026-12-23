@@ -3,6 +3,7 @@ title: Wrong and right, text list
 order: 25
 group: Text on screen
 summary: Two columns over one moving clip, with music and no voice. A lesson in every line.
+video: Happy Wan
 pictures: none
 fits: Owners, sales, office teams, creators. People who like to learn.
 age: 25 to 55.

@@ -60,7 +60,7 @@ You get: 9:16 clips, one take each
 | One person talks straight to the lens, close up | Gemini Omni Flash 1.2 |
 | People talk in a scene: skit, podcast, car, walk-around | Happy Wan |
 | Nobody talks: a reaction, an action, b-roll | Happy Wan |
-| Several shots in one clip, or a designed camera move | Happy Wan or Seedance 2.0 |
+| Several shots in one clip, or a designed camera move | Happy Wan |
 
 - Make one test clip first, then the rest.
 - Keep a speaking clip at 5 to 10 seconds. Omni gets one line per clip.

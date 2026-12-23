@@ -172,4 +172,8 @@ ${doc.head.summary}
 Work only in this style. I give you a script or an idea; you give me the character sheets, the opening frames and the clip prompts, ready to paste, in the order they are made. Ask for the script if I have not given one.
 ${NAMES}
 
+MODELS TO USE NOW
+- Pictures: ${doc.head.pictures}
+- Video: ${doc.head.video}${doc.head.made ? `\nThe sample was made with ${doc.head.made}, an older choice. Keep its way of working and write the prompts for ${doc.head.video}. Make one short test clip first.` : ""}
+
 ${doc.body}`;

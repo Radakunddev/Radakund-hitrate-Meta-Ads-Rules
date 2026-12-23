@@ -3,6 +3,7 @@ title: Before and after, text list
 order: 26
 group: Text on screen
 summary: The same person in two states, side by side, with the lists on screen and only music.
+video: Happy Wan
 fits: Services that remove chaos: offices, clinics, planning, software.
 age: 25 to 55.
 ai: low

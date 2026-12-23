@@ -4,6 +4,7 @@ asked: National Geographic, Planet Earth, David Attenborough
 order: 31.5
 group: Mock formats
 summary: A small handmade world, watched and narrated like wildlife.
+video: Happy Wan
 fits: Local services, family businesses, trades with a warm side.
 age: 35 and over.
 ai: animated

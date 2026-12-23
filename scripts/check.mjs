@@ -1,6 +1,7 @@
 // Stops private data from being published: run it before every commit.
 // The names that must never appear are in .private/names.txt, one a line. That
 // file is never committed, because the list itself would give the names away.
+import { outdated } from "./models.mjs";
 import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -38,6 +39,8 @@ for (const file of files) {
     for (const [name, test] of patterns) if (test.test(line)) problems.push(`${file}:${index + 1}: ${name}`);
   });
 }
+
+for (const { file, now, want } of outdated()) problems.push(`${file}: names ${now ?? "no video model"}, but content/models.json says ${want}. Run npm run models`);
 
 // Names people ask by stay in the title and the "asked" line: everything else goes into copied prompts.
 for (const folder of ["content/animation", "content/concepts"])

@@ -3,6 +3,7 @@ title: Word wall
 order: 24
 group: Text on screen
 summary: Text over ordinary moving footage. Music, no voice, about ten seconds.
+video: Happy Wan
 hooks: four blocks with four different pains instead of four hooks
 fits: Trades with shared pains: owners, office teams, drivers, creators.
 age: 25 to 55.

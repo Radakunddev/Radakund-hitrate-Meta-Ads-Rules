@@ -4,7 +4,8 @@ plain: Serious action thriller, played for a joke
 asked: John Wick, Guy Ritchie
 order: 16
 pictures: None, text only
-video: Seedance 2.5
+video: Happy Wan
+made: Seedance 2.5
 best: Bold openings, Underdog stories, Brands with a sense of humour
 summary: An everyday person in a scene filmed like a serious action thriller.
 ---

@@ -3,6 +3,7 @@ title: Walk-around
 order: 17
 group: Stories and conversations
 summary: Someone walks and talks through the place while the product gets on with the job.
+video: Happy Wan
 fits: Places with something to see: workshops, warehouses, clinics, offices, yards.
 age: 30 to 60.
 ai: real

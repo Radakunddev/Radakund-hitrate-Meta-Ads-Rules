@@ -3,6 +3,7 @@ title: Movie trailer
 order: 32
 group: Mock formats
 summary: An over-the-top cinema trailer for an everyday problem.
+video: Happy Wan
 fits: Trades with real drama, launches, events, software for owners.
 age: 25 to 55, people who like action films.
 ai: real

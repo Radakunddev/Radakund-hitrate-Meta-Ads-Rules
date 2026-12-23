@@ -3,6 +3,7 @@ title: Podcast
 order: 16
 group: Stories and conversations
 summary: Two people talk in a studio, and the listener asks what the viewer would.
+video: Happy Wan
 fits: Offers that need belief and explanation: AI tools, software, finance, health practices, business services.
 age: 30 to 60.
 ai: real

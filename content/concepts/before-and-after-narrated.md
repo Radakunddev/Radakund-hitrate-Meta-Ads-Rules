@@ -3,6 +3,7 @@ title: Before and after, narrated
 order: 18.7
 group: Stories and conversations
 summary: Two lives on one split screen, and one narrator who compares them.
+video: Happy Wan
 fits: Office work, clinics, agencies, any service that replaces a messy process.
 age: 30 to 60.
 ai: real

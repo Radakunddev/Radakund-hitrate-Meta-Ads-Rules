@@ -2,7 +2,8 @@
 title: Real street, impossible changes
 order: 18
 pictures: GPT Image 2
-video: MiniMax H3
+video: Happy Wan
+made: MiniMax H3
 best: AI tools, Before and after, Openings that stop the scroll
 summary: One phone walk through a city, while typed prompts change what is really there.
 ---

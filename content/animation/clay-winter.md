@@ -5,6 +5,7 @@ asked: Aardman, Wallace and Gromit, Shaun the Sheep
 order: 5
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
+made: Kling 3.0
 best: Warm stories, Holidays, Small teams
 summary: Round clay people with visible thumbprints in a small world of card and felt. The sample is a winter version.
 ---
@@ -28,7 +29,7 @@ A warm narrator, or a song. The people do not speak. If the product has a voice,
 
 ## How the sample was made
 
-Frames in Sunburst, silent clips of 5 to 7 seconds from those frames in Kling 3.0. Happy Wan is the pick now.
+Frames in Sunburst, silent clips of 5 to 7 seconds from those frames in Kling 3.0.
 
 ## Never
 

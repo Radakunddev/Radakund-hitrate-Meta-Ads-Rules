@@ -3,6 +3,7 @@ title: TV and camera formats
 order: 34
 group: Mock formats
 summary: A format everyone knows at once, such as a weather report, a dashcam or a game show, used for your message.
+video: Happy Wan
 fits: Trades with daily surprises: roofing, delivery, driving, field service.
 age: 30 to 60, people who grew up with television.
 ai: real

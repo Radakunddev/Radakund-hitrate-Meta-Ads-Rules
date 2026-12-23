@@ -3,6 +3,7 @@ title: UGC skit, from sheets
 order: 13
 group: Stories and conversations
 summary: Real-looking people play one conflict straight, in one place.
+video: Happy Wan
 fits: Home services, trades, trucking, office teams, local businesses.
 age: 30 to 60.
 ai: real

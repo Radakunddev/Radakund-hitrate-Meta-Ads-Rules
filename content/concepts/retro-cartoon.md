@@ -5,6 +5,7 @@ asked: Looney Tunes, Tom and Jerry, Tex Avery
 order: 36
 group: Animated and impossible
 summary: Big caricatures, snappy gags and an old hand-inked look, with today's phones and cars in it.
+video: Happy Wan
 fits: Trades, home services, trucking, local businesses.
 age: 30 and over. They grew up with this look.
 ai: animated

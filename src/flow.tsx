@@ -39,7 +39,7 @@ export function Flow({ id }: { id: string }) {
         ))}
       </ol>
       <p className="credit">
-        {note && `${note}. Happy Wan is what we use now. `}
+        {note && `${note}. We now recommend ${makingOf(id).find(({ kind }) => kind === "clip")!.model}. `}
         <Link to="/workflow">See every step with its prompt</Link>
       </p>
     </section>

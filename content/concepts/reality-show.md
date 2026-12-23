@@ -4,6 +4,7 @@ asked: Love Island, The Bachelor
 order: 33
 group: Mock formats
 summary: The options people choose between turn up as contestants.
+video: Happy Wan
 fits: Markets with many similar options: agencies, lead sellers, software, insurance.
 age: 25 to 50, people who watch reality shows.
 ai: real
