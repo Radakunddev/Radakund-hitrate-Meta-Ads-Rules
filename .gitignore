@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+._*
+.env*
+# The local list of names that must never be published (see README).
+.private
+# Videos and posters are hosted apart from the code (see README).
+public/media

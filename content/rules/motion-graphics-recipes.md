@@ -1,0 +1,116 @@
+---
+title: Motion graphics recipes
+order: 15
+summary: 21 ways to animate screens, cards and text, with timings, layers and sound.
+---
+
+Values marked **[T]** come from tested or approved builds. Values marked **[S]** are sensible starting values added here: tune them. Sizes are for 1080×1920 and frame counts for 30 fps unless noted. Use the footage's real frame rate and convert the times.
+
+## Shared base
+
+- **Safe area [T]:** keep key items around x 64–960 and y 420–1250. This clears common platform buttons and also survives a square crop.
+- **Ease [T]:** entrances take 10–14 frames, ease out, rise 40–60 px and fade in. Exits take 6–8 frames. UI does not bounce.
+- **Bezier [S]:** entrances 0.16, 1, 0.3, 1; moves 0.65, 0, 0.35, 1.
+- **Hold [T]:** show one action, pause, then hold its result for at least 1 second.
+- **Layers [S], top to bottom:** captions, tap mark, active UI, shadow, footage, background. Keep text live and UI parts in separate precomps.
+- **Sound [S]:** one soft click for a tap, a small pop only for a visible landing, a quiet tick for a count change. No sound on every caption and no whoosh for every card.
+
+## Recipes
+
+- **Phone-shaped window beside a speaker.**
+  - *Build [T]:* a full 9:16 screen comp shown at 340×604, x 64–404, y 576–1180, 30 px corners and a soft shadow.
+  - *Motion [T]:* present from frame 1 in a hook, or enter with the shared ease. Zoom inside the window to about 112% for one detail; its mask stays still.
+  - *Camera:* speaker enlarged about 15% and shifted clear of the window.
+  - *Layers:* captions → window mask → screen → shadow → footage. *SFX:* soft tap only.
+- **Window grows to full screen.**
+  - *Build:* window and full-screen states share one screen comp.
+  - *Motion [T]:* position, scale and corner mask move together for 0.4 s on the spoken product name. Reverse for the final find or action.
+  - *Camera:* no extra move; footage cutaways use hard cuts. *Layers:* captions stay above the mask.
+  - *SFX [S]:* a very quiet cloth or paper slide, or none.
+- **Clean app walkthrough.**
+  - *Build:* fixed header, scrolling content, fixed navigation, active detail page. Use cleaned screenshots or rebuild exact screens; remove bezel corners.
+  - *Motion [T]:* tap presses the card to 96% for 3–4 frames, then the detail page slides in from the right. **[S]** slide 8–10 frames.
+  - *Rules:* the tapped card is the page that opens. Don't grow a feed card into a fake page or drop a new card onto an old one.
+  - *Camera:* flat, straight-on. *SFX:* one tap; no scroll whoosh.
+- **Comment sheet with a reading highlight.**
+  - *Build [T]:* the item shrinks into a rounded card at the top; a white sheet covers the lower part, with separate avatar, name, text and action layers.
+  - *Motion [S]:* sheet rises in 12 frames; rows appear 4 frames apart; a pale highlight fades in over 4 frames as each is read, then leaves.
+  - *Rules:* show about three comments. Keep the first above captions. Follow the real app if it differs.
+  - *Camera:* locked. *SFX:* one small tap to open, no sound per row.
+- **Pop-up screens around a speaker.**
+  - *Build [T]:* 3–4 plain full screens around, never over, the face; square corners and a faint shadow.
+  - *Motion [T]:* appear on hard cuts on the named words, with no scale or fade. **[S]** hold 1–1.5 s each.
+  - *Camera:* talking footage remains live. *Layers:* captions → screens → speaker.
+  - *SFX [T]:* rotate two or three small pops about 10 dB below the voice.
+- **Stacked-screen pile.**
+  - *Build:* 4–6 screens in one stack above live footage, newest on top.
+  - *Motion [S]:* each arrives in 8 frames from 60 px below; earlier screens move back 12 px and scale down 3%; stagger 8 frames; end hold 1 s.
+  - *Camera [S]:* 2% slow push. *SFX:* a pop for the first and last, not every screen.
+- **Review card.**
+  - *Build:* white card, corner radius about 10% of its width, avatar, approved name, live quote text and rating only if real. Emphasise only key words in the exact quote.
+  - *Motion:* enter with the shared ease; hold at least 2.5 s **[T]**; extend for longer text.
+  - *Camera:* locked or a 1% push **[S]**. *Layers:* text → card → shadow → softened footage. *SFX:* one small pop.
+- **Hard-cut text boxes.**
+  - *Build [T]:* about 50 px semibold sans text, 24 px box corners, 1–2 words per cue. Dark box with white text over pale UI.
+  - *Motion [T]:* cut on and off, no scale or fade, no gaps in a continuous line.
+  - *Camera:* follow the footage below. *Layers:* text and its box are one group. *SFX:* none.
+- **Myth-to-answer boxes.**
+  - *Build:* stacked red statement and green answer above a pointing hand; keep both readable.
+  - *Motion:* first box at time zero, then a hard cut to the answer. **[S]** hold each pair 2–2.5 s in a 10-second cut.
+  - *Camera:* static propped phone. *Layers:* boxes → person → room. *SFX:* optional tick on the answer.
+- **Do and don't cards.**
+  - *Build:* two equal panels with fixed labels; the good item stays clean while weak examples sit in a separate group.
+  - *Motion [S]:* good side at frame 1. On "but", 3–4 weak cards rise 40 px in 8 frames, staggered by 4, then freeze for 1 s.
+  - *Camera:* both sides use the same scale. *Layers:* labels → cards → footage. *SFX:* one soft pop for the group.
+- **Hand-drawn sticker accent.**
+  - *Build [T]:* loose line drawing with transparency, a white outline and soft drop shadow. The UI below stays exact.
+  - *Motion [T]:* pop 0 → 110 → 100% in 8 frames, turn about 45° for a spark-like mark, then move 1–2 px in stepped wiggle at 8 fps. Overshoot larger illustrations only up to 4%.
+  - *Camera:* attach it to the object it marks. *Layers:* sticker → UI. *SFX [S]:* pencil flick, tiny paper tap, or none.
+- **Logo built from interface shapes.**
+  - *Build:* 3–5 cards, a small connecting shape and the official logo as separate original artwork layers.
+  - *Motion [S]:* cards meet in 12 frames, hold for 4, reveal the shape in 8, then it travels to the finished logo in 14. Hold 1 s.
+  - *Camera:* flat and centred. *Rules:* use a shape that belongs to this brand; never redraw its logo.
+  - *SFX [S]:* soft card contact, then one quiet landing.
+- **Node workflow builds itself.**
+  - *Build:* one input, 3–6 steps, connecting lines, one readable instruction and result thumbnails on a spacious canvas.
+  - *Motion [S]:* input lands; each step enters in 10 frames; line draws in 8; next step starts 4 frames later. An error gets a thin outline, text changes, and only that step reruns.
+  - *Camera [S]:* begin at 120% on the input, pull back to 100% over 45 frames, then push to the fixed step in 18.
+  - *Layers:* cursor → thumbnails → steps → lines → background. *SFX:* click on real clicks and one tick for the final result.
+- **Grid cascade.**
+  - *Build:* one hero tile feeding a 3×3 or larger grid; every tile is a real, distinct output.
+  - *Motion [S]:* first tile holds 15 frames. Rows then enter with a 2-frame stagger; each tile takes 8 frames. Dim the rest to 45% and enlarge the chosen tile over 14.
+  - *Camera [S]:* one pull-back over 30–45 frames. *Layers:* chosen tile → grid → background.
+  - *SFX:* a light real-card riffle that stops as the choice lands.
+- **Checklist and score.**
+  - *Build:* document, 3–4 checks, one issue and a score with a clear label. Live number text and vector bar.
+  - *Motion [S]:* checks turn on 6 frames apart; issue holds 1 s; correction takes 8 frames; bar and score settle in 18 without overshoot. Hold 1 s.
+  - *Camera:* push 4% to the issue, then return. *Layers:* marks → score → document → background.
+  - *SFX:* quiet pencil tick on real checks; no alarm.
+- **Money or time comparison.**
+  - *Build:* two horizontal bars from the same zero line, fixed labels and one source line. Or handwritten sums with three steps at most.
+  - *Motion [S]:* labels first; bars grow together over 24 frames; difference label appears after 6 more. For sums, reveal each full number, then hold 0.7 s.
+  - *Camera:* locked so lengths stay comparable. *Rules:* true scale, stated period, no suggestive cropping.
+  - *Layers:* values → bars → grid. *SFX:* a pencil mark or one soft tick at the result.
+- **Large phrase over footage.**
+  - *Build:* one 2–4 word phrase across about 80% of the width **[S]**; dark or light box if contrast changes.
+  - *Motion:* hard cut on its spoken word **[S]**, hold through the phrase, hard cut off.
+  - *Camera:* let live action provide movement. *Layers:* phrase → footage; keep the face clear. *SFX:* none.
+- **Growing word stack.**
+  - *Build:* 3–5 left-aligned lines, equal spacing, one text style.
+  - *Motion:* complete lines, never letters. **[S]** hard-cut one on every 0.8–1.2 s and hold the full stack 1 s.
+  - *Camera:* natural slow footage. *Layers:* text → footage. *SFX:* none or room sound.
+- **Phone on a soft gradient.**
+  - *Build:* accurate live screen inside a simple phone, one or two calm background colours, large captions outside the device.
+  - *Motion [S]:* phone rises 50 px and turns from 5° to 0° in 16 frames. Then stop it before the screen action.
+  - *Camera [S]:* gentle 3% push. *Layers:* caption → phone shell → screen → shadow → gradient. *SFX:* screen tap only.
+- **Image forming from motion.**
+  - *Build:* finished image over a blurred copy, light scan lines and slight colour edges; subject remains recognisable.
+  - *Motion [S]:* blur 35 → 0 px, scan lines 20 → 0% and edge offset 6 → 0 px over 24 frames; finish completely still for 1 s.
+  - *Camera [S]:* 2% push during the change. *Layers:* clean image → edge copies → scan lines → background.
+  - *Rules:* use only when "being made" is the idea. *SFX:* a soft low swell that stops on the clear frame.
+- **Tracked real phone.**
+  - *Build:* filmed phone with a plain green screen, four visible corners, separate UI, reflections, thumb and hand layers. No drawn tracking dots on generated footage.
+  - *Motion [T]:* UI scroll follows the thumb exactly. Press when the thumb rests, not at first contact.
+  - *Camera:* use the footage's movement; smooth corner tracks without lag. *Layers:* fingers → screen reflection → UI → phone footage.
+  - *Rules:* keep colour cleanup inside a soft screen mask so clothes don't turn grey. *SFX:* real glass tap and room sound.
+  - *Result:* rejected when the phone footage itself was generated and did not feel real. Prefer filmed footage.

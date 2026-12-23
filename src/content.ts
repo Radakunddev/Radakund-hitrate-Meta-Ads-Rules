@@ -1,0 +1,110 @@
+import { makingOf } from "./making";
+import repos from "../content/repos.json";
+import samples from "../content/samples.json";
+
+/** One Markdown file of content/: its "key: value" head and its text. */
+export type Doc = { id: string; head: Record<string, string>; body: string };
+
+function read(files: Record<string, string>): Doc[] {
+  return Object.entries(files)
+    .map(([path, text]) => {
+      const match = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(text);
+      if (!match) throw new Error(`${path} has no head`);
+      const head = Object.fromEntries(
+        match[1]!.split("\n").map((line) => {
+          const at = line.indexOf(":");
+          return [line.slice(0, at).trim(), line.slice(at + 1).trim()];
+        }),
+      );
+      return { id: path.split("/").pop()!.replace(/\.md$/, ""), head, body: match[2]!.trim() };
+    })
+    .sort((a, b) => Number(a.head.order ?? 99) - Number(b.head.order ?? 99));
+}
+
+export const RULES = read(
+  import.meta.glob("../content/rules/*.md", { eager: true, query: "?raw", import: "default" }),
+);
+export const CONCEPTS = read(
+  import.meta.glob("../content/concepts/*.md", { eager: true, query: "?raw", import: "default" }),
+);
+export const ANIMATION = read(
+  import.meta.glob("../content/animation/*.md", { eager: true, query: "?raw", import: "default" }),
+);
+/** The tutorial: one file per kind of video, one "## " part per step. */
+export const WORKFLOWS = read(
+  import.meta.glob("../content/workflow/*.md", { eager: true, query: "?raw", import: "default" }),
+);
+export type Step = { name: string; model: string; from: string; result: string; text: string; prompt: string };
+export const steps = (doc: Doc): Step[] =>
+  doc.body.split(/^## /m).slice(1).map((part) => {
+    const field = (name: string) => {
+      const found = new RegExp(`^${name}: (.+)$`, "m").exec(part);
+      if (!found) throw new Error(`${doc.id}: a step has no "${name}"`);
+      return found[1]!;
+    };
+    const text = part.slice(part.indexOf("\n\n")).trim();
+    const prompt = /^```\n([\s\S]*?)\n```$/m.exec(text);
+    return {
+      name: part.split("\n")[0]!,
+      model: field("Model"),
+      from: field("From"),
+      result: field("You get"),
+      text: prompt ? text.replace(prompt[0], "").trim() : text,
+      prompt: prompt?.[1] ?? "",
+    };
+  });
+/** The whole tutorial as a brief: the assistant leads, the person approves. */
+export const workflowPrompt = (doc: Doc) => `Lead me through making this kind of video ad, one step at a time: ${doc.head.title}.
+Work in this order and use the model named in each step. Run it on whatever hub or API I have; if I do not have that model, say which one you would use instead and why.
+At each step give me the finished prompts for my script, tell me what to attach, and wait for my yes before anything that costs money. Start by asking for my script and my brand's facts.
+
+${doc.body}`;
+export const REPOS = repos;
+/** How many sample videos a concept type has in media/concepts/. */
+export const SAMPLES: Record<string, number | undefined> = samples;
+
+export const list = (value: string | undefined) =>
+  value ? value.split(",").map((part) => part.trim()) : [];
+
+/** A rule page as a system prompt: the whole text, under its name. */
+export const rulePrompt = (doc: Doc) => `# ${doc.head.title}\n\n${doc.body}`;
+
+/** A concept type as a brief to paste: my product first, then the rules of the format. */
+export const conceptPrompt = (doc: Doc) => `Write a vertical video ad concept for Meta in this format: ${doc.head.title}.
+${doc.head.summary}
+
+MY BRAND
+- Product and what it does: [facts only]
+- One audience segment: [who they are, in their own words]
+- Their daily problem: [the real task, not a category]
+- Offer and call to action: [what they get, and whether it is free]
+- Words and claims to avoid: [banned words, claims without a source]
+If a line is empty, ask me for it before you write.
+
+THE FORMAT
+${doc.body}
+
+RULES FOR EVERY CONCEPT
+1. One idea, one segment, one body, one end card${doc.head.hooks ? `, and ${doc.head.hooks}` : ", and four hooks that are four different ways in"}.
+2. Every hook stops the scroll, shows who it is for, opens a question and promises something worth staying for. The body answers the question.
+3. A six-year-old understands the hook. The text on it is about four words, six at most, and is not the spoken line.
+4. Every spoken line sounds natural read aloud. No jargon, no slogans, no tidy moral.
+5. Never invent a number, a result, a customer or a quote.
+6. Full-screen vertical 9:16, plain daylight or indoor light. All text, screens and logos are added in the edit, never generated.
+
+HOW IT WILL BE MADE
+${makingOf(doc.id).map(({ name, model, note }, at) => `${at + 1}. ${name}, with ${model}: ${note}`).join("\n")}
+Write only scenes this can make.
+
+GIVE ME
+First three one-line ideas, and stop. When I pick one, write: title as "format, angle", the segment, the scene and cast, the hooks (opening picture, text on screen, spoken line of 12 words at most), the script with speakers in capitals, the end card, and which hook to test first and why.
+Before you deliver, cut every word that adds nothing, simplify what is left, and make one thought easy to remember.`;
+
+/** An animation style: the page itself is the system prompt. */
+export const animationPrompt = (doc: Doc) =>
+  `You are the art director and prompt writer for one animation style: ${doc.head.title}.
+${doc.head.summary}
+
+Work only in this style. I give you a script or an idea; you give me the character sheets, the opening frames and the clip prompts, ready to paste, in the order they are made. Ask for the script if I have not given one.
+
+${doc.body}`;

@@ -1,0 +1,462 @@
+import { useEffect, useMemo, useState } from "react";
+import {
+  ANIMATION, CONCEPTS, REPOS, RULES, SAMPLES, WORKFLOWS,
+  animationPrompt, conceptPrompt, list, rulePrompt, steps, workflowPrompt, type Doc,
+} from "./content";
+import { Flow, Logos } from "./flow";
+import { Link, usePath } from "./router";
+import { STYLES, STYLE_MUSIC, stylePrompt, type VideoStyle } from "./styles";
+import { EDIT_TOOLS, VIDEO_STYLE_THEMES, isEditTool, type EditTool } from "./styles/options";
+import { ClipCard, CopyButton, Fan, Head, Player, Text, clip } from "./ui";
+
+const sampleClips = (id: string) =>
+  Array.from({ length: SAMPLES[id] ?? 0 }, (_, index) => clip("concepts", `${id}-${index + 1}`));
+
+const SECTIONS = [
+  { to: "/workflow", name: "Workflow" },
+  { to: "/concepts", name: "Concept types" },
+  { to: "/editing", name: "Editing styles" },
+  { to: "/animation", name: "Animation styles" },
+  { to: "/rules", name: "Rules" },
+  { to: "/repos", name: "Repositories" },
+];
+
+/** The hooks that play in the start page's fan, each with its concept type. */
+const FAN = ["microdrama", "reality-show", "game-look", "retro-cartoon", "family-animation", "handmade-worlds", "nature-documentary"];
+
+const REPO = "https://github.com/Radakunddev/Radakund-hitrate-Meta-Ads-Rules.git";
+/** What to paste to Claude Code: the whole repository, and later its newest version. */
+const COMMANDS = [
+  {
+    label: "Copy everything to Claude",
+    text: `Run git clone ${REPO} ~/hitrate-playbook, then read its README.md and follow it.`,
+  },
+  {
+    label: "Make it up to date",
+    text: "Run git -C ~/hitrate-playbook pull --ff-only, then read its CHANGELOG.md and tell me what is new.",
+  },
+];
+
+/** The program the prompts are written for, kept between visits. */
+function useTool() {
+  const [tool, setTool] = useState<EditTool>(() => {
+    try {
+      const saved = localStorage.getItem("tool");
+      return isEditTool(saved) ? saved : "ae";
+    } catch {
+      return "ae";
+    }
+  });
+  const choose = (next: EditTool) => {
+    setTool(next);
+    try {
+      localStorage.setItem("tool", next);
+    } catch {
+      /* A private window may refuse it; the choice still holds on this page. */
+    }
+  };
+  return [tool, choose] as const;
+}
+
+function ToolSwitch({ tool, onChange }: { tool: EditTool; onChange: (tool: EditTool) => void }) {
+  return (
+    <div className="switch" role="group" aria-label="Prompt for">
+      {EDIT_TOOLS.map(({ id, label }) => (
+        <button key={id} type="button" aria-pressed={id === tool} onClick={() => onChange(id)}>
+          {label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+const styleCard = (style: VideoStyle, tool: EditTool) => (
+  <ClipCard
+    key={style.id}
+    to={`/editing/${style.id}`}
+    name={style.name}
+    note={style.bestFor.slice(0, 2).join(", ")}
+    files={clip("editing", style.id)}
+    prompt={() => stylePrompt(style, tool)}
+  />
+);
+
+const conceptCard = (doc: Doc) => (
+  <ClipCard
+    key={doc.id}
+    to={`/concepts/${doc.id}`}
+    name={doc.head.title!}
+    note={doc.head.summary!}
+    files={sampleClips(doc.id)[0]!}
+    prompt={() => conceptPrompt(doc)}
+  />
+);
+
+const animationCard = (doc: Doc) => (
+  <ClipCard
+    key={doc.id}
+    to={`/animation/${doc.id}`}
+    name={doc.head.title!}
+    note={doc.head.summary!}
+    files={clip("animation", doc.id)}
+    prompt={() => animationPrompt(doc)}
+  />
+);
+
+function Rows({ docs, folder, prompt }: { docs: readonly Doc[]; folder: string; prompt: (doc: Doc) => string }) {
+  return (
+    <ul className="rows">
+      {docs.map((doc) => (
+        <li key={doc.id}>
+          <Link to={`/${folder}/${doc.id}`}>
+            <h3>{doc.head.title}</h3>
+            <p>{doc.head.summary}</p>
+          </Link>
+          <CopyButton small label="Copy" name={doc.head.title!} text={() => prompt(doc)} />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** The types with a sample video first, as cards; the others as rows. */
+function Concepts({ docs }: { docs: readonly Doc[] }) {
+  const filmed = docs.filter((doc) => SAMPLES[doc.id]);
+  const rest = docs.filter((doc) => !SAMPLES[doc.id]);
+  return (
+    <>
+      {filmed.length > 0 && <div className="wall">{filmed.map(conceptCard)}</div>}
+      {rest.length > 0 && <Rows docs={rest} folder="concepts" prompt={conceptPrompt} />}
+    </>
+  );
+}
+
+function Home({ tool, setTool }: ToolProps) {
+  return (
+    <>
+      <section className="hero">
+        <h1>Make ads people stop for.</h1>
+        <p>The Hitrate team’s rules, concept types and video styles. Copy a prompt and paste it to your AI assistant.</p>
+        <div className="commands">
+          {COMMANDS.map(({ label, text }) => (
+            <div key={label} className="command">
+              <code>{text}</code>
+              <CopyButton small label={label} name="for Claude Code" text={() => text} />
+            </div>
+          ))}
+        </div>
+        <Fan
+          items={FAN.map((id) => ({
+            to: `/concepts/${id}`,
+            name: CONCEPTS.find((item) => item.id === id)!.head.title!,
+            files: clip("work", id),
+          }))}
+        />
+      </section>
+      <section className="block">
+        <h2>Concept types</h2>
+        <div className="wall">{CONCEPTS.filter((item) => SAMPLES[item.id]).map(conceptCard)}</div>
+        <Link className="more" to="/concepts">See all {CONCEPTS.length} concept types</Link>
+      </section>
+      <section className="block">
+        <h2>How we make one</h2>
+        <Rows docs={WORKFLOWS} folder="workflow" prompt={workflowPrompt} />
+      </section>
+      <section className="block">
+        <div className="bar">
+          <h2>Editing styles</h2>
+          <ToolSwitch tool={tool} onChange={setTool} />
+        </div>
+        <div className="wall">{STYLES.slice(0, 12).map((style) => styleCard(style, tool))}</div>
+        <Link className="more" to="/editing">See all {STYLES.length} editing styles</Link>
+      </section>
+      <section className="block">
+        <h2>Animation styles</h2>
+        <AnimationWall />
+      </section>
+      <section className="block">
+        <h2>Rules</h2>
+        <Rows docs={RULES.slice(0, 5)} folder="rules" prompt={rulePrompt} />
+        <Link className="more" to="/rules">See all {RULES.length} rule pages</Link>
+      </section>
+    </>
+  );
+}
+
+type ToolProps = { tool: EditTool; setTool: (tool: EditTool) => void };
+
+function Editing({ tool, setTool }: ToolProps) {
+  const [theme, setTheme] = useState("");
+  const [query, setQuery] = useState("");
+  const words = query.toLowerCase().split(/\s+/);
+  const shown = STYLES.filter((style) => {
+    const text = [style.name, style.tagline, style.placement, ...style.bestFor].join(" ").toLowerCase();
+    return (!theme || style.theme === theme) && words.every((word) => text.includes(word));
+  });
+  return (
+    <>
+      <Head title="Editing styles">
+        Each one is shown on the same sample video. Pick your program, then copy the prompt.
+      </Head>
+      <div className="tools">
+        <ToolSwitch tool={tool} onChange={setTool} />
+        <input type="search" placeholder="Search styles" aria-label="Search styles" value={query} onChange={(event) => setQuery(event.target.value)} />
+      </div>
+      <div className="filters" role="group" aria-label="Theme">
+        {["", ...VIDEO_STYLE_THEMES].map((name) => (
+          <button key={name} type="button" aria-pressed={theme === name} onClick={() => setTheme(name)}>
+            {name || "All"}
+          </button>
+        ))}
+      </div>
+      {shown.length ? (
+        <div className="wall">{shown.map((style) => styleCard(style, tool))}</div>
+      ) : (
+        <p className="empty">No style matches that. Try a shorter word.</p>
+      )}
+    </>
+  );
+}
+
+function StylePage({ style, tool, setTool }: { style: VideoStyle } & ToolProps) {
+  const prompt = useMemo(() => stylePrompt(style, tool), [style, tool]);
+  const at = STYLES.indexOf(style);
+  const track = STYLE_MUSIC[style.id];
+  return (
+    <div className="detail">
+      <Player files={clip("editing", style.id)} />
+      <div className="side">
+        <Head title={style.name}>{style.tagline}</Head>
+        <dl>
+          <dt>Best for</dt>
+          <dd>{style.bestFor.join(", ")}</dd>
+          <dt>Text position</dt>
+          <dd>{style.placement}</dd>
+          <dt>Colours</dt>
+          <dd className="dots">
+            {style.palette.map((colour) => (
+              <span key={colour} title={colour} style={{ background: colour }} />
+            ))}
+          </dd>
+        </dl>
+        <ToolSwitch tool={tool} onChange={setTool} />
+        <CopyButton name={style.name} text={() => prompt} />
+        <pre tabIndex={0} aria-label="Prompt">{prompt}</pre>
+        {track && (
+          <p className="credit">
+            Music: “{track}” by <a href="https://www.scottbuckley.com.au" rel="noreferrer">Scott Buckley</a>, CC BY 4.0
+          </p>
+        )}
+        <Steps folder="editing" items={STYLES.map(({ id, name }) => ({ id, name }))} at={at} />
+      </div>
+    </div>
+  );
+}
+
+function Steps({ folder, items, at }: { folder: string; items: { id: string; name: string }[]; at: number }) {
+  const before = items[at - 1];
+  const after = items[at + 1];
+  return (
+    <nav className="steps" aria-label="Previous and next">
+      {before ? <Link to={`/${folder}/${before.id}`}>‹ {before.name}</Link> : <span />}
+      {after && <Link to={`/${folder}/${after.id}`}>{after.name} ›</Link>}
+    </nav>
+  );
+}
+
+/** The styles with a sample as cards; one without waits below as a row. */
+function AnimationWall() {
+  const silent = ANIMATION.filter((doc) => doc.head.sample === "none");
+  return (
+    <>
+      <div className="wall">{ANIMATION.filter((doc) => !silent.includes(doc)).map(animationCard)}</div>
+      {silent.length > 0 && <Rows docs={silent} folder="animation" prompt={animationPrompt} />}
+    </>
+  );
+}
+
+function Workflow({ doc }: { doc: Doc }) {
+  return (
+    <>
+      <Head title="Workflow">What to make, in which order, and with which model. Use any tool that has the model.</Head>
+      <nav className="switch" aria-label="Kind of video">
+        {WORKFLOWS.map(({ id, head }) => (
+          <Link key={id} to={`/workflow/${id}`} aria-current={id === doc.id ? "page" : undefined}>{head.title}</Link>
+        ))}
+      </nav>
+      <p className="lead">{doc.head.summary}</p>
+      <CopyButton label="Copy the whole workflow" name={doc.head.title!} text={() => workflowPrompt(doc)} />
+      <ol className="path">
+        {steps(doc).map((step) => (
+          <li key={step.name}>
+            <h2>{step.name}</h2>
+            <dl>
+              <dt>Model</dt>
+              <dd className="model"><Logos of={step.model} />{step.model}</dd>
+              <dt>Made from</dt>
+              <dd>{step.from}</dd>
+              <dt>You get</dt>
+              <dd>{step.result}</dd>
+            </dl>
+            <Text>{step.text}</Text>
+            {step.prompt && (
+              <div className="prompt">
+                <CopyButton small label="Copy prompt" name={step.name} text={() => step.prompt} />
+                <pre tabIndex={0} aria-label={`Prompt: ${step.name}`}>{step.prompt}</pre>
+              </div>
+            )}
+          </li>
+        ))}
+      </ol>
+    </>
+  );
+}
+
+function AnimationPage({ doc }: { doc: Doc }) {
+  return (
+    <div className="detail">
+      {doc.head.sample !== "none" && <Player files={clip("animation", doc.id)} />}
+      <div className="side">
+        <Head title={doc.head.title!}>{doc.head.summary}</Head>
+        <dl>
+          <dt>Pictures</dt>
+          <dd><Logos of={doc.head.pictures!} />{doc.head.pictures}</dd>
+          <dt>Video</dt>
+          <dd><Logos of={doc.head.video!} />{doc.head.video}</dd>
+          <dt>Best for</dt>
+          <dd>{list(doc.head.best).join(", ")}</dd>
+        </dl>
+        <CopyButton label="Copy system prompt" name={doc.head.title!} text={() => animationPrompt(doc)} />
+        <Text>{doc.body}</Text>
+      </div>
+    </div>
+  );
+}
+
+function DocPage({ doc, docs, folder, prompt, label }: { doc: Doc; docs: Doc[]; folder: string; prompt: string; label: string }) {
+  return (
+    <article className={folder === "concepts" ? "doc wide" : "doc"}>
+      <Head title={doc.head.title!}>{doc.head.summary}</Head>
+      <CopyButton label={label} name={doc.head.title!} text={() => prompt} />
+      {folder === "concepts" && SAMPLES[doc.id] && (
+        <div className="samples">
+          {sampleClips(doc.id).map((files) => <Player key={files.video} files={files} />)}
+        </div>
+      )}
+      {folder === "concepts" && <Flow id={doc.id} />}
+      <Text>{doc.body}</Text>
+      <Steps folder={folder} items={docs.map(({ id, head }) => ({ id, name: head.title! }))} at={docs.indexOf(doc)} />
+    </article>
+  );
+}
+
+function Repos() {
+  return (
+    <>
+      <Head title="Repositories">
+        The open tools the pipeline uses. We link to them and copy none of their code: check each licence before you build on it.
+      </Head>
+      <ul className="rows">
+        {REPOS.map((repo) => (
+          <li key={repo.url}>
+            <a href={repo.url} rel="noreferrer">
+              <h3>{repo.name}</h3>
+              <p>{repo.use}</p>
+              <p className="licence">{repo.licence}</p>
+            </a>
+            <CopyButton small label="Copy link" name={repo.name} text={() => repo.url} />
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+function Page({ path, ...tools }: { path: string } & ToolProps) {
+  const [, section, id] = path.split("/");
+  const doc = (docs: Doc[]) => docs.find((item) => item.id === id);
+  if (path === "/") return <Home {...tools} />;
+  if (path === "/editing") return <Editing {...tools} />;
+  if (path === "/repos") return <Repos />;
+  if (path === "/animation")
+    return (
+      <>
+        <Head title="Animation styles">Play a style, then copy its system prompt and give your assistant a script.</Head>
+        <AnimationWall />
+      </>
+    );
+  if (path === "/concepts")
+    return (
+      <>
+        <Head title="Concept types">Pick the format before the script. Each prompt carries the rules of its format.</Head>
+        {[...new Set(CONCEPTS.map((item) => item.head.group))].map((group) => (
+          <section key={group} className="group">
+            <h2>{group}</h2>
+            <Concepts docs={CONCEPTS.filter((item) => item.head.group === group)} />
+          </section>
+        ))}
+      </>
+    );
+  if (path === "/rules")
+    return (
+      <>
+        <Head title="Rules">Read them here, or copy a page into your assistant as a system prompt.</Head>
+        <Rows docs={RULES} folder="rules" prompt={rulePrompt} />
+      </>
+    );
+  if (section === "workflow") {
+    const found = id ? doc(WORKFLOWS) : WORKFLOWS[0];
+    if (found) return <Workflow key={found.id} doc={found} />;
+  }
+  if (section === "editing") {
+    const style = STYLES.find((item) => item.id === id);
+    if (style) return <StylePage style={style} {...tools} />;
+  }
+  if (section === "animation") {
+    const found = doc(ANIMATION);
+    if (found) return <AnimationPage doc={found} />;
+  }
+  if (section === "concepts") {
+    const found = doc(CONCEPTS);
+    if (found) return <DocPage doc={found} docs={CONCEPTS} folder="concepts" label="Copy prompt" prompt={conceptPrompt(found)} />;
+  }
+  if (section === "rules") {
+    const found = doc(RULES);
+    if (found) return <DocPage doc={found} docs={RULES} folder="rules" label="Copy as system prompt" prompt={rulePrompt(found)} />;
+  }
+  return (
+    <Head title="This page is not here">
+      <Link to="/">Go to the start page</Link>
+    </Head>
+  );
+}
+
+export function App() {
+  const path = usePath();
+  const [tool, setTool] = useTool();
+  useEffect(() => {
+    const title = document.querySelector("h1")?.textContent;
+    document.title = path === "/" || !title ? "Hitrate workflow by Radakund" : `${title} · Hitrate workflow by Radakund`;
+  }, [path]);
+  return (
+    <>
+      <a className="skip" href="#main">Skip to the content</a>
+      <div className="top">
+        <Link to="/" className="logo">Hitrate workflow <small>by Radakund</small></Link>
+        <nav aria-label="Sections">
+          {SECTIONS.map(({ to, name }) => (
+            <Link key={to} to={to} aria-current={path.startsWith(to) ? "page" : undefined}>{name}</Link>
+          ))}
+        </nav>
+        <a className="github" href={REPO.replace(/\.git$/, "")} target="_blank" rel="noreferrer" aria-label="The whole repository on GitHub">
+          <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+          </svg>
+        </a>
+      </div>
+      <main id="main">
+        <Page path={path} tool={tool} setTool={setTool} />
+      </main>
+    </>
+  );
+}

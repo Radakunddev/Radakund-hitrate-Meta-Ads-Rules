@@ -1,0 +1,12 @@
+[
+  { "name": "earshot", "url": "https://github.com/Leonxlnx/earshot", "use": "Lets an assistant judge sound it cannot hear: pick an effect, compare takes, check a mix. Use it before saying how audio sounds.", "licence": "MIT" },
+  { "name": "Clipwing skills (Real SFX)", "url": "https://github.com/Clipwing/skills", "use": "Skills for sound design with real recorded effects placed on the exact frame.", "licence": "No licence stated. Ask the author before you reuse the code." },
+  { "name": "flow-mcp", "url": "https://github.com/GTAI-1/flow-mcp", "use": "Runs Google Flow from an assistant, so clips are generated and downloaded without clicking through the page.", "licence": "ISC" },
+  { "name": "video-shotcraft", "url": "https://github.com/Vincentwei1021/video-shotcraft", "use": "Shot recipes for product promos in Remotion. Look through its gallery for camera moves before you build UI animation.", "licence": "Apache 2.0" },
+  { "name": "Remotion", "url": "https://github.com/remotion-dev/remotion", "use": "Video made in React code. The Code version of every editing prompt is written for it.", "licence": "Its own licence: free for people and small companies, paid above that. Read it first." },
+  { "name": "FFmpeg", "url": "https://github.com/FFmpeg/FFmpeg", "use": "Cuts, joins, encodes and measures. Black-frame, loudness and frame-count checks run on it.", "licence": "LGPL 2.1 or later, GPL with some parts turned on" },
+  { "name": "faster-whisper", "url": "https://github.com/SYSTRAN/faster-whisper", "use": "Transcribes with word timings. Use it to time captions and to check that every take says the script.", "licence": "MIT" },
+  { "name": "Resemblyzer", "url": "https://github.com/resemble-ai/Resemblyzer", "use": "Measures how alike two voices are. Use it to check that one character keeps one voice across clips.", "licence": "Apache 2.0" },
+  { "name": "Demucs", "url": "https://github.com/facebookresearch/demucs", "use": "Splits speech from music and noise, for takes that came back with music in them.", "licence": "MIT. The repository is archived, so it gets no more fixes." },
+  { "name": "Openverse", "url": "https://github.com/WordPress/openverse", "use": "Searches openly licensed sounds and pictures. Check the licence of each file and give the credit it asks for.", "licence": "MIT for the code; each file has its own licence" }
+]

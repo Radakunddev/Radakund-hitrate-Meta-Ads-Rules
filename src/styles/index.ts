@@ -1,0 +1,43 @@
+import { STYLES_1 } from "./data-1";
+import { STYLES_2 } from "./data-2";
+import { STYLES_3 } from "./data-3";
+import { ANIMATED_STYLES } from "./data-animated";
+import { CAPTION_STYLES } from "./data-captions";
+import { STYLES_NEW } from "./data-new";
+import type { VideoStyle } from "./types";
+
+export type { VideoStyle } from "./types";
+export { stylePrompt } from "./prompt";
+
+const ALL: readonly VideoStyle[] = [
+  ...CAPTION_STYLES,
+  ...STYLES_NEW,
+  ...ANIMATED_STYLES,
+  ...STYLES_1,
+  ...STYLES_2,
+  ...STYLES_3,
+];
+
+/** The first rows of the wall; the rest follow in the order of the files. */
+const FIRST: readonly string[] = [
+  "soft-focus", "studio-collage", "rotating-billboard", "lime-punch", "museum-wall",
+  "red-documentary", "accent-stack", "three-steps", "floating-phone", "side-notes",
+  "clean-outline", "stretch-type", "gold-line", "torn-label", "plain-text",
+];
+
+export const STYLES: readonly VideoStyle[] = [
+  ...FIRST.flatMap((id) => ALL.filter((style) => style.id === id)),
+  ...ALL.filter((style) => !FIRST.includes(style.id)),
+];
+
+/** Tracks by Scott Buckley under CC BY 4.0: the licence asks for a credit. */
+export const STYLE_MUSIC: Readonly<Record<string, string>> = {
+  "front-page": "Meanwhile",
+  "foggy-glass": "Cirrus",
+  "block-world": "Ice Cream",
+  "evidence-board": "Katabasis I",
+  "liquid-chrome": "Hyperion",
+  "window-light": "Last and First Light",
+  "tiny-planet": "Adrift Among Infinite Stars",
+  wireframe: "In This Moment",
+};

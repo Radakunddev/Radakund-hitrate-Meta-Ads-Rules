@@ -1,0 +1,60 @@
+---
+title: Strategy and audience
+order: 3
+summary: Who the ad is for, what it promises, and how a batch stays varied.
+---
+
+- **One promise per ad.** Pick the single outcome the ad sells and leave the rest of the service list out. Why: three services in one sentence make an owner's head spin, and nothing sticks.
+- **Let the creative do the targeting.** Show the job, the workplace and the kind of business in the picture and the first lines, never a generic office. Why: ad platforms read the ad itself to decide who sees it.
+- **Get the click, don't explain everything.** The ad carries the core message; the landing page and the sales call do the selling. Why: explainers lose viewers before the promise lands.
+- **Pair a pattern break with proof.** An unusual format earns attention, and one or two short proof lines make it believable. Why: with only one of them, the ad is either fun and forgotten or credible and skipped.
+- **Check that the pain is real for the buyer.** Ask "does this happen in their week?" before building on it. Why: a problem that marketers find interesting ("your suppliers don't talk to each other") can sink a whole concept.
+- **Speak as a peer who respects their work.** "Dogs love it here, the calendar is the hard part", never "you're doing it wrong". Why: blame pushes proud owners away.
+- **Don't flatten the buyer.** Avoid "regular", "average" or "everyday" businesses. Name the team or trade instead. Why: nobody sees themselves as average, and it says nothing about who the ad is for.
+- **Split the message by company stage.** An established company wants data and credibility; an owner-operator wants low risk and a human tone. Tag each concept with one of them. Why: the same proof reassures one and bores the other.
+- **Know who watches, who chooses and who pays.** Write so that none of them feels attacked. Why: a line about saving labour cost can please the boss and alienate the staff who will use the product.
+- **Give the person the credit, not the product.** They end the story more capable. Why: people share and buy what makes them look good.
+- **Build a voice pack per segment.** Collect insider words, running jokes, daily annoyances and taboo topics, and mark which are researched and which are guesses. Why: one insider detail does more for trust than a paragraph of claims.
+- **Never let a joke call the viewer's own trade dishonest or stupid.** Aim it at the shared struggle. Why: the viewer is the buyer.
+- **Watch words that mean different things in two trades.** Never let both meanings meet in one ad. Why: the wrong audience feels addressed and the right one is confused.
+- **Keep a realism list per segment.** Two columns: what we wrote, what is true (team size, prices, daily volumes, how they buy, what they say). Why: most expert review comments are about wrong details.
+- **Match the situation to the kind of work.** A groomer takes phone calls between dogs; she doesn't sit through webinars. Why: an office habit in a hands-on trade breaks belief.
+- **Keep proven and new in balance.** Put about half of a batch on segments that already respond and half on new ones. Why: only proven work stalls learning, and only tests stall results.
+- **Reuse a winning trope in new dress.** Keep its skeleton (who is hurt, the gesture, the pause, the turn) and change the trade, person, reason and gesture. Why: the emotional structure worked, not the costume.
+- **Use fear of being left behind with care.** Put it in a character's mouth, tied to an everyday habit: "My niece books her haircut at midnight. Who calls a salon any more?" Why: a spoken doubt feels true, while an announcer's warning feels like pressure.
+- **"Hype or real?" is an angle of its own.** Many owners are curious about new tools but can't tell which ones work. Why: naming that doubt earns the right to answer it.
+- **Limit seasonal angles.** One concept, or one or two hooks, per batch unless the brief says otherwise, and plan them before the season peaks. Why: they date quickly and crowd out evergreen tests.
+- **Decide whether the viewer lacks ability or capacity.** One can't do the job at all; the other can, but not often or fast enough. Why: they need different ads.
+- **Match the viewer's grammar.** Ability: singular and how-to ("How do I fix my own brakes?"). Capacity: plural and volume ("forty bikes before Friday"). Why: people recognise the way they phrase their own problem.
+- **Write to one entry moment.** Name the task that made them start looking today, not the category. Why: a person mid-task judges only "can it do my thing?"
+- **Start from something the viewer already owns.** Their photo, their calendar, their bike goes in; the result comes out. Why: it is more believable than a result made from nothing.
+- **Write a "not for" list next to the audience.** Include one-off buyers, bargain hunters and the merely curious if they don't stay. Why: a hook that pleases them brings the wrong clicks.
+- **Separate the user from the approver.** The user gets the daily pain and a demo; the approver gets proof, control and team features. Why: the same line can win one and worry the other.
+- **Mark each message as "works for" and "backfires with".** Fear motivates a nervous first-timer and insults a confident expert. Why: a strong pain is not a safe blanket hook.
+- **Never belittle someone the buyer hired or is proud of.** "Replace your mechanic" offends an owner who trained him. Diagnose the problem first. Why: insulted people defend the old way.
+- **Match the switch message to what they leave.** Nothing at all, a patchwork of tools, a rival and a middleman are four different ads. Why: "stop paying a middleman" means nothing to someone who has none.
+- **Decide which feature opens the door and which keeps people.** Lead with the first and mention the second later. Why: the easiest feature to grasp is rarely the deepest value.
+- **Map the feeling under the pain.** Fear, exhaustion, or guilt and lost identity ("I opened a shop to fix bikes, not to answer emails"). Write the thought they never say aloud. Why: it gives different hooks for one problem.
+- **Guilt needs reassurance beside it.** "Nobody could answer that phone and fix a wheel at once." Why: guilt alone feels like an attack.
+- **Sell the viewer's identity back, not only time.** "I'm back at the workbench" beats "save time". Why: generic time-saving claims are background noise.
+- **If the customer both gives and takes, show both sides in one person.** A member posts a repair tip, then uses someone else's. Why: it explains why they stay, not only why they join.
+- **Change the job of the ad for people who already saw one.** Give them proof: a comparison, a real customer, an answered objection. Why: they already felt the pain and still have a doubt.
+- **Sell the outcome first, then the proof, then the category.** "My flat finally has plants that live" comes before "we sell easy-care plants". Why: features explain an outcome, they rarely create the want.
+- **Separate the promise from the mechanism.** The thing that makes the product work is the reason to believe, not the headline. Why: leading with it sells one feature instead of the change.
+- **Sell only what wins.** Before a benefit goes in, ask "why this and not what they already use?" Cut it if the line doesn't answer. Why: a feature everyone has reminds viewers they needn't switch.
+- **Mention parity once, as setup.** "Pots in every size, like anywhere. But each one comes matched to your window." Why: it removes a doubt without becoming the pitch.
+- **Pick a pain that is big enough.** It should cost real time, money, sleep or pride. Why: a true but small annoyance doesn't earn a purchase or a full video.
+- **State the idea in ten words or fewer before choosing a format.** Why: if it takes thirty, the idea is muddy or not new.
+- **Name the gap.** Write down what this viewer doesn't know yet and wants to. No gap, no video. Why: format can't rescue something the viewer already knows.
+- **Run the swap test.** If the script still works with another product dropped in, start again from the viewer. Why: it is a filled-in template, not a concept.
+- **One video, one feature, shown end to end.** Carry the wider range in one short fixed line near the close. Why: several features in one body overload the viewer and none is remembered.
+- **Place a single feature inside the bigger story.** "Step two of my Sunday plant routine." Why: without a frame, a run of single-feature videos reads as unrelated tricks.
+- **Write to one person, as if sending it to them.** Why: it removes greetings, hype and explaining what they already know.
+- **Test specific objects against audience labels.** "Twelve dead ferns" can reach more people than "if you're a plant owner". Why: a label shuts out near-matches. Keep the direct callout when the segment is narrow or cold.
+- **Match the opening to the reason someone buys.** People in pain get empathy first. Busy people get a concrete end-of-day benefit. Gift buyers get the feeling they give. Why: the same product answers different questions.
+- **Give each buying stage its own job.** Cold ads show the situation and the main benefit. Retargeting answers one reason they haven't bought. Why: a general brand video tagged "retargeting" wastes the audience.
+- **Keep part of every batch free of offers (default: half).** An offer-free video has no deal in the voice, picture, call to action or ad text. Why: the brand needs creative that still works after the sale.
+- **Vary situation, opening line, main benefit and objection together.** Why: changing one of the four usually gives the same ad again.
+- **Give a premium product a value argument, not an apology for its price.** Why: defensive price talk makes the price the subject.
+- **Make the first idea fit the category's real use.** Don't borrow a stock-up message for something people buy once a year. Why: it sounds like another shop's ad.
+- **Check what a format can do before pitching it.** Length limits, dialogue, split screens and several speakers all matter. Why: an idea that can't be made costs a review round.

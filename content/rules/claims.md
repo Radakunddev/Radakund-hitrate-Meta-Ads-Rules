@@ -1,0 +1,51 @@
+---
+title: Claims and compliance
+order: 8
+summary: What an ad may say, show and promise.
+---
+
+- **Never make the promise bigger than the client's terms.** If the condition is "by day sixty", it stays in the line; word it shorter instead of cutting it. Why: dropping the condition changes what the client owes.
+- **Make speed claims cover the whole wait.** Count sign-up and setup, not only the automatic part. Why: "in minutes" collapses when setup takes an hour.
+- **Show only confirmed abilities.** Keep three lists: confirmed, limited, not confirmed. Ask before an unconfirmed one enters a script. Why: a lively skit is still a product claim.
+- **Never show the product doing licensed or regulated work.** It may collect papers and send reminders; it may not advise, approve, price or sign. Why: it's a legal risk, and professionals object at once.
+- **Show it asking before it acts.** Especially before it writes to customers or touches money. Why: an assistant acting alone is the buyer's fear, not a selling point.
+- **Name a customer or a result only with written approval for ads.** Check for contract limits per customer. Why: a published case study elsewhere is not permission here.
+- **Don't claim popularity you can't prove.** "Other owners are using it" needs a source. If there is none, the character simply found it. Why: adoption is a factual claim.
+- **Numbers inside jokes are still numbers.** Mark them as invented or leave them out. Why: a viewer or a reviewer may take them as facts.
+- **Take the joke, not the picture.** Rewrite a found joke in your own scene; don't lift photos, handles or real people without the rights. Why: being shared everywhere doesn't clear it for a paid ad.
+- **Give holiday and genre characters an original design.** Why: a famous film's version belongs to someone even when the tale is old.
+- **Never sell fewer people.** No layoff or replacement framing, not even as a joke or inside a real quote. Why: it turns the users against the product.
+- **Show no realistic personal data.** No ID numbers, account numbers or private messages, even invented. Why: it triggers the very fear the ad should calm.
+- **Don't advertise inexperience.** Leave out "we're new", "first customers" and shaky launch gimmicks. Why: they weaken trust more than the deal helps.
+- **Keep a list of retired offers and wording.** Search every new batch for them. Why: old scripts are copied, and dead offers come back with them.
+- **Ask which source is current before you take copy from it.** Why: a client's own website can be behind the offer.
+- **Keep a claim table with four states:** usable, confirm first, internal only, never. Add source and date. Why: writers can check in seconds.
+- **"Free trial" is not "free".** Use the exact offer condition. Why: overpromising breaks trust on the sign-up page.
+- **A guarantee names what it covers, who qualifies and its limits.** Mark early access. Why: the terms protect the claim and make it easier to believe.
+- **Don't turn a scoring method into a promise.** "Ranked for usefulness" does not mean "everyone will see you". Why: the mechanism is not a result.
+- **Avoid absolutes such as "no ads", "never" and "one click" without proof.** Why: one exception makes the ad false.
+- **Don't invent comments, likes, ratings or reviews.** Sample data must not appear under a real person's content or pose as proof. Why: that is fabricated evidence.
+- **A scripted character is not a customer.** Real quotes keep their exact words and need permission; an actor never claims them as their own testimony. Why: first-person scripts can mislead.
+- **Get consent when a voice speaks as the owner of someone's work.** Why: permission to show a post isn't permission to become its author.
+- **Clear footage, music and likeness for old internet clips.** Avoid minors and cruel or tragic material. Why: being public does not make it licensed.
+- **Use only current screens.** Record the source and date; leave out screens you can't confirm. Why: old or invented UI becomes a false feature claim.
+- **Security badges and basic compliance are support, not the hook.** Why: buyers expect them.
+- **Verify objective claims in current official product information.** This covers material, technology, certificates and sizes. Why: old copy and other models are common sources of false claims.
+- **Don't spread one model's feature to the whole range.** Why: "all our pots drain themselves" may be true of one.
+- **Never invent a price, discount, stock level, guarantee, trial, return term or deadline.** Use marked placeholders until confirmed. Why: an attractive guess can become a published promise.
+- **Don't promise a health result.** Describe comfort or support only as far as evidence and local rules allow. Why: cure and pain-free claims are risky and may be unlawful.
+- **Don't imply a professional endorsement you can't show.** Why: a white coat or "recommended by experts" is a claim too.
+- **Keep brand origin and place of manufacture separate.** "A coastal brand" doesn't mean "made on the coast". Why: origin claims have their own rules.
+- **Don't give a generated or cast speaker an invented buying history, long use or result.** Why: it presents fiction as a customer's experience.
+- **When a real person speaks, use what they really experienced.** Why: a scripted result in a real mouth is still false.
+- **Don't fake demand.** No generated piles of parcels, crowds or empty shelves as proof. Why: a picture can mislead as much as a sentence.
+- **Use urgency only with a real end, and stop the ad at that time.** Why: an expired deadline is a false claim.
+- **Tell an outcome as a proven first-person story, not as the viewer's result.** Why: "my Sunday took an hour" differs from "you will save four hours".
+- **Use "free" only for exactly what costs nothing, and state the limit.** Why: "completely free" next to a paid part feels like a trick.
+- **Avoid "unlimited", "anything" and "everything".** Name the real range. Why: one exception makes the line untrue.
+- **Keep comparisons additive: "same clay, plus a water gauge".** Why: it shows the difference without a claim about what others lack.
+- **Date every comparison fact and check it again on posting day.** Why: other products change.
+- **Never build a comparison on a number where you may lose.** Check both sides first. Why: viewers will finish the comparison for you.
+- **Get legal review before using another company's logo or a known character.** Why: common use online isn't permission.
+- **Get consent before cloning, changing or imitating a person's voice or face.** Why: access to a clip isn't a right to use the person.
+- **Don't let retargeting sound as if you watched the viewer.** "Still thinking about it?" is fine; reciting what they viewed isn't. Why: it feels intrusive.

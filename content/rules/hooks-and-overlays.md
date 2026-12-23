@@ -1,0 +1,43 @@
+---
+title: Hooks and overlays
+order: 4
+summary: More ways into the first three seconds, and what keeps text on screen readable.
+---
+
+- **Three big hooks, one plain.** In a set of four, three open on a strange or striking picture and one says it straight to camera. Why: the plain one is insurance and the bold ones find the outliers.
+- **Ask the question the scene raises.** If a dog walks out half-trimmed, the hook is "Why did she stop halfway?" Why: the viewer already has that question, so the loop opens itself.
+- **Put the sharpest fact in the hook.** "Two poodles, one table, same time" beats the setup that explains how it happened. Why: the setup can follow, but the viewer can't be won back.
+- **Give the problem a physical object.** A paper diary full of crossings-out, a ringing phone in a wet towel. Why: an object reads at once and can return in the payoff.
+- **Make group shots readable.** Put one clearly different figure in the middle of similar ones. Why: five alike people are a blur on a phone.
+- **In a family scene, the overlay still carries the buyer's pain.** "Working through my kid's party", not the child's own problem. Why: otherwise the target viewer thinks it's for someone else.
+- **Avoid age and gender contrasts as the joke.** Why: they read as a jab and pull the comments off the product.
+- **Turn emotion up, not into horror.** Exasperated beats sobbing, and a familiar face beats a dramatic light. Why: melodrama played too dark changes the genre.
+- **If a hook adds nothing, cut it and open on the body.** Why: a good first scene beats a weak opener.
+- **Check new hooks against earlier batches.** Why: after a few rounds a team starts repeating its own openings without noticing.
+- **Choose a pain that leads straight to the biggest benefit.** Why: a painful hook with an unrelated body feels like a trick.
+- **Cut pains that are too mild, too odd or not true.** "My friends don't like my bike" is false if friends usually do. Why: a viewer has to nod before they stay.
+- **Describe the situation in the overlay as bluntly as possible.** "Flat tyre again" beats "an unexpected morning". Why: fancy or double-meaning words need a second read.
+- **Don't let the overlay restate the setup.** Name the pain, not the story's conditions. Why: setup has no tension.
+- **Criticise the general habit, not a named platform or rival.** Why: the frustration lands without a legal or approval problem.
+- **Reuse a hook that already works, word for word, before inventing.** Then vary one part at a time. Why: clever replacements usually lose what made it simple.
+- **Plan a small practical gag or reveal in the first second.** One person, one phone, everyday props. Why: it interrupts the scroll and still looks filmable by a real person.
+- **Everything at time zero is fully visible.** No fade or pop on frame 1. Why: the first frame is also the thumbnail and the first impression.
+- **Use hooks from five families before repeating one:** recognition, provocation, a precise moment, a sourced number, a direct question. Why: this keeps a batch from being one hook reworded.
+- **Say the expected doubt in the hook when the offer sounds impossible.** "A same-day repair? I didn't believe that either." Why: the viewer is already thinking it.
+- **Expert codes and jargon belong in a hook only if insiders use them daily.** Why: the right word proves you know the trade; the wrong one exposes you.
+- **Show the result in the first frames when the format allows.** Why: the viewer sees the value before deciding to stay.
+- **Pair a big value with a small, true cost.** "Forty plants, ten minutes a week." Why: every scroller weighs what they get against the time.
+- **Use the largest true number.** Use a real count, never a rounded-up one. Why: bigger numbers open a bigger gap, and an invented one ends trust.
+- **Make line one sell line two.** Read the script from the top and ask at each break, "would I keep listening?" Why: a strong payoff doesn't help if nobody reaches it.
+- **Open the next question before the current one closes, around two thirds in.** Why: viewers leave when they feel finished.
+- **Make the viewer curious, not just the character.** Why: a curious person on screen opens no question in the viewer.
+- **Pay real stakes with a real result.** Never "just kidding" or a fake reveal. Why: a deflated hook costs trust in later videos.
+- **Use a question hook only when the viewer already has the fear and can't answer it.** "What happens to your plants when you're away for a month?" Why: a yes/no question is easy to dismiss.
+- **Never open with "What if you could…".** Why: it sounds like an infomercial.
+- **Give a plain talking hook a pattern interrupt.** Something is already happening on frame one while the person speaks normally. Why: a person sitting still at a desk looks like every other post.
+- **Let the speaker ignore the odd thing around them.** Why: calm against chaos is the joke; mugging kills it.
+- **Keep a spectacular hook looking phone-filmed when the ad is UGC.** Real mess, small-sensor focus, uneven light. Why: a film or effects look breaks the format's promise.
+- **Return to a normal setting right after a spectacular hook.** The result lands on the first body beat. Why: a stunt that carries on competes with the message.
+- **Don't reuse a hook format in neighbouring posts.** Repeat an opener only when it is proven for that account. Why: the second one looks like the first.
+- **Keep on-screen labels human.** "I repotted all twelve", not "TWELVE POTS. ZERO MESS." Why: a tagline reads as an ad and often makes no sense alone.
+- **Use at most two text layers at once: captions and one label.** Drop a label that repeats the caption. Why: a third layer competes with the picture.

@@ -1,0 +1,23 @@
+---
+title: Nature documentary
+order: 31
+group: Mock formats
+summary: People at work, filmed and narrated like wildlife.
+---
+
+## Structure
+
+The creature in its habitat, its struggle, a new species of helper, peace.
+
+## Rules
+
+- Lean into it fully.
+- Warm, clear narrator, no whispering.
+- Don't copy a famous presenter's voice.
+- One narrator voice for the whole film, hooks included.
+- People on screen keep their mouths closed.
+- Works in live action, wool, clay or 3D: see the animation styles.
+
+## What worked and what did not
+
+- Good for people who don't yet see the problem. A half-hearted version looks like a normal ad with a strange voice.
