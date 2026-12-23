@@ -40,6 +40,10 @@ export const WORKFLOWS = read(
 export const AGENTS = read(
   import.meta.glob("../content/agents/*.md", { eager: true, query: "?raw", import: "default" }),
 );
+/** Extras for special setups, never a rule. */
+export const [PRO_TIPS] = read(
+  import.meta.glob("../content/pro-tips.md", { eager: true, query: "?raw", import: "default" }),
+);
 export type Step = { name: string; model: string; from: string; result: string; text: string; prompt: string };
 export const steps = (doc: Doc): Step[] =>
   doc.body.split(/^## /m).slice(1).map((part) => {

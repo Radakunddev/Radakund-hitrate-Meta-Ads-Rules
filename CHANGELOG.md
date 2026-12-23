@@ -7,3 +7,4 @@
 - Six new editing styles in a new group, Beauty & glam: Silk & Petals, Rouge, Soft Glam, Love Letter, Glow Diary and Blush Rise.
 - Every editing prompt with sound says which sound plays when, how loud, and which free tools to install for it.
 - New base rule: a rebuilt app screen, such as ChatGPT or iMessage, looks like the real app.
+- Pro tips for special setups: two computers, a server, messages from a phone.

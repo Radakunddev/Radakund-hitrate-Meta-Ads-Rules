@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  AGENTS, ANIMATION, CONCEPTS, REPOS, RULES, SAMPLES, WORKFLOWS,
+  AGENTS, ANIMATION, CONCEPTS, PRO_TIPS, REPOS, RULES, SAMPLES, WORKFLOWS,
   animationPrompt, conceptPrompt, list, rulePrompt, steps, workflowPrompt, type Doc,
 } from "./content";
 import { Flow, Logos } from "./flow";
@@ -354,6 +354,11 @@ function Agents() {
           </li>
         ))}
       </ol>
+      <section className="tips">
+        <h2>{PRO_TIPS!.head.title}</h2>
+        <p>{PRO_TIPS!.head.summary}</p>
+        <Text>{PRO_TIPS!.body}</Text>
+      </section>
     </>
   );
 }

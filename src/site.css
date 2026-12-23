@@ -194,3 +194,5 @@ h2 .aside { font-size: .55em; }
 .loops dt { color: var(--yellow); font-weight: 700; }
 .loops dd { margin: .15rem 0 0; color: var(--soft); }
 .loops-more { margin-bottom: 3.5rem; }
+.tips { max-width: 50rem; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1.4rem 1.5rem 1.6rem; margin-top: 1rem; }
+.tips > p { color: var(--soft); margin: .4rem 0 1.2rem; }
