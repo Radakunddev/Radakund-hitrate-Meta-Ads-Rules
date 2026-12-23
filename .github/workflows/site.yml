@@ -1,0 +1,41 @@
+# Builds the website and puts it on GitHub Pages after every push to main.
+# The videos are not in the code: they come from the release called "media".
+name: Website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Get the videos
+        run: |
+          gh release download media --pattern media.tar
+          mkdir -p public && tar -xf media.tar -C public && rm media.tar
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: npm run build
+        env:
+          SITE_BASE: /${{ github.event.repository.name }}/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: pages
+        uses: actions/deploy-pages@v5

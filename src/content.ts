@@ -24,12 +24,14 @@ function read(files: Record<string, string>): Doc[] {
 export const RULES = read(
   import.meta.glob("../content/rules/*.md", { eager: true, query: "?raw", import: "default" }),
 );
+export const SAMPLES: Record<string, number | undefined> = samples;
+/** Only what we have made: a concept type appears once it has a sample video. */
 export const CONCEPTS = read(
   import.meta.glob("../content/concepts/*.md", { eager: true, query: "?raw", import: "default" }),
-);
+).filter(({ id }) => SAMPLES[id]);
 export const ANIMATION = read(
   import.meta.glob("../content/animation/*.md", { eager: true, query: "?raw", import: "default" }),
-);
+).filter(({ head }) => head.sample !== "none");
 /** The tutorial: one file per kind of video, one "## " part per step. */
 export const WORKFLOWS = read(
   import.meta.glob("../content/workflow/*.md", { eager: true, query: "?raw", import: "default" }),
@@ -61,7 +63,7 @@ At each step give me the finished prompts for my script, tell me what to attach,
 ${doc.body}`;
 export const REPOS = repos;
 /** How many sample videos a concept type has in media/concepts/. */
-export const SAMPLES: Record<string, number | undefined> = samples;
+
 
 export const list = (value: string | undefined) =>
   value ? value.split(",").map((part) => part.trim()) : [];

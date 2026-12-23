@@ -47,7 +47,11 @@ for (const [id] of samples) if (!existsSync(`content/concepts/${id}.md`)) proble
 const fan = [...readFileSync("src/app.tsx", "utf8").match(/const FAN = \[(.*?)\]/s)[1].matchAll(/"([^"]+)"/g)].map((match) => match[1]);
 const animation = readdirSync("content/animation").map((name) => name.replace(".md", ""));
 const played = animation.filter((id) => !/^sample: none$/m.test(readFileSync(`content/animation/${id}.md`, "utf8")));
+// The original pictures beside the steps in src/making.ts.
+const steps = samples.flatMap(([id]) => ["sheet", "frame"].map((kind) => `public/media/steps/${id}-${kind}.webp`));
 if (existsSync("public/media")) {
+  for (const [id] of samples)
+    if (!steps.some((file) => file.includes(`/${id}-`) && existsSync(file))) problems.push(`${id} has no sheet or frame in public/media/steps`);
   const want = [
     ...styles.flatMap((id) => ["mp4", "loop.mp4", "webp", "jpg"].map((end) => `public/media/editing/${id}.${end}`)),
     ...samples.flatMap(([id, count]) => Array.from({ length: count }, (_, at) => `${id}-${at + 1}`))
@@ -57,7 +61,7 @@ if (existsSync("public/media")) {
   ];
   for (const file of want) if (!existsSync(file)) problems.push(`${file} is missing`);
   for (const file of files.filter((name) => name.startsWith("public/media/")))
-    if (!want.includes(file)) problems.push(`${file} belongs to no style`);
+    if (!want.includes(file) && !steps.includes(file)) problems.push(`${file} belongs to no style`);
   for (const file of want.filter((name) => name.endsWith(".mp4") && existsSync(name))) {
     let tags;
     try {

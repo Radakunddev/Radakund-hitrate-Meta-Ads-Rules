@@ -120,17 +120,6 @@ function Rows({ docs, folder, prompt }: { docs: readonly Doc[]; folder: string; 
 }
 
 /** The types with a sample video first, as cards; the others as rows. */
-function Concepts({ docs }: { docs: readonly Doc[] }) {
-  const filmed = docs.filter((doc) => SAMPLES[doc.id]);
-  const rest = docs.filter((doc) => !SAMPLES[doc.id]);
-  return (
-    <>
-      {filmed.length > 0 && <div className="wall">{filmed.map(conceptCard)}</div>}
-      {rest.length > 0 && <Rows docs={rest} folder="concepts" prompt={conceptPrompt} />}
-    </>
-  );
-}
-
 function Home({ tool, setTool }: ToolProps) {
   return (
     <>
@@ -155,7 +144,7 @@ function Home({ tool, setTool }: ToolProps) {
       </section>
       <section className="block">
         <h2>Concept types</h2>
-        <div className="wall">{CONCEPTS.filter((item) => SAMPLES[item.id]).map(conceptCard)}</div>
+        <div className="wall">{CONCEPTS.map(conceptCard)}</div>
         <Link className="more" to="/concepts">See all {CONCEPTS.length} concept types</Link>
       </section>
       <section className="block">
@@ -172,7 +161,7 @@ function Home({ tool, setTool }: ToolProps) {
       </section>
       <section className="block">
         <h2>Animation styles</h2>
-        <AnimationWall />
+        <div className="wall">{ANIMATION.map(animationCard)}</div>
       </section>
       <section className="block">
         <h2>Rules</h2>
@@ -264,17 +253,6 @@ function Steps({ folder, items, at }: { folder: string; items: { id: string; nam
   );
 }
 
-/** The styles with a sample as cards; one without waits below as a row. */
-function AnimationWall() {
-  const silent = ANIMATION.filter((doc) => doc.head.sample === "none");
-  return (
-    <>
-      <div className="wall">{ANIMATION.filter((doc) => !silent.includes(doc)).map(animationCard)}</div>
-      {silent.length > 0 && <Rows docs={silent} folder="animation" prompt={animationPrompt} />}
-    </>
-  );
-}
-
 function Workflow({ doc }: { doc: Doc }) {
   return (
     <>
@@ -315,7 +293,7 @@ function Workflow({ doc }: { doc: Doc }) {
 function AnimationPage({ doc }: { doc: Doc }) {
   return (
     <div className="detail">
-      {doc.head.sample !== "none" && <Player files={clip("animation", doc.id)} />}
+      <Player files={clip("animation", doc.id)} />
       <div className="side">
         <Head title={doc.head.title!}>{doc.head.summary}</Head>
         <dl>
@@ -382,7 +360,7 @@ function Page({ path, ...tools }: { path: string } & ToolProps) {
     return (
       <>
         <Head title="Animation styles">Play a style, then copy its system prompt and give your assistant a script.</Head>
-        <AnimationWall />
+        <div className="wall">{ANIMATION.map(animationCard)}</div>
       </>
     );
   if (path === "/concepts")
@@ -392,7 +370,7 @@ function Page({ path, ...tools }: { path: string } & ToolProps) {
         {[...new Set(CONCEPTS.map((item) => item.head.group))].map((group) => (
           <section key={group} className="group">
             <h2>{group}</h2>
-            <Concepts docs={CONCEPTS.filter((item) => item.head.group === group)} />
+            <div className="wall">{CONCEPTS.filter((item) => item.head.group === group).map(conceptCard)}</div>
           </section>
         ))}
       </>

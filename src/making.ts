@@ -18,64 +18,50 @@ const LOGOS: [name: string, logo: string][] = [
 ];
 export const logosIn = (text: string) => LOGOS.filter(([name]) => text.includes(name));
 
-export type Making = "script" | "sheet" | "frame" | "clip" | "voice" | "music" | "screen" | "edit";
+export type Making = "sheet" | "frame" | "clip" | "voice" | "edit";
+/** Sheets and frames show the original picture: public/media/steps/<concept>-<kind>.webp. */
 export type MakingStep = { kind: Making; name: string; model: string; note: string };
 const step = (kind: Making, name: string, model: string, note: string): MakingStep => ({ kind, name, model, note });
 
 const sheet = step("sheet", "Character image", "SOUL 2", "One sheet per person: the same face and clothes from every side.");
-const element = step("frame", "Element frame", "GPT Image 2", "The person from the sheet, sitting in the real place.");
+const element = step("frame", "Element frame", "GPT Image 2", "The person from the sheet, in the real place.");
+const place = step("frame", "Element frame: the place", "GPT Image 2", "The location with nobody in it, so it stays the same in every shot.");
 const scene = step("clip", "Video", "Happy Wan", "The sheets go in as references, with no starting frame. The voices come with the clip.");
-const still = step("clip", "Video", "Happy Wan", "Each clip starts from its frame. No talking, mouths closed.");
+const fromFrame = step("clip", "Video", "Happy Wan", "The clip starts from the frame. The voices come with it.");
+const still = step("clip", "Video", "Happy Wan", "Each clip starts from its frame. Nobody talks.");
 const narrator = step("voice", "Narrator", "ElevenLabs v4", "Recorded first. The pictures are cut to its length.");
 const resolve = step("edit", "Edit", "DaVinci Resolve", "Captions, phone screens, music and the end card.");
 const effects = step("edit", "Edit", "After Effects", "Text, screens, logo and the end card.");
-const words = step("script", "Words", "Claude", "The lines come first, because here they are the ad.");
+const start = step("frame", "Starting frame", "GPT Image 2", "The first moment of the shot, with calm space for the text.");
 const cartoon = [
-  step("sheet", "Element frames", "GPT Image 2.6 Sunburst", "One sheet per character and one empty picture per place, in the chosen look."),
-  step("frame", "Starting frames", "GPT Image 2.6 Sunburst", "One per hook: the first moment of the action."),
+  step("sheet", "Element frame: the character", "GPT Image 2.6 Sunburst", "One sheet per character, drawn in the chosen look."),
+  step("frame", "Starting frame", "GPT Image 2.6 Sunburst", "One per hook: the first moment of the action."),
   step("clip", "Video", "Happy Wan", "The body first, from the element frames. Then each hook from its starting frame."),
   resolve,
 ];
 const moving = [sheet, scene, resolve];
-const narrated = [sheet, narrator, step("frame", "Starting frames", "GPT Image 2", "One picture per shot, made with the sheet."), still, resolve];
-const product = [
-  step("frame", "Starting frames", "Nano Banana Pro", "Made from a real photo of the product, so its shape and label stay right."),
-  step("clip", "Video", "Happy Wan or Seedance 2.0", "Seedance when the camera moves or one clip holds several shots."),
-  effects,
-];
-const screen = [
-  step("screen", "Real screen", "Your own product", "Record the real request and the real result."),
-  step("voice", "Voice", "ElevenLabs v3", "All the lines in one take."),
-  effects,
-];
-const presenter = [
-  sheet,
-  step("frame", "Starting frame", "GPT Image 2", "The person at their desk, as their propped phone sees them."),
-  step("clip", "Video", "Gemini Omni Flash 1.2", "One line per clip of 5 to 6 seconds, for the best lip sync."),
-  resolve,
-];
-const quiet = [
-  words,
-  step("frame", "Starting frame", "GPT Image 2", "An ordinary, calm picture with room for the words."),
-  still,
-  effects,
-];
-const picture = [words, step("frame", "Picture", "GPT Image 2", "The scene with no writing in it."), step("edit", "Layout", "Claude", "Sets the real text, price and logo on top.")];
+const placed = [sheet, element, fromFrame, resolve];
+const located = [sheet, place, step("clip", "Video", "Happy Wan", "The sheets and the place go in as references. The voices come with the clip."), resolve];
+const behindText = [start, still, effects];
 
 const RECIPES: [steps: MakingStep[], ids: string][] = [
-  [moving, "ugc-skit microdrama the-best-person-quits walk-around day-in-my-life the-letter-arrives the-long-wait office-mockumentary community-story product-against-the-usual recurring-characters holiday street-interview movie-trailer reality-show broadcast-formats maker-at-work one-body-many-trades"],
-  [[sheet, element, step("clip", "Video", "Happy Wan", "Each speaker's clips start from their own frame. Nobody looks at the camera."), resolve], "podcast"],
-  [presenter, "talking-head big-number whispered-secret educational customer-words reading-reactions product-review talking-hack the-maths choice-helper retargeting how-to challenge three-tricks"],
-  [narrated, "nature-documentary everyday-voiceover nostalgia-montage before-and-after process-series"],
+  [moving, "microdrama the-best-person-quits day-in-my-life walk-around holiday"],
+  [[sheet, scene, effects], "before-and-after wrong-and-right"],
+  [placed, "podcast ugc-skit broadcast-formats product-against-the-usual"],
+  [located, "movie-trailer reality-show"],
+  [
+    [
+      sheet,
+      step("frame", "Starting frame", "GPT Image 2", "The person at their desk, as their propped phone sees them."),
+      step("clip", "Video", "Gemini Omni Flash 1.2", "One line per clip of 5 to 6 seconds, for the best lip sync."),
+      resolve,
+    ],
+    "talking-head",
+  ],
+  [[sheet, narrator, step("frame", "Starting frame", "GPT Image 2", "One picture per shot, made with the sheet."), still, resolve], "nature-documentary"],
   [cartoon, "retro-cartoon family-animation handmade-worlds game-look"],
-  [[narrator, step("frame", "Starting frames", "GPT Image 2", "One picture per shot, all in the same miniature world."), still, resolve], "narrated-3d-story"],
-  [[step("music", "Song", "ElevenLabs Music v2.5", "The song is the script, so it is made first."), ...cartoon], "song"],
-  [quiet, "word-wall word-stack quiet-object myth-and-answer meme"],
-  [[words, effects], "wrong-and-right"],
-  [screen, "screen-recording chat-to-result checked-before-it-leaves whats-new"],
-  [[presenter[0]!, presenter[1]!, presenter[2]!, step("screen", "Real screen", "Your own product", "Recorded, never generated."), effects], "split-demo"],
-  [product, "brand-spot kinetic-product-film sound-close-up unboxing try-on impossible-picture"],
-  [picture, "static-ad carousel variant-cascade comparison offer-series"],
+  [[narrator, step("frame", "Starting frame", "GPT Image 2", "One picture per shot, all in the same miniature world."), still, resolve], "narrated-3d-story"],
+  [behindText, "word-wall big-number"],
 ];
 const BY_ID = new Map(RECIPES.flatMap(([steps, ids]) => ids.split(" ").map((id) => [id, steps] as const)));
 export const makingOf = (id: string): MakingStep[] => {
@@ -83,6 +69,10 @@ export const makingOf = (id: string): MakingStep[] => {
   if (!found) throw new Error(`src/making.ts has no steps for the concept type "${id}"`);
   return found;
 };
+
+/** The sample the pictures belong to, when it is not the first one. */
+const SAMPLE: Record<string, number> = { microdrama: 2, "nature-documentary": 3, "talking-head": 2, "wrong-and-right": 2 };
+export const madeSample = (id: string) => `${id}-${SAMPLE[id] ?? 1}`;
 
 /** Samples on the page that were made before we moved to Happy Wan. */
 const EARLIER: Record<string, string> = {
