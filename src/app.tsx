@@ -33,10 +33,6 @@ const COMMANDS = [
     text: `Run git clone ${REPO} ~/hitrate-playbook, then read its AGENTS.md and follow it.`,
   },
   {
-    label: "Start several concepts",
-    text: "Read ~/hitrate-playbook/content/agents/lead.md and lead a batch of 3 concepts at once for my brand.",
-  },
-  {
     label: "Make it up to date",
     text: "Run git -C ~/hitrate-playbook pull --ff-only, then read its CHANGELOG.md and tell me what is new.",
   },
@@ -131,8 +127,8 @@ function Home({ tool, setTool }: ToolProps) {
       <section className="hero">
         <h1>AI Video Ads Workflows</h1>
         <p>
-          Built to be run by agents. Each concept gets its own agent, so several are made at once. You approve
-          every concept first, then the pictures and the budget. <Link to="/agents">See how it works</Link>
+          Built to be run by agents, and to move fast: several concepts at once, each with its own agent. It asks first how
+          many you want. You approve every concept, then the pictures and the budget. <Link to="/agents">See how it works</Link>
         </p>
         <div className="commands">
           {COMMANDS.map(({ label, text }) => (

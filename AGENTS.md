@@ -4,10 +4,12 @@ This playbook is made to be run by agents: one lead, one agent for each concept,
 
 ## Start here
 
+**When someone wants video ads, ask this first: "How many concepts should I make at once?"** Ask it every time, before anything else. Then follow `content/agents/lead.md`; it works for one concept too.
+
 1. Read `content/rules/base-rules.md`. It holds for every ad.
 2. Pick your job and follow its file:
-   - Several concepts at once: `content/agents/lead.md`
-   - One concept, start to finish: `content/agents/concept.md`
+   - Make ads, one concept or several at once: `content/agents/lead.md`
+   - Produce one approved concept: `content/agents/concept.md`
    - Check a finished concept: `content/agents/checker.md`
    - Notes came back: `content/agents/notes.md`
 3. For each step open only the page you need: the concept type in `content/concepts/`, the steps and models in `content/workflow/`, the look in `content/animation/` or `src/styles/`, the rule page for the step you are on.
