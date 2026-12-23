@@ -1,22 +1,24 @@
 ---
-title: Action comedy short film
+title: John Wick-style action comedy
+plain: Serious action thriller, played for a joke
+asked: John Wick, Guy Ritchie
 order: 16
 pictures: None, text only
 video: Seedance 2.5
 best: Bold openings, Underdog stories, Brands with a sense of humour
-summary: The last person you expect wins the fight, filmed like a serious action thriller.
+summary: An everyday person in a scene filmed like a serious action thriller.
 ---
 
 ## The look
 
 ```
-Live-action action thriller, cinematic 16:9, a 24-hour laundromat at night. Teal fluorescent light inside, a magenta neon sign in the window, wet reflections on the floor. Ultra-wide lens close to the faces, low angles, fine film grain, haze in the air.
+Live-action thriller, cinematic 16:9, [an ordinary place] at night. Two light colours, such as teal inside and magenta neon in the window, with reflections on the floor. Ultra-wide lens close to the faces, low angles, fine film grain, haze in the air.
 ```
 
-- The hero is the one nobody would bet on: a tiny grandmother in a yellow cardigan against three men in hoods.
-- Her clothes carry the only warm colour, so she is found at once in every fast shot.
-- She stays calm and a little annoyed. She never plays the joke.
-- She fights with what she has: a handbag, a laundry basket, a cloud of washing powder.
+- The hero is the one nobody would bet on: in the sample a tiny grandmother against three men in a laundromat.
+- The hero's clothes carry the only warm colour, so the eye finds them in every fast shot.
+- They stay calm and a little annoyed, and never play the joke.
+- They fight with what the place gives them: a handbag, a basket, a cloud of washing powder.
 
 ## The story, in 20 seconds
 
@@ -24,7 +26,7 @@ Live-action action thriller, cinematic 16:9, a 24-hour laundromat at night. Teal
 2. One dry line, without turning around.
 3. The first move is over before anyone understands it.
 4. One big visual idea: the fight inside a cloud of white powder.
-5. She goes back to the chore. The last shot is quiet and wide, from outside.
+5. The hero goes back to the chore. The last shot is quiet and wide, from outside.
 
 ## The prompt
 

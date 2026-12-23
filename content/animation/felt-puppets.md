@@ -1,10 +1,12 @@
 ---
-title: Felt puppet comedy
+title: Muppet-style felt puppets
+plain: Felt hand puppets
+asked: Muppets, Sesame Street
 order: 4
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
-best: Office skits, Learning something new, Weekday stories
-summary: Fleece puppets with yarn hair in a tiny office, filmed like a real puppet sketch.
+best: Skits, Learning something new, Gentle humour
+summary: Fleece puppets with foam eyes and yarn hair on a tiny set, filmed like a real puppet sketch.
 ---
 
 ## The look

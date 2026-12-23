@@ -1,13 +1,13 @@
 ---
-title: Weather, doorbell, game show
+title: TV and camera formats
 order: 34
 group: Mock formats
-summary: A broadcast or camera format everyone knows, applied to a trade.
+summary: A format everyone knows at once, such as a weather report, a dashcam or a game show, used for your message.
 ---
 
 ## Structure
 
-The format in the first frame, the work problem in its language, a break in the format when help arrives.
+The format in the first frame, the problem in its language, a break in the format when help arrives.
 
 ## Rules
 

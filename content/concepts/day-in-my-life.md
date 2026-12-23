@@ -2,7 +2,7 @@
 title: Day in my life
 order: 2
 group: People on camera
-summary: A vlog with time stamps through one working day, problems included.
+summary: A vlog with time stamps through one day, problems included.
 ---
 
 ## Structure

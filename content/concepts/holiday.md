@@ -1,8 +1,8 @@
 ---
-title: Holiday story, spoken
+title: Seasonal story, spoken
 order: 61
 group: Choosing and offers
-summary: The usual pain in the week when time off matters most.
+summary: The usual problem, in the days when time off matters most. The sample is Christmas.
 ---
 
 ## Structure

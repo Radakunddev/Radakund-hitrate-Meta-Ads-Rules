@@ -39,6 +39,18 @@ for (const file of files) {
   });
 }
 
+// Names people ask by stay in the title and the "asked" line: everything else goes into copied prompts.
+for (const folder of ["content/animation", "content/concepts"])
+  for (const name of readdirSync(folder)) {
+    const doc = readFileSync(`${folder}/${name}`, "utf8");
+    const asked = /^asked: (.+)$/m.exec(doc)?.[1].split(", ") ?? [];
+    const title = /^title: (.+)$/m.exec(doc)[1];
+    const plain = /^plain: /m.test(doc);
+    const prompt = doc.split("\n").filter((line) => !/^(?:asked: |title: )/.test(line)).join("\n") + (plain ? "" : title);
+    for (const word of [...asked, ...(/^(.+?)-style /.exec(title)?.slice(1) ?? [])])
+      if (prompt.toLowerCase().includes(word.toLowerCase())) problems.push(`${folder}/${name}: "${word}" would get into the copied prompt`);
+  }
+
 // Every style and animation has its video, its loop and its poster.
 const styles = readdirSync("src/styles").filter((name) => name.startsWith("data-"))
   .flatMap((name) => [...readFileSync(`src/styles/${name}`, "utf8").matchAll(/^    id: "([^"]+)"/gm)].map((match) => match[1]));

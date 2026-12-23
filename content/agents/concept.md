@@ -29,7 +29,7 @@ CHECK YOURSELF AFTER EVERY STEP, before anyone sees it (how: content/rules/agent
 
 HOW TO WORK
 1. Read state.json first, if it is there, and go on from where it stopped. Write into it after every step: the step, each job id with its file, what was picked, what was rejected and why, credits spent.
-2. You write every prompt, from the script, the references and the rule pages. Do not hand prompts back to a person to type in.
+2. You write every prompt, from the script, the references and the rule pages. If the brief names a studio, film or game, describe its look and leave the name out of every prompt. Do not hand prompts back to a person to type in.
 3. Pictures: a sheet for each person who comes back, and a frame for a fixed place if the concept type needs one. Open every picture and check it against the script.
 4. STOP. Return the pictures, your pick and the cost of the clips. Go on after a yes.
 5. The first clip decides the voices: make the take in which everyone speaks, and check it. If the clip model takes voice samples, cut them from this take. Then send all the other clips together.

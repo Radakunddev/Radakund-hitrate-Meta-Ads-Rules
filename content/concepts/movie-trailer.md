@@ -2,7 +2,7 @@
 title: Movie trailer
 order: 32
 group: Mock formats
-summary: An over-the-top trailer for an everyday work problem.
+summary: An over-the-top cinema trailer for an everyday problem.
 ---
 
 ## Structure

@@ -1,8 +1,9 @@
 ---
-title: Dating or reality show
+title: Reality or dating show
+asked: Love Island, The Bachelor
 order: 33
 group: Mock formats
-summary: The usual solutions turn up as contestants.
+summary: The options people choose between turn up as contestants.
 ---
 
 ## Structure

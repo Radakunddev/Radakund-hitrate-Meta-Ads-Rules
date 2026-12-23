@@ -1,8 +1,10 @@
 ---
-title: 2D cartoon skit
+title: Looney Tunes-style colour cartoon
+plain: 1940s hand-inked colour cartoon skit
+asked: Looney Tunes, Tom and Jerry, Tex Avery
 order: 36
 group: Animated and impossible
-summary: An old hand-drawn look with today's phones and cars in it.
+summary: Big caricatures, snappy gags and an old hand-inked look, with today's phones and cars in it.
 ---
 
 ## Structure

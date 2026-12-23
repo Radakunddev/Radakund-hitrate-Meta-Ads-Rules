@@ -1,8 +1,8 @@
 ---
-title: Holiday story, narrated
+title: Seasonal story, narrated
 order: 61.5
 group: Choosing and offers
-summary: One person tells their own December over silent clips.
+summary: One person tells their own holiday season over silent clips.
 ---
 
 ## Structure

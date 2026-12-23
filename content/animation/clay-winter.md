@@ -1,24 +1,26 @@
 ---
-title: Clay and card winter
+title: Aardman-style clay animation
+plain: Handmade clay stop-motion
+asked: Aardman, Wallace and Gromit, Shaun the Sheep
 order: 5
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
-best: Holiday ads, Warm endings, Small teams
-summary: A cardboard town in cotton snow, with one warm light left on.
+best: Warm stories, Holidays, Small teams
+summary: Round clay people with visible thumbprints in a small world of card and felt. The sample is a winter version.
 ---
 
 ## The look
 
 ```
-Handmade stop-motion clay: visible thumbprints, felt and corrugated cardboard sets, tiny real paper files, cotton-wool snow. Round, friendly clay people with big eyes, knitted scarves and mitten hands. Warm cream and ink colours with winter blues.
+Handmade stop-motion clay: visible thumbprints, felt and corrugated cardboard sets, tiny real paper props. Round, friendly clay people with big eyes and mitten hands. Warm cream and ink colours. [For winter: cotton-wool snow, knitted scarves, cold blues.]
 ```
 
-- One warm light in a cold blue picture shows where to look. It is the product's screen or a lamp in a window.
+- One warm light in a cooler picture shows where to look. It is the product's screen or a lamp in a window.
 - Make one style frame, approve it, and attach it as the only reference to all the others.
 
 ## Movement
 
-Slow. A truck rolls in, a head comes up from behind the paper, snow falls. One movement per shot, and the camera barely moves.
+Slow. Something rolls in, a head comes up, snow falls. One movement per shot, and the camera barely moves.
 
 ## Story and sound
 

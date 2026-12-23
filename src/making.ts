@@ -78,7 +78,7 @@ const RECIPES: [steps: MakingStep[], ids: string][] = [
     "nature-documentary-animated",
   ],
   [[narrator, step("frame", "Starting frame", "GPT Image 2.6 Sunburst", "One picture per shot, all in the same clay and card."), still, edit], "handmade-worlds-narrated"],
-  [cartoon, "retro-cartoon family-animation handmade-worlds game-look"],
+  [cartoon, "retro-cartoon black-and-white-cartoon family-animation handmade-worlds game-look"],
   [[narrator, step("frame", "Starting frame", "GPT Image 2", "One picture per shot, all in the same miniature world."), still, edit], "narrated-3d-story"],
   [behindText, "word-wall big-number"],
 ];
@@ -109,6 +109,7 @@ const EARLIER: Record<string, string> = {
   "handmade-worlds-narrated": "This sample was made with Kling 3.0",
   "before-and-after-narrated": "One of these samples was made with Seedance 2.5",
   "retro-cartoon": "These samples were made with Seedance 2.5",
+  "black-and-white-cartoon": "These samples were made with Seedance 2.5",
   holiday: "This sample was made with Seedance 2.5",
   "movie-trailer": "This sample was made with Seedance 2.5",
   "reality-show": "This sample was made with Seedance 2.5",

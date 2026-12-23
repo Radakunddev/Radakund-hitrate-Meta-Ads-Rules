@@ -1,10 +1,11 @@
 ---
 title: Cozy pixel art
+asked: Stardew Valley
 order: 13
 pictures: GPT Image 2
 video: Veo 3.1 Lite
-best: Quiet personal stories, Creators and hobbies, Community apps
-summary: A small character in a warm 16-bit room, with captions like a game's text box.
+best: Quiet personal stories, Games and hobbies, Community apps
+summary: A small character in a warm 16-bit world, with captions like a game's text box.
 ---
 
 ## The look

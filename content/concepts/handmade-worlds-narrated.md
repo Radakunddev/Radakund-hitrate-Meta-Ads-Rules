@@ -1,13 +1,15 @@
 ---
-title: Clay world, narrated
+title: Aardman-style clay animation, narrated
+plain: Clay stop-motion with a narrator
+asked: Aardman, Wallace and Gromit, Shaun the Sheep
 order: 38.5
 group: Animated and impossible
-summary: Silent clay characters in a tiny set, and one warm narrator.
+summary: Silent clay characters on a tiny set, and one warm narrator.
 ---
 
 ## Structure
 
-A tiny workplace, one problem, a gentle joke, a calm ending.
+A tiny place, one problem, a gentle joke, a calm ending.
 
 ## Rules
 

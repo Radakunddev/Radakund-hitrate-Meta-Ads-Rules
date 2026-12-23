@@ -1,13 +1,15 @@
 ---
-title: Puppets, spoken
+title: Muppet-style puppets
+plain: Felt puppets who speak
+asked: Muppets, Sesame Street
 order: 38
 group: Animated and impossible
-summary: Handmade puppets in a tiny set who say every line themselves.
+summary: Handmade puppets on a tiny set who say every line themselves.
 ---
 
 ## Structure
 
-A tiny workplace, one problem, a gentle joke, a calm ending.
+A tiny place, one problem, a gentle joke, a calm ending.
 
 ## Rules
 

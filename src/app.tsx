@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useState } from "react";
 import {
-  AGENTS, ANIMATION, CONCEPTS, FOLDERS, PRO_TIPS, REPOS, TIPS, RULES, SAMPLES, WORKFLOWS,
+  AGENTS, ANIMATION, CONCEPTS, FOLDERS, REPOS, RULES, SAMPLES, WORKFLOWS,
   animationPrompt, conceptPrompt, list, rulePrompt, steps, workflowPrompt, type Doc,
 } from "./content";
 import { Flow, Logos } from "./flow";
 import { Link, usePath } from "./router";
 import { STYLES, STYLE_MUSIC, stylePrompt, type VideoStyle } from "./styles";
 import { EDIT_TOOLS, VIDEO_STYLE_THEMES, isEditTool, type EditTool } from "./styles/options";
+import { Tips } from "./tips";
 import { ClipCard, CopyButton, Fan, Head, Player, Text, clip } from "./ui";
 
 const sampleClips = (id: string) =>
@@ -20,6 +21,7 @@ const SECTIONS = [
   { to: "/animation", name: "Animation styles" },
   { to: "/rules", name: "Rules" },
   { to: "/repos", name: "Repositories" },
+  { to: "/tips", name: "Pro tips" },
 ];
 
 /** The hooks that play in the start page's fan, each with its concept type. */
@@ -368,22 +370,6 @@ function Agents() {
           </li>
         ))}
       </ol>
-      <section className="tips">
-        <h2>{PRO_TIPS!.head.title}</h2>
-        <p>{PRO_TIPS!.head.summary}</p>
-        {TIPS.map(({ name, text, prompt }) => (
-          <div key={name}>
-            <h3>{name}</h3>
-            <Text>{text}</Text>
-            {prompt && (
-              <div className="prompt">
-                <CopyButton small label="Copy prompt" name={name} text={() => prompt} />
-                <pre tabIndex={0} aria-label={`Prompt: ${name}`}>{prompt}</pre>
-              </div>
-            )}
-          </div>
-        ))}
-      </section>
     </>
   );
 }
@@ -401,6 +387,7 @@ function AnimationPage({ doc }: { doc: Doc }) {
           <dd><Logos of={doc.head.video!} />{doc.head.video}</dd>
           <dt>Best for</dt>
           <dd>{list(doc.head.best).join(", ")}</dd>
+          {doc.head.asked && <><dt>Also asked for as</dt><dd>{doc.head.asked}</dd></>}
         </dl>
         <CopyButton label="Copy system prompt" name={doc.head.title!} text={() => animationPrompt(doc)} />
         <Text>{doc.body}</Text>
@@ -455,6 +442,7 @@ function Page({ path, ...tools }: { path: string } & ToolProps) {
   if (path === "/editing") return <Editing {...tools} />;
   if (path === "/agents") return <Agents />;
   if (path === "/repos") return <Repos />;
+  if (path === "/tips") return <Tips />;
   if (path === "/animation")
     return (
       <>

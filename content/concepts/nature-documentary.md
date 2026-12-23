@@ -1,8 +1,9 @@
 ---
 title: Nature documentary, live action
+asked: National Geographic, Planet Earth, David Attenborough
 order: 31
 group: Mock formats
-summary: People at work, filmed and narrated like wildlife.
+summary: People doing everyday things, filmed and narrated like wildlife.
 ---
 
 ## Structure

@@ -1,5 +1,7 @@
 ---
-title: 1940s colour cartoon
+title: Looney Tunes-style colour cartoon
+plain: 1940s hand-inked colour cartoon
+asked: Looney Tunes, Tom and Jerry, Tex Avery
 order: 1
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan

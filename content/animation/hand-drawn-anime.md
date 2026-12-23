@@ -1,5 +1,7 @@
 ---
-title: Hand-drawn anime
+title: MAPPA-style anime
+plain: Loose hand-drawn action anime
+asked: MAPPA, Jujutsu Kaisen, Chainsaw Man
 order: 10
 pictures: GPT Image 2
 video: Kling 4.5

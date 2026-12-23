@@ -14,6 +14,12 @@ This playbook is made to be run by agents: one lead, one agent for each concept,
    - Notes came back: `content/agents/notes.md`
 3. For each step open only the page you need: the concept type in `content/concepts/`, the steps and models in `content/workflow/`, the look in `content/animation/` or `src/styles/`, the rule page for the step you are on.
 
+## When someone names a studio, a film or a game
+
+People say "make it Disney style" or "like GTA 6". Titles here may carry such names, and the `asked:` line at the top of a file in `content/animation/` and `content/concepts/` lists more of them. Find the name, for example with `grep -ri "disney" content/animation content/concepts`, and use that page. If no page has it, think about what makes that look and describe it the same way.
+
+The name never goes into a picture, video or voice prompt. Write the technique, the materials, the light and the movement, with original characters.
+
 ## Always
 
 - Ask for the brand's facts, offer and banned words. Never invent them. The brand's own brief wins over these rules.

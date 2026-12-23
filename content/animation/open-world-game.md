@@ -1,10 +1,12 @@
 ---
-title: Open-world game
+title: GTA 6-style game
+plain: Open-world video game cutscene
+asked: GTA, GTA 6, Grand Theft Auto
 order: 6
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
-best: Daily missions, Sales jobs, Younger owners
-summary: A working day played as a mission: chase camera, countdown and a map in the corner.
+best: Daily missions, Sales jobs, Younger audiences
+summary: Any everyday problem played as a mission: chase camera, countdown and a map in the corner.
 ---
 
 ## The look

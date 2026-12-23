@@ -1,34 +1,35 @@
 ---
-title: Tiny crew at work
+title: Real animals do the job
+asked: Ratatouille
 order: 17
 pictures: None, text only
 video: Seedance 2.5
-best: Work done while you are away, Food and craft, Invisible helpers
-summary: Real little animals take over a professional's job, shot like a high-end food film.
+best: Work done while you are away, Craft and skill, Invisible helpers
+summary: Real little animals take over a person's work, shot like a high-end commercial. The sample is a kitchen.
 ---
 
 ## The look
 
 ```
-Photoreal live action, cinematic 16:9, a dark fine-dining kitchen during service. Copper pans, black tiles, steam and flame, one hard warm light from the side. Macro lens at counter height, shallow depth of field, every drop and crystal of salt in focus. Real brown rats, natural fur and size, moving on four legs like real animals.
+Photoreal live action, cinematic 16:9, [a workplace with beautiful materials], dark background, one hard warm light from the side. Macro lens at table height, shallow depth of field, every drop and grain in focus. Real [small animals], natural fur and size, moving like real animals.
 ```
 
 - They are real animals, not cartoon characters: no clothes, no hats, no human faces.
-- The work itself is beautiful. Each shot would be a good food film on its own.
-- The camera lives at their height, so a ladle is as big as a crane.
+- The work itself is beautiful. Each shot would be a good commercial on its own.
+- The camera lives at their height, so a spoon is as big as a crane.
 
 ## The story, in 20 seconds
 
 1. The professional turns away.
 2. The crew breaks cover, all at once.
-3. Four or five fast jobs, each one clear action: a jump over a flame, scallops in the air, a swirl of sauce, one leaf placed.
-4. The finished plate, perfect.
+3. Four or five fast jobs, each one clear action: in the kitchen a jump over a flame, a swirl of sauce, one leaf placed.
+4. The finished piece, perfect.
 5. The professional turns back, finds it and does not understand.
 
 ## The prompt
 
 ```
-A 20-second live-action film: the moment [the professional] steps away, a crew of small real [animals] takes over the station in [workplace] and finishes [the job]. Fast, acrobatic, precise teamwork, one clear action in each shot, macro lens at counter height, dark background, warm hard side light, appetising detail. They look and move like real animals: no clothes, no human expressions. It ends when [the professional] turns back and finds it done. Fast cuts, no slow motion, no dialogue, no text.
+A 20-second live-action film: the moment [the professional] steps away, a crew of small real [animals] takes over the station in [workplace] and finishes [the job]. Fast, acrobatic, precise teamwork, one clear action in each shot, macro lens at table height, dark background, warm hard side light, beautiful detail. They look and move like real animals: no clothes, no human expressions. It ends when [the professional] turns back and finds it done. Fast cuts, no slow motion, no dialogue, no text.
 ```
 
 It works for any skilled job: a workshop, a studio, an office at night.

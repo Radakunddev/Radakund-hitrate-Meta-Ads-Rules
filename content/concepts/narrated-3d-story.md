@@ -1,8 +1,8 @@
 ---
-title: Narrated 3D story
+title: Narrated 3D film
 order: 40
 group: Animated and impossible
-summary: A small 3D drama around one real solution, driven by a voice.
+summary: A short 3D film in any look, carried by one voice.
 ---
 
 ## Structure

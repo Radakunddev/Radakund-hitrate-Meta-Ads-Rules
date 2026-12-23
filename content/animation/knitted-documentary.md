@@ -1,10 +1,11 @@
 ---
-title: Knitted nature documentary
+title: Knitted wool world
+asked: Laika
 order: 3
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
 best: Customer stories, Gentle humour, Older audiences
-summary: A town knitted from wool, watched through a long lens like wildlife.
+summary: People, houses and trees all knitted from wool, filmed like a real tiny set.
 ---
 
 ## The look

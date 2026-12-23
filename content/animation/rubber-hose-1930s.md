@@ -1,10 +1,12 @@
 ---
-title: 1930s black-and-white cartoon
+title: Old Mickey Mouse-style black and white cartoon
+plain: 1930s rubber-hose cartoon, black and white
+asked: Mickey Mouse, Steamboat Willie, Cuphead, Betty Boop
 order: 2
 pictures: GPT Image 2.6 Sunburst
 video: Happy Wan
-best: Microdramas, Jealousy and gossip, Office gags
-summary: Rubber limbs, pie-cut eyes and film grain, with a smartphone on the kitchen table.
+best: Microdramas, Gossip, Quick gags
+summary: Rubber limbs, pie-cut eyes and film grain, with today's phones in their hands.
 ---
 
 ## The look

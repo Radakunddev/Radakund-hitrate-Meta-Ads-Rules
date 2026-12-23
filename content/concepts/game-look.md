@@ -1,8 +1,10 @@
 ---
-title: Game look
+title: GTA 6-style game
+plain: Open-world video game look
+asked: GTA, GTA 6, Grand Theft Auto
 order: 39
 group: Animated and impossible
-summary: A work problem played as a mission in an open-world game.
+summary: Any everyday problem played as a mission in an open-world game.
 ---
 
 ## Structure

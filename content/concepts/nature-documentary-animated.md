@@ -1,8 +1,9 @@
 ---
 title: Nature documentary, animated
+asked: National Geographic, Planet Earth, David Attenborough
 order: 31.5
 group: Mock formats
-summary: A handmade town and its people, watched and narrated like wildlife.
+summary: A small handmade world, watched and narrated like wildlife.
 ---
 
 ## Structure

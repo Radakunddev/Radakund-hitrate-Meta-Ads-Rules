@@ -1,13 +1,15 @@
 ---
-title: 3D family animation
+title: Disney-style 3D animation
+plain: Rounded 3D film animation
+asked: Disney, Pixar, DreamWorks
 order: 37
 group: Animated and impossible
-summary: Rounded, expressive characters and one real feeling.
+summary: A story in the big-studio 3D look: rounded, expressive characters and one real feeling. Any audience, any topic.
 ---
 
 ## Structure
 
-A small family wish, the work that blocks it, help, the wish comes true.
+Someone wants one simple thing, something stands in the way, help arrives, they get it. The people can be anyone: a family, a team, one customer.
 
 ## Rules
 

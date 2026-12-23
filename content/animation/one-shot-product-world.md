@@ -1,10 +1,10 @@
 ---
-title: One product, five worlds
+title: One product, changing worlds
 order: 19
 pictures: GPT Image 2
 video: MiniMax H3
 best: Perfume, Drinks, Skincare, Shoes
-summary: The product floats still while the client keeps asking and the whole set changes around it.
+summary: The product stays still while the whole set changes around it, request by request.
 ---
 
 ## The look

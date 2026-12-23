@@ -2,7 +2,7 @@
 title: Walk-around
 order: 17
 group: Stories and conversations
-summary: An owner walks through the workplace while the product gets on with the job.
+summary: Someone walks and talks through the place while the product gets on with the job.
 ---
 
 ## Structure

@@ -104,8 +104,12 @@ const TEXT_LIST = `TEXT ON SCREEN (1080×1920)
 - Two sides get loud labels: red for the bad one, green for the good one, white bold text.
 - ${SAFE}`;
 
+/** The page title may name a studio or a game, because people ask that way. A copied prompt never does. */
+const plain = (doc: Doc) => doc.head.plain ?? doc.head.title;
+const NAMES = "If I name a studio, film, game or character, I only mean its look. Think about what makes that look, and write the technique, materials, light and movement into the picture and video prompts, never the name.";
+
 /** A concept type as a brief to paste: my product first, then the rules of the format. */
-export const conceptPrompt = (doc: Doc) => `Write a vertical video ad concept for Meta in this format: ${doc.head.title}.
+export const conceptPrompt = (doc: Doc) => `Write a vertical video ad concept for Meta in this format: ${plain(doc)}.
 ${doc.head.summary}
 
 MY BRAND
@@ -127,6 +131,7 @@ RULES FOR EVERY CONCEPT
 5. Never invent a number, a result, a customer or a quote.
 6. Full-screen vertical 9:16, plain daylight or indoor light. All text, screens and logos are added in the edit, never generated.
 7. An app on screen looks exactly like the real one, such as ChatGPT or iMessage: rebuild it from a current screenshot, with invented content.
+8. ${NAMES}
 
 HOW IT WILL BE MADE
 ${makingOf(doc.id).map(({ name, model, note }, at) => `${at + 1}. ${name}, with ${model}: ${note}`).join("\n")}
@@ -140,9 +145,10 @@ Before you deliver, cut every word that adds nothing, simplify what is left, and
 
 /** An animation style: the page itself is the system prompt. */
 export const animationPrompt = (doc: Doc) =>
-  `You are the art director and prompt writer for one animation style: ${doc.head.title}.
+  `You are the art director and prompt writer for one animation style: ${plain(doc)}.
 ${doc.head.summary}
 
 Work only in this style. I give you a script or an idea; you give me the character sheets, the opening frames and the clip prompts, ready to paste, in the order they are made. Ask for the script if I have not given one.
+${NAMES}
 
 ${doc.body}`;
