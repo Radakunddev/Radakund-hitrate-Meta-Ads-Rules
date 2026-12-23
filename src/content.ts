@@ -1,4 +1,4 @@
-import { makingOf } from "./making";
+import { makingOf, textOnly } from "./making";
 import repos from "../content/repos.json";
 import samples from "../content/samples.json";
 
@@ -71,6 +71,22 @@ export const list = (value: string | undefined) =>
 /** A rule page as a system prompt: the whole text, under its name. */
 export const rulePrompt = (doc: Doc) => `# ${doc.head.title}\n\n${doc.body}`;
 
+/** How the text looks at 1080×1920, for the edit. */
+const HOOK_TEXT = `Hook text: about four words, about 54 px, bold black sans on a white rounded box that hugs each line, with the same margin on all four sides of the letters. There from the first frame, no animation and no sound.`;
+const SAFE = "Keep all text off faces and out of the top and bottom edges, where the app puts its own buttons.";
+const CAPTIONS = `CAPTIONS AND TEXT (1080×1920)
+- Captions: every spoken word, exactly as said, one to three words at a time, on the beat of the voice and never ahead of it.
+- Look: one bold sans font for the whole video, centred, at one height a little below the middle (about y 1110 to 1190). Either white with a dark outline, about 74 px, or dark on a white rounded box, about 64 px. Pick one and keep it.
+- They cut in and out: no fade, no bounce, no emoji, no random colours. Over a white app screen use dark text.
+- ${HOOK_TEXT}
+- ${SAFE} No captions on the end card.`;
+const TEXT_LIST = `TEXT ON SCREEN (1080×1920)
+- No captions: nobody speaks, the text tells it all.
+- ${HOOK_TEXT}
+- The list is in the same font, bold, each line in its own tight rounded box. It is all there from the first frame to the last and fills 40 to 50% of the picture.
+- Two sides get loud labels: red for the bad one, green for the good one, white bold text.
+- ${SAFE}`;
+
 /** A concept type as a brief to paste: my product first, then the rules of the format. */
 export const conceptPrompt = (doc: Doc) => `Write a vertical video ad concept for Meta in this format: ${doc.head.title}.
 ${doc.head.summary}
@@ -97,6 +113,8 @@ RULES FOR EVERY CONCEPT
 HOW IT WILL BE MADE
 ${makingOf(doc.id).map(({ name, model, note }, at) => `${at + 1}. ${name}, with ${model}: ${note}`).join("\n")}
 Write only scenes this can make. The edit is not tied to a program: describe the cuts, captions and timing so they work in any editor or in code.
+
+${textOnly(doc.id) ? TEXT_LIST : CAPTIONS}
 
 GIVE ME
 First three one-line ideas, and stop. When I pick one, write: title as "format, angle", the segment, the scene and cast, the hooks (opening picture, text on screen, spoken line of 12 words at most), the script with speakers in capitals, the end card, and which hook to test first and why.

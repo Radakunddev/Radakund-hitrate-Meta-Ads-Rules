@@ -89,6 +89,9 @@ export const makingOf = (id: string): MakingStep[] => {
   return found;
 };
 
+/** Text lists have music and no voice, so they need no captions. */
+export const textOnly = (id: string) => makingOf(id).includes(textEdit);
+
 /** The sample the pictures belong to, when it is not the first one. */
 const SAMPLE: Record<string, number> = { "nature-documentary": 2, "talking-head": 2 };
 export const madeSample = (id: string) => `${id}-${SAMPLE[id] ?? 1}`;
