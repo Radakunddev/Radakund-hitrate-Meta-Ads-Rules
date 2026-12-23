@@ -3,8 +3,10 @@ title: Talking head
 order: 1
 group: People on camera
 summary: One person talks to a propped phone, the way they would tell a colleague.
-fits: Nearly every niche. Strongest for local services, software for small teams, and health or beauty sold on trust.
-skip: Products people must see working, and brands with no speaker the buyer would believe.
+fits: Any B2B niche: trades, clinics, agencies, insurance, tax, mortgage, software. Apps too.
+age: All ages. Cast someone close to the viewer's own age.
+ai: real
+skip: Offers that must be shown on a screen to be understood.
 when: One clear problem and one change. Good as the plain, safe version in any set.
 ---
 

@@ -5,8 +5,10 @@ asked: Looney Tunes, Tom and Jerry, Tex Avery
 order: 36
 group: Animated and impossible
 summary: Big caricatures, snappy gags and an old hand-inked look, with today's phones and cars in it.
-fits: Trades, home services, local businesses, food. Buyers over about 30 who grew up with it.
-skip: Luxury, medical and finance brands that need to look serious.
+fits: Trades, home services, trucking, local businesses.
+age: 30 and over. They grew up with this look.
+ai: animated
+skip: Stories with a complicated plot.
 when: A simple, funny conflict. Subjects that would look sad or dull with real people.
 seen: A classic cartoon was the best of its week with home service owners. It loses when the plot gets complicated.
 ---

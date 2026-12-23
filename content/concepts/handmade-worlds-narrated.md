@@ -5,7 +5,9 @@ asked: Aardman, Wallace and Gromit, Shaun the Sheep
 order: 38.5
 group: Animated and impossible
 summary: Silent clay characters on a tiny set, and one warm narrator.
-fits: Small teams, family, food, gifts, charities, local services.
+fits: Small teams, family businesses, trucking, local services.
+age: 30 and over.
+ai: animated
 skip: Fast offers, and brands that must look high-tech.
 when: Quiet, warm stories: holidays, thanks, coming home.
 ---

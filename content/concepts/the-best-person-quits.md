@@ -3,8 +3,10 @@ title: Workplace drama
 order: 15
 group: Stories and conversations
 summary: A quiet, realistic scene in which someone at work has had enough. In the samples the best person hands in their notice.
-fits: Businesses with a team and routine work: insurance, tax, mortgage, trucking, clinics, agencies.
-skip: People who work alone, and consumer products.
+fits: Businesses with a team and routine paperwork: insurance, tax, mortgage, trucking, clinics, agencies.
+age: 35 to 60, people who have employees.
+ai: real
+skip: People who work alone.
 when: Services that take boring work off good people. Shows the cost of doing nothing.
 seen: Worked best in its week for an office software product, so we made it again for other trades.
 ---

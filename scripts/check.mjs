@@ -58,8 +58,8 @@ const samples = Object.entries(JSON.parse(readFileSync("content/samples.json", "
 for (const [id] of samples) {
   const file = `content/concepts/${id}.md`;
   if (!existsSync(file)) problems.push(`samples.json: no concept type "${id}"`);
-  else for (const key of ["fits", "skip", "when"])
-    if (!new RegExp(`^${key}: \\S`, "m").test(readFileSync(file, "utf8"))) problems.push(`${file}: no "${key}" line`);
+  else for (const [key, value] of [["fits", "\\S"], ["skip", "\\S"], ["when", "\\S"], ["age", "\\S"], ["ai", "(?:animated|real|low)$"]])
+    if (!new RegExp(`^${key}: ${value}`, "m").test(readFileSync(file, "utf8"))) problems.push(`${file}: no "${key}" line`);
 }
 const fan = [...readFileSync("src/app.tsx", "utf8").match(/const FAN = \[(.*?)\]/s)[1].matchAll(/"([^"]+)"/g)].map((match) => match[1]);
 const animation = readdirSync("content/animation").map((name) => name.replace(".md", ""));

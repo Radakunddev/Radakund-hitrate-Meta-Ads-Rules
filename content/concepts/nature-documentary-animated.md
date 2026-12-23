@@ -4,7 +4,9 @@ asked: National Geographic, Planet Earth, David Attenborough
 order: 31.5
 group: Mock formats
 summary: A small handmade world, watched and narrated like wildlife.
-fits: Older and family audiences, local services, crafts, food, community.
+fits: Local services, family businesses, trades with a warm side.
+age: 35 and over.
+ai: animated
 skip: Tech brands that need to look sharp, and offers that must be explained fast.
 when: A warm first meeting with a brand, for people who don't yet see the problem.
 ---

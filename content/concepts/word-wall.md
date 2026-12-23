@@ -4,8 +4,10 @@ order: 24
 group: Text on screen
 summary: Text over ordinary moving footage. Music, no voice, about ten seconds.
 hooks: four blocks with four different pains instead of four hooks
-fits: Trades with shared pains: owners, office teams, creators, parents, nurses, drivers.
-skip: Products that must be seen, and audiences who don't read on video.
+fits: Trades with shared pains: owners, office teams, drivers, creators.
+age: 25 to 55.
+ai: low
+skip: Offers that must be shown to be understood.
 when: Fast, cheap tests of which pain hurts most. One or two a week is enough.
 seen: People like a framework they get at a glance.
 ---

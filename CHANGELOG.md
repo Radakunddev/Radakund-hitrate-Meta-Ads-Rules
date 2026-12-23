@@ -7,7 +7,7 @@
 - Six new editing styles in a new group, Beauty & glam: Silk & Petals, Rouge, Soft Glam, Love Letter, Glow Diary and Blush Rise.
 - Every editing prompt with sound says which sound plays when, how loud, and which free tools to install for it.
 - Seven new animation styles: Cozy pixel art, White lines on black, Animal action film, Action comedy short film, Tiny crew at work, Real street with impossible changes, and One product, five worlds.
-- Every concept type says which niches it is recommended for, which not, and when it works well.
+- Every concept type says which niches and ages it is recommended for, how much AI the viewer notices, and when it works well.
 - Concept types and animation styles are broader: the format and the look, not one story. Titles use the names people ask by, such as Disney, Looney Tunes or GTA 6. The copied prompts describe the technique and never carry the name.
 - The black and white cartoon is a concept type of its own.
 - Pro tips have their own page, with pictures.

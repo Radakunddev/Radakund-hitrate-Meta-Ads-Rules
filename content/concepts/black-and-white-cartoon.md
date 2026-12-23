@@ -5,8 +5,10 @@ asked: Mickey Mouse, Steamboat Willie, Cuphead, Betty Boop
 order: 36.5
 group: Animated and impossible
 summary: Rubber limbs, white gloves and film grain, with a very modern problem.
-fits: Trades, small offices, coffee, food, barbers. Buyers over about 30 who like old things.
-skip: Products sold by colour, very young audiences, serious medical subjects.
+fits: Trades, small offices, trucking, insurance, tax. People who like old things.
+age: 30 and over. Nostalgia is the point.
+ai: animated
+skip: Offers that depend on colour or on a real screen.
 when: Family trouble, gossip and quick gags with a modern product in the middle.
 seen: Reviewers loved this look and say people enjoy nostalgia now.
 ---

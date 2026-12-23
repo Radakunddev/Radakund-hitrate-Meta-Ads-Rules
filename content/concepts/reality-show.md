@@ -4,8 +4,10 @@ asked: Love Island, The Bachelor
 order: 33
 group: Mock formats
 summary: The options people choose between turn up as contestants.
-fits: Markets with many similar options: agencies, apps, insurance, dating, beauty.
-skip: Formal niches, and products without rivals.
+fits: Markets with many similar options: agencies, lead sellers, software, insurance.
+age: 25 to 50, people who watch reality shows.
+ai: real
+skip: Offers without rivals.
 when: Showing why the usual choices fail, one by one.
 seen: Made at a reviewer's request. No results yet.
 ---

@@ -3,8 +3,10 @@ title: Before and after, narrated
 order: 18.7
 group: Stories and conversations
 summary: Two lives on one split screen, and one narrator who compares them.
-fits: Cleaning, renovation, organising, office work, education.
-skip: Weight, skin or medical results: ad platforms limit before and after there.
+fits: Office work, clinics, agencies, any service that replaces a messy process.
+age: 30 to 60.
+ai: real
+skip: Changes nobody can see, and medical results: ad platforms limit those.
 when: A change you can see, plus a reason that needs a voice.
 ---
 

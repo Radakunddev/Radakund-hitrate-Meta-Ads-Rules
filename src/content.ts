@@ -108,10 +108,19 @@ const TEXT_LIST = `TEXT ON SCREEN (1080×1920)
 const plain = (doc: Doc) => doc.head.plain ?? doc.head.title;
 const NAMES = "If I name a studio, film, game or character, I only mean its look. Think about what makes that look, and write the technique, materials, light and movement into the picture and video prompts, never the name.";
 
+/** How much AI the viewer notices, and who minds. Owners take all of it; people on creator and community apps don't. */
+const AI: Record<string, string> = {
+  animated: "Obvious, and that is the charm. Business owners enjoy it. People on creator and community apps tend to reject it.",
+  real: "AI people who should look real. Fine for business owners. For an audience that dislikes AI content, film it with real people.",
+  low: "Hardly any: text over one plain clip. Safe for audiences that dislike AI content too, best with a clip you filmed yourself.",
+};
+
 /** Who a concept type suits. "seen" is only there when our own work showed it; the rest is advice. */
 export const fit = ({ head }: Doc): [name: string, text: string][] => [
   ["Recommended for", head.fits!],
   ["Not recommended for", head.skip!],
+  ["Age", head.age!],
+  ["How much AI people notice", AI[head.ai!]!],
   ["Works well when", head.when!],
   head.seen ? ["What we have seen", head.seen] : ["How sure we are", "Our advice. We have made it, but have no results to show yet."],
 ];
@@ -130,7 +139,7 @@ If a line is empty, ask me for it before you write.
 
 WHO THIS FORMAT SUITS
 ${fit(doc).map(([name, text]) => `- ${name}: ${text}`).join("\n")}
-If my brand or audience is on the not recommended side, say so first and suggest a better format. I decide.
+If my brand or audience is on the not recommended side, or is likely to dislike AI content, say so first and suggest a better format. I decide.
 
 THE FORMAT
 ${doc.body}

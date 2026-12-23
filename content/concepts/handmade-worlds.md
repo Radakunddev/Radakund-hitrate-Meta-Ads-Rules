@@ -5,8 +5,10 @@ asked: Muppets, Sesame Street
 order: 38
 group: Animated and impossible
 summary: Handmade puppets on a tiny set who say every line themselves.
-fits: Office teams, education, family, food, community. Buyers over about 30.
-skip: Luxury, finance for large companies, and products that must look high-tech.
+fits: Office teams, trucking, insurance, tax, education.
+age: 30 and over.
+ai: animated
+skip: Brands that must look high-tech.
 when: Explaining something dry in a friendly way.
 ---
 

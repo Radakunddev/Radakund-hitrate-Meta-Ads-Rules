@@ -4,8 +4,10 @@ order: 25
 group: Text on screen
 summary: Two columns over one moving clip, with music and no voice. A lesson in every line.
 pictures: none
-fits: Owners, sales, fitness, skincare, cooking, any skill people want to improve.
-skip: Products with no right way to use them, and luxury brands.
+fits: Owners, sales, office teams, creators. People who like to learn.
+age: 25 to 55.
+ai: low
+skip: Offers with no clear mistake behind them.
 when: Tips you can read without sound. Good at the first touch.
 seen: Comparisons of good and bad convert, because people want to learn something.
 ---

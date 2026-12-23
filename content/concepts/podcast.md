@@ -3,8 +3,10 @@ title: Podcast
 order: 16
 group: Stories and conversations
 summary: Two people talk in a studio, and the listener asks what the viewer would.
-fits: Products that need belief and explanation: software, finance, health, business services, courses.
-skip: Impulse buys, and products whose whole point is how they look.
+fits: Offers that need belief and explanation: AI tools, software, finance, health practices, business services.
+age: 30 to 60.
+ai: real
+skip: Offers that are clear in one second and need no explanation.
 when: A new idea, a doubt to answer, or a higher price. Good for people who already know the problem.
 seen: Strong with home service owners. Reviewers rated it best for being believed and understood.
 ---

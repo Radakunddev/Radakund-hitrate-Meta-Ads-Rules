@@ -3,8 +3,10 @@ title: Big number, text list
 order: 24.5
 group: Text on screen
 summary: One absolute figure and the list of what they did, over one moving clip with only music.
-fits: Owners, sales, finance, e-commerce, courses. People who count results.
-skip: Brands without a real, approved figure. Health, and anything that would sound like promised income.
+fits: Owners, sales, finance, agencies. People who count results.
+age: 30 to 60.
+ai: low
+skip: Brands without a real, approved figure, and anything that sounds like promised income.
 when: One true figure and a short list of what was done.
 seen: Absolute figures beat percentages in tests by people we work with.
 ---

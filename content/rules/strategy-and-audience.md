@@ -6,6 +6,8 @@ summary: Who the ad is for, what it promises, and how a batch stays varied.
 
 - **One promise per ad.** Pick the single outcome the ad sells and leave the rest of the service list out. Why: three services in one sentence make an owner's head spin, and nothing sticks.
 - **Let the creative do the targeting.** Show the job, the workplace and the kind of business in the picture and the first lines, never a generic office. Why: ad platforms read the ad itself to decide who sees it.
+- **Ask how the audience feels about AI content before you pick a format.** Business owners usually enjoy every kind, animated ones included. People on creator and community apps often turn away from it: use text over a real clip, or film real people. Why: the same video can win one audience and lose the other in a second.
+- **Match the format to the age.** Retro cartoons, puppets and clay suit people over 30, game looks suit younger ones. Why: a look only works as a memory if the viewer has that memory.
 - **Get the click, don't explain everything.** The ad carries the core message; the landing page and the sales call do the selling. Why: explainers lose viewers before the promise lands.
 - **Pair a pattern break with proof.** An unusual format earns attention, and one or two short proof lines make it believable. Why: with only one of them, the ad is either fun and forgotten or credible and skipped.
 - **Check that the pain is real for the buyer.** Ask "does this happen in their week?" before building on it. Why: a problem that marketers find interesting ("your suppliers don't talk to each other") can sink a whole concept.

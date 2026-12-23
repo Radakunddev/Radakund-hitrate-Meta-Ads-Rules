@@ -3,8 +3,10 @@ title: Day in my life
 order: 2
 group: People on camera
 summary: A vlog with time stamps through one day, problems included.
-fits: Owners of one trade: salons, trucking, mortgage, tax and insurance offices, trades. Creators and parents too.
-skip: Products used once, and ads meant for several trades at the same time.
+fits: Owners of one trade: trucking, mortgage, tax, insurance, salons, trades. Creators, when the app is part of their day.
+age: 25 to 55.
+ai: real
+skip: Ads meant for several trades at the same time, and tools used once a year.
 when: Products that take over daily work, or save time several times a day.
 seen: Reviewers asked us to keep its opening line, "I'm a [trade] owner. Here's my day."
 ---
