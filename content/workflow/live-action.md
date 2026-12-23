@@ -89,11 +89,11 @@ You get: One voice per person all the way through
 - **The product speaking:** ElevenLabs v3, all lines in one take, then cut apart.
 
 ## Edit
-Model: Claude with DaVinci Resolve, After Effects or ffmpeg
+Model: Any editor: DaVinci Resolve, After Effects, Premiere Pro or code
 From: Clips, voices and the brand's real logo
 You get: Four finished versions with captions and an end card
 
-Use Resolve for live action, After Effects when the interface or the text does the work, and ffmpeg for a quick cut. Start each hook on its first spoken word, close the silent gaps, and keep captions off faces. Phone screens, messages and the end card are made here, never generated. Pick the look from the [editing styles](/editing).
+Any program works, and so does plain code with ffmpeg or Remotion: ask Claude to write the edit for the one you have. We mostly use Resolve for live action and After Effects when the text does the work. Start each hook on its first spoken word, close the silent gaps, and keep captions off faces. Phone screens, messages and the end card are made here, never generated. Pick the look from the [editing styles](/editing).
 
 ## Music
 Model: ElevenLabs Music v2.5, or a licensed track

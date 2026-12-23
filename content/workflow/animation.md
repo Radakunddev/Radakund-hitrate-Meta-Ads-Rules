@@ -94,11 +94,11 @@ You get: One warm, clear voice for the whole video
 With a narrator, change the order: record the voice first, then make silent clips to its length. The narrator never whispers. If the product speaks, use ElevenLabs v3.
 
 ## Edit
-Model: Claude with DaVinci Resolve or After Effects
+Model: Any editor: DaVinci Resolve, After Effects, Premiere Pro or code
 From: Clips, voices and the brand's real logo
 You get: Four finished versions with captions and an end card
 
-Level the hooks to the body, because they often come back quieter. Close the silent gaps. Phone screens, "a week later" cards and the end card are made here. Mark the heads by hand: face detection does not see cartoons or puppets.
+Any program works, and so does plain code with ffmpeg or Remotion: ask Claude to write the edit for the one you have. Level the hooks to the body, because they often come back quieter. Close the silent gaps. Phone screens, "a week later" cards and the end card are made here. Mark the heads by hand: face detection does not see cartoons or puppets.
 
 ## Music
 Model: ElevenLabs Music v2.5, or a licensed track

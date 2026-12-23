@@ -16,10 +16,10 @@ Companion pages in this set:
 ## How the edit is built
 
 - Claude writes the edit in code: the cut list, the captions, the inserts, the end card, the music bed and the mix.
-- The render happens in DaVinci Resolve or After Effects, driven by scripts. Nobody drags clips by hand.
+- The edit is tied to no program. We render mostly in DaVinci Resolve or After Effects, driven by scripts, but the same cut list works in Premiere Pro or as plain code (ffmpeg, Remotion). Use the one you have.
 - Plain Python + ffmpeg, with no editing app, is for quick builds and fast fixes.
 - Why code: a timeline in a config can be re-cut in seconds, and every version of a concept stays in step.
-- Don't describe the workflow as "mostly cut in ffmpeg". It is "code writes the edit, Resolve or AE renders it, ffmpeg for quick builds and checks".
+- Don't describe the workflow as "mostly cut in ffmpeg". It is "code writes the edit, the editing program renders it, ffmpeg for quick builds and checks".
 
 ## Choosing the editing tool
 
@@ -29,7 +29,7 @@ Companion pages in this set:
 | Motion graphics: animated product UI, kinetic type, a signature caption look | After Effects | `.jsx` scripts open the project, fill it and render it (`File > Scripts`, or `AfterFX -r run.jsx` from the shell). |
 | A simple cut or a fast fix | Python + ffmpeg | Python and ffmpeg cut, caption, mix and master. Fastest to re-cut, but there is no project to open and adjust by hand. |
 
-Short rule: live action → Resolve. Motion graphics → AE. Simple cut, fast fix → ffmpeg.
+Our habit: live action → Resolve. Motion graphics → AE. Simple cut, fast fix → ffmpeg. With another program, keep the order of work and the checks, and change only the script.
 
 ## The edit config
 

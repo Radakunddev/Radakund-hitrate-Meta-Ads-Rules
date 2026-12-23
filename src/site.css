@@ -175,3 +175,4 @@ dd .mark { display: inline-block; vertical-align: -5px; margin-right: .45rem; }
 .flow .shown svg { margin: 0; }
 .flow li:not(:last-child)::after { top: 6.9rem; }
 @media (max-width: 860px) { .flow .shown { grid-row: 1 / 5; height: 9.5rem; margin: 0; width: 100%; } .flow li { grid-template-columns: 112px 1fr; } .flow .shown img { height: 9.5rem; } .flow .shown video { max-height: 9.5rem; } .flow li:not(:last-child)::after { top: auto; } }
+.flow .model { flex-wrap: wrap; } .flow .model span { display: inline-flex; gap: .4rem; }

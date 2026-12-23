@@ -96,7 +96,7 @@ RULES FOR EVERY CONCEPT
 
 HOW IT WILL BE MADE
 ${makingOf(doc.id).map(({ name, model, note }, at) => `${at + 1}. ${name}, with ${model}: ${note}`).join("\n")}
-Write only scenes this can make.
+Write only scenes this can make. The edit is not tied to a program: describe the cuts, captions and timing so they work in any editor or in code.
 
 GIVE ME
 First three one-line ideas, and stop. When I pick one, write: title as "format, angle", the segment, the scene and cast, the hooks (opening picture, text on screen, spoken line of 12 words at most), the script with speakers in capitals, the end card, and which hook to test first and why.

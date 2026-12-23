@@ -33,7 +33,7 @@ export function Flow({ id }: { id: string }) {
               )}
             </div>
             <h3>{name}</h3>
-            <p className="model"><Logos of={model} />{model}</p>
+            <p className="model"><span><Logos of={model} /></span>{model}</p>
             <p>{text}</p>
           </li>
         ))}
