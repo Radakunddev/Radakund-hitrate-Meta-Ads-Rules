@@ -124,7 +124,7 @@ function Home({ tool, setTool }: ToolProps) {
   return (
     <>
       <section className="hero">
-        <h1>Make ads people stop for.</h1>
+        <h1>AI Video Ads Workflows</h1>
         <p>The Hitrate team’s rules, concept types and video styles. Copy a prompt and paste it to your AI assistant.</p>
         <div className="commands">
           {COMMANDS.map(({ label, text }) => (
