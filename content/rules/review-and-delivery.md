@@ -13,6 +13,9 @@ summary: How notes, versions and files move without losing anything.
 - **Verify a fix against the previous export.** Compare picture and sound, confirm only the asked part changed, then retire the old one. Why: a small fix can move something else.
 - **Give a test order with a reason, outside the client document.** Why: it helps the buyer of the media and doesn't clutter the script.
 - **Don't crown a winner on early, thin data.** Confirm which ad an ID stands for, and whether views turned into the wanted action. Why: a fun series can win clicks and lose conversions.
+- **Judge hooks on leads and on the wanted action, never on click rate.** Why: the most clicked hook can bring nobody who goes on to use the product.
+- **An ad that got no spend is untested, not a loser.** Mark it so, and give it its own budget before you drop the idea. Why: the platform decides early, and good ideas get buried with the weak ones.
+- **Rebuild a winner from the finished video, not from its script.** Transcribe the version that ran first. Why: lines, scenes and even the job shown often change in production, and the document keeps the old ones.
 - **Treat "it looks like AI" as a list of fixable signs.** Voice, reaction timing, expressions, light. Note them and remove them one at a time. Why: the decision to use the format and the quality of the work are separate talks.
 - **Change only what the reviewer marked.** Unmarked hooks stay word for word. Why: extra edits create new review work.
 - **Where two reviewers disagree, record the decision before editing.** Why: otherwise the last comment wins by accident.

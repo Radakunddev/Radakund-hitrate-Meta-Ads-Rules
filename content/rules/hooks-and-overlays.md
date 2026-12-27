@@ -23,6 +23,8 @@ summary: More ways into the first three seconds, and what keeps text on screen r
 - **Plan a small practical gag or reveal in the first second.** One person, one phone, everyday props. Why: it interrupts the scroll and still looks filmable by a real person.
 - **Everything at time zero is fully visible.** No fade or pop on frame 1. Why: the first frame is also the thumbnail and the first impression.
 - **Use hooks from five families before repeating one:** recognition, provocation, a precise moment, a sourced number, a direct question. Why: this keeps a batch from being one hook reworded.
+- **Write every hook as if it's the only one that gets shown.** Four hooks on one body need four different situations, not four wordings. Why: ad platforms often put almost the whole budget behind one hook and barely test the rest.
+- **In a story ad, the hook leads into the body's first scene.** It shows the moment just before, or the same trouble from another side, never how the story ends. Why: a viewer who has seen the ending is lost when the film jumps back.
 - **Say the expected doubt in the hook when the offer sounds impossible.** "A same-day repair? I didn't believe that either." Why: the viewer is already thinking it.
 - **Expert codes and jargon belong in a hook only if insiders use them daily.** Why: the right word proves you know the trade; the wrong one exposes you.
 - **Show the result in the first frames when the format allows.** Why: the viewer sees the value before deciding to stay.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27
+
+- Seven new base rules from ad results: hooks as separate doors, story hooks that lead into the first scene, one daily job that waits again the next morning, a job that needs the step you optimise for, judging hooks on the wanted action, untested ads, and rebuilding a winner from the finished video.
+
 ## 2026-12-23
 
 - First version: the base rules, the step-by-step workflow with the model for each step (also on every concept type, with the original character sheet and starting frame), the pipeline rules, 72 concept types (28 with sample videos), 37 editing styles, 10 animation styles with a sample video and the list of tools.

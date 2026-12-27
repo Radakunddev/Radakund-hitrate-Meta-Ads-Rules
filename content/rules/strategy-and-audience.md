@@ -50,6 +50,8 @@ summary: Who the ad is for, what it promises, and how a batch stays varied.
 - **Name the gap.** Write down what this viewer doesn't know yet and wants to. No gap, no video. Why: format can't rescue something the viewer already knows.
 - **Run the swap test.** If the script still works with another product dropped in, start again from the viewer. Why: it is a filled-in template, not a concept.
 - **One video, one feature, shown end to end.** Carry the wider range in one short fixed line near the close. Why: several features in one body overload the viewer and none is remembered.
+- **For software and services, sell one daily job the viewer can use in their first session.** In the story, show it waiting for them again the next morning. Why: people stay when they have a reason to come back on day two, and a one-time wow gives them none.
+- **Pick a job that needs the step your campaign optimises for.** If the goal is a connected account or a booked call, the job shown shouldn't work without it, and a character says the worry about that step out loud and gets an answer. Why: an ad can bring cheap leads who then stop at exactly that step.
 - **Place a single feature inside the bigger story.** "Step two of my Sunday plant routine." Why: without a frame, a run of single-feature videos reads as unrelated tricks.
 - **Write to one person, as if sending it to them.** Why: it removes greetings, hype and explaining what they already know.
 - **Test specific objects against audience labels.** "Twelve dead ferns" can reach more people than "if you're a plant owner". Why: a label shuts out near-matches. Keep the direct callout when the segment is narrow or cold.
