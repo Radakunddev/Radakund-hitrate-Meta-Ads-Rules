@@ -13,9 +13,10 @@ when: The viewer already uses one of the ranked options and wants to see where i
 
 ## Structure
 
-First option, C tier, one reason → two more in B tier, each with one real strength and one limit → the product, S tier → what it does that the others don't → the close.
+First option, C tier, one reason → two more in B or A tier, each with one real strength and one limit → the product, S tier → what it does that the others don't → the close.
 
 - Four options are enough. About 28 seconds.
+- Rank honestly. A well-known tool that really is good goes high, with its true limit for this one job. The product is on top only for something the others really don't do. Viewers know these tools, and a false low rank costs their trust.
 - Start with the first verdict: "[Option], C tier." No introduction.
 - **Hooks:** four different lists, each for another task the audience has. The title of the board, the options and the reasons change with it.
 

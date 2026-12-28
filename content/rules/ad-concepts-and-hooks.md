@@ -87,7 +87,8 @@ The hook text overlay is the first thing the viewer reads. It is the one place w
 - **Not the voiceover.** Cut whatever the picture or sound already gives: "My son cried when I left for work" becomes "My son when I left for work"; the crying is on screen.
 - **Verdict or tension in it** (bad, weirdly, hates, worst). A neutral description doesn't stop anyone.
 - **Never give away the punchline.** The voiceover or the picture answers it.
-- **Loose internet writing:** often no full stop, "6pm", "Ummmm". A post caption, not an ad slogan.
+- **No full stops, no commas.** Split two ideas with a line break: "Busy week" on one line, "Zero cakes sold" on the next. Punctuation breaks the thought.
+- **Loose internet writing:** "6pm", "Ummmm". A post caption, not an ad slogan.
 - **Clear on a cold start.** Short, but the situation reads at once. "It could be for anything" is a failed overlay.
 - **Strike filler words.** "No lunch for you" beats a longer version with a job title in it.
 
@@ -118,7 +119,7 @@ On screen:
 - The overlay is static from the first frame, with no animation and no sound, in a tight box, inside the safe zone, never over a face. Placement details: “Edit and sound”.
 - About 40% of viewers scroll with the sound off, so overlays and captions must carry the hook and the point on their own.
 
-Overlay check: six words or fewer? Different from the voiceover? A verdict or open question in it? Understood on its own? Power word up front, or short and emotional enough without one? Any word left to cut?
+Overlay check: six words or fewer? No full stop or comma? Different from the voiceover? A verdict or open question in it? Understood on its own? Power word up front, or short and emotional enough without one? Any word left to cut?
 
 ## Spoken lines
 
@@ -157,9 +158,10 @@ Other on-screen text (body text, labels, cards, slides, carousel headers) is a w
 - **The product is proactive and broad.** It starts without instructions ("Wait, I didn't even ask it to do that?"), and "that is just the start". Sell the breadth, not one narrow task.
 - **Say the difference** from the obvious alternative in plain words.
 - **The objection gets a shared fear, then a fact:** "Is that safe?" "I was scared of that too. But…"
+- **Only answer an objection the viewer already has.** A true fact still stays out if it plants a worry most people never had, or opens a conversation too long for an ad.
 - **The big step gets one light line, not drama.** If the product needs a hard step from the viewer (handing over data, switching systems), give it a line and make it small ("Just, [both hands up, no big deal], to test it."). If the same gesture is in several concepts, check it looks human in the first cuts.
 - **Proof over a weak feature.** If the feature alone isn't strong enough, show the old, bad version next to the product's good one so the viewer trusts it.
-- **Introduce a new character, product or AI before it speaks.** Someone on screen says who or what it is. An unintroduced line loses the viewer.
+- **Introduce a new character, product or AI before it speaks.** Someone on screen says who or what it is. An unintroduced line loses the viewer. The same goes for a person a joke is about and for a group in a room: the body makes clear who they are, not only one of the hooks.
 - **Characters don't pitch.** A testimonial speaker says "this other tool we're using". The brand name sits on the product's own UI and the end card. The hook doesn't name it either ("this site").
 - **The pitch comes from someone inside the story,** never an announcer over it.
 - **Believable numbers and knowledge.** Age fits tenure (32 with 7 years, not 11). Characters don't know everything. Use the trade's real inputs. An authentic side character helps (a cleaner speaking her own language).
@@ -167,7 +169,7 @@ Other on-screen text (body text, labels, cards, slides, carousel headers) is a w
 - **Make the ad's subject explicit.** When several names appear (the customer's business, ChatGPT, the product), assume a viewer who isn't sure what is advertised. Don't give the hero's own business a name: viewers think the ad is for that business. No invented rival names on screen either: "people are watching this on the toilet" and may think the rival is real.
 - **Metaphor props must read without thinking.** If a scene needs explaining, cut it and go to the line that works.
 - **Cut lines that weaken the point:** the side joke, the "it even showed us…" filler, a narrator line that repeats the picture. A line that doesn't land goes, even a favourite.
-- **Story logic holds,** in the script and in the picture.
+- **Story logic holds,** in the script and in the picture. An odd detail or a time on screen has a visible reason, or it goes.
 - A plain close ("You're all caught up") beats a joke line. FOMO and discovery ("found things she'd been missing for years") are welcome.
 
 Across several concepts:
@@ -189,6 +191,8 @@ Before writing for a segment (niche, sub-avatar), scan it. Ten points, one to th
 8. **The real daily grind:** concrete tasks and the pile, never a vague task name ("chasing the same three missing documents", not "client emails").
 9. **The expected objection** ("my current software already does this"). The script doesn't have to answer it, but you must know it.
 10. **Where the promise stings:** "home for dinner" can make someone who is on the phone all evening feel guilty. The sharper version fits their reality ("home for dinner and didn't touch my phone").
+
+Also check how people really buy in this market. If most of them buy the product another way, the example in the ad has to be a case this segment truly handles.
 
 Then check every line of the concept against the scan: the real grind instead of a vague task, their word instead of an outsider's, the sharper promise instead of the stinging one, nothing from the never-show list. End each segment's scan with what it changes in the current concepts: a short bold observation, then the suggested line.
 

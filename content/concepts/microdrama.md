@@ -21,6 +21,7 @@ An accusation or a longing, the misunderstanding grows, the product explains it,
 - Covered, daytime-TV pictures.
 - The hero can already be successful.
 - Every misunderstanding is cleared up in the very next line.
+- When it's played as satire, go all the way. A reunion gets the running hug, not a side joke.
 
 ## What worked and what did not
 

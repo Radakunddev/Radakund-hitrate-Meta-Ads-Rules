@@ -14,6 +14,7 @@ summary: Timing, captions, music and the last three seconds.
 - **Apply the same clearances to time cards and name tags.** Why: "A week later" across a face is as bad as a caption there.
 - **Butt every join in whole frames.** Rounding each clip on its own leaves one-frame black gaps. Start the end card on the exact next frame, and scan every export for single black frames. Why: viewers feel the flicker even when they can't name it.
 - **Script a dip to black, don't leave a hole.** About 0.3 seconds out and 0.3 in. Why: a hard black gap reads as an error.
+- **Slow down when the tension breaks.** After fast cuts, give the turn one longer shot in which the person's face and shoulders change. Plan it in the script, so the shot exists. Why: if the cuts stay fast, the change of feeling seems abrupt.
 - **Don't morph one face into another to show a change.** Cut instead. Why: it confuses more than it explains.
 - **Turn the music when the story turns.** Tension may build to the moment help arrives; then the bed becomes warm. Why: a thriller score under a homecoming fights the picture.
 - **Settle the mood of the music per concept.** Name one instrument and one feeling ("sad solo piano") and make one take first. Why: "dramatic" produces oversized orchestras and wasted takes.

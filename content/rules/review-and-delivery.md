@@ -8,7 +8,7 @@ summary: How notes, versions and files move without losing anything.
 - **Rank your sources.** Newest direction first, then the live offer, then research, then old scripts. Why: contradictions are normal, and guessing between them isn't.
 - **Work on the reviewer's copy, not on top of it.** Leave their changes as they are and mark yours in one agreed colour. Skip marks only for a full rewrite. Why: the reviewer checks what changed, not everything again.
 - **Keep the earlier version below the new one, with its notes.** Why: everyone can see which note led to which change.
-- **End the document with a short list of real questions.** Why: open points hidden in the text get produced by accident.
+- **End the document with a short list of real questions.** Each one makes sense without the document: one plain sentence on what happens in the ad, then the question. Leave out questions with an obvious yes. Why: open points hidden in the text get produced by accident, and a question the reader can't place comes back unanswered.
 - **Keep file names and ad names identical and exact.** Why: results are read by name, and one variation breaks the link to the script.
 - **Verify a fix against the previous export.** Compare picture and sound, confirm only the asked part changed, then retire the old one. Why: a small fix can move something else.
 - **Give a test order with a reason, outside the client document.** Why: it helps the buyer of the media and doesn't clutter the script.

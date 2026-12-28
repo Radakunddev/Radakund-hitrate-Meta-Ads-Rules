@@ -26,6 +26,7 @@ summary: Rooms, props, screens and products that hold up when someone pauses the
 - **Regenerate a broken object rather than painting over it.** Why: patches leave seams that reviewers notice.
 - **Don't paint fake digits or screens over generated footage.** Why: it looks stuck on. Use a clean insert instead.
 - **Give important phone framing in edges, then measure it.** "Its top edge is just below the frame's top." Why: models often ignore size percentages for objects.
+- **Keep paper simple.** Avoid wet, crumpling or much-handled sheets, and swap them for a prop the model draws well. Why: video models easily get the physics of paper wrong.
 - **Don't direct the pause you do not want.** Remove commas from a short call to action and say which words run together. Why: speech models turn commas into gaps.
 - **Give an ambiguous product name a sound description and rhyme.** Keep normal spelling in captions. Why: speech models guess at unusual names.
 - **A concept request is not permission to spend on production.** If production was requested too, carry on without asking again for what was approved. Why: both surprise costs and needless approvals waste goodwill.

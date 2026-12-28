@@ -20,6 +20,9 @@ summary: More ways into the first three seconds, and what keeps text on screen r
 - **Don't let the overlay restate the setup.** Name the pain, not the story's conditions. Why: setup has no tension.
 - **Criticise the general habit, not a named platform or rival.** Why: the frustration lands without a legal or approval problem.
 - **Reuse a hook that already works, word for word, before inventing.** Then vary one part at a time. Why: clever replacements usually lose what made it simple.
+- **Let two people physically pull on each other while they argue.** One holds on to something, the other drags them by the arm. Tense and funny, never violent. Why: a struggle reads at once, even with the sound off.
+- **Test a near miss behind a text wall.** Something comes closer for the whole clip and misses in the last second. Nobody gets hurt, and the danger stays in the part of the picture the text leaves free. Why: people keep watching to see whether it hits.
+- **Read the overlay as a stranger and ask why you would stop.** A neutral fact from the story gives no reason; a strong reaction does. Check the client's ad rules before using all caps. Why: the eye goes to large text first.
 - **Plan a small practical gag or reveal in the first second.** One person, one phone, everyday props. Why: it interrupts the scroll and still looks filmable by a real person.
 - **Everything at time zero is fully visible.** No fade or pop on frame 1. Why: the first frame is also the thumbnail and the first impression.
 - **Use hooks from five families before repeating one:** recognition, provocation, a precise moment, a sourced number, a direct question. Why: this keeps a batch from being one hook reworded.

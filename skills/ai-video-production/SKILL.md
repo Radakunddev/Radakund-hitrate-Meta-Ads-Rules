@@ -274,7 +274,7 @@ Video models learned from footage described in camera terms, so the prompt names
 
 ## No generated text
 
-- No captions, UI, signs, screen content, mug prints, title cards or logos inside any generation. Prompts ask for blank screens and surfaces; all text goes on in the edit.
+- No captions, UI, signs, screen content, mug prints, title cards or logos inside any generation. Prompts ask for blank screens and surfaces; all text goes on in the edit. The one exception is a prop whose own lettering must move with it, such as a handwritten page.
 - A reference that carries text gets it redrawn as gibberish. Paint it out on a copy, or remake the picture without it when it cannot be painted out cleanly (name tags over faces).
 - **A still may carry text, a clip may not.** A phone screen insert is a still made for the edit.
 - Text that must appear on a prop mid-shot: generate the start frame with the text already on it, then animate it.

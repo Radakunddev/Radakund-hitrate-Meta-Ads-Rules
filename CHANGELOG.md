@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-28
+
+- Hook text has no full stops and no commas; a line break separates two ideas.
+- New hook pictures: two people pulling on each other, and a near miss behind a text wall. An overlay must give a stranger a reason to stop.
+- Scripts: only answer an objection the viewer already has, make every person and group clear in the body, give odd details a reason, and check how the segment really buys.
+- Edit: one longer shot when the tension breaks. Production: keep paper simple.
+- Handwritten pages are written before the clip starts, messy and on a real desk. This is now the exception to blank papers.
+- Tier list: rank well-known tools honestly. Microdrama: play satire all the way.
+- Questions at the end of a document make sense on their own.
+
 ## 2026-12-27
 
 - Seven new base rules from ad results: hooks as separate doors, story hooks that lead into the first scene, one daily job that waits again the next morning, a job that needs the step you optimise for, judging hooks on the wanted action, untested ads, and rebuilding a winner from the finished video.

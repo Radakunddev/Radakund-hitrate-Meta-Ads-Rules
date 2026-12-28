@@ -29,7 +29,7 @@ seen: People like a framework they get at a glance.
 - Don't turn each line into a slogan.
 - Follow the base text-wall rules for size and duration.
 - The text stays up from the first frame to the last and fills 40 to 50% of the picture.
-- The footage is shot on a phone and a little shaky, with something moving that people might comment on. Never stock, never cinematic.
+- The footage is shot on a phone and a little shaky, with something moving that people might comment on, or something about to go wrong that just misses. Never stock, never cinematic.
 - Each trade gets its own short clip in a place it knows at a glance.
 
 ## What worked and what did not

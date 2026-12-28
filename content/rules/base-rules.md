@@ -37,6 +37,7 @@ The hook is the opening picture, the text on it, the spoken line and the sound t
 - **About four words, six at most.** It is not the spoken line.
 - **It names the buyer's pain or passes a verdict,** even when the scene is about someone else.
 - It leaves the answer to the voice or the picture.
+- **No full stops and no commas in it.** A line break separates two ideas. Punctuation makes the eye stop halfway.
 - It can be a fragment: "My dog hates me", "Going to work at 6pm", "Me when the oven timer goes off".
 - A strong word belongs in the first three or four: free, secret, wait, a number, best, worst. A short emotional line can do without one.
 - An absolute number beats a percentage, needs a source, and is the largest thing in the picture.
@@ -89,7 +90,7 @@ Real customer words beat the scan. Use them as a voice, never as a testimonial, 
 - **Character sheets go in as references, never as the first frame,** with at least one more picture. Otherwise the clip opens on the white sheet. Start every generated clip from its fourth frame.
 - **No golden hour, sunset, backlight, lens flare or bright window behind a person.** Plain daylight or indoor light from the front or side.
 - **Everything in focus.** No strong cinematic blur.
-- **No generated text, screens or logos.** Ask for blank surfaces and add the rest in the edit. The one exception is a prop whose own lettering must move with it.
+- **No generated text, screens or logos.** Ask for blank surfaces and add the rest in the edit. The one exception is a prop whose own lettering must move with it, such as a handwritten page.
 - **People on screen say their own lines as video.** A narrator who is never seen is made with a voice tool: one voice for the whole film, warm and clear, never whispering.
 - **No music in the base clips.** It goes on in the edit.
 - **Podcast concepts stay in the studio,** and nobody looks into the camera.
