@@ -186,6 +186,7 @@ In the prompt: `Same [gender] as reference image — same face, same hair, same 
 - **Styling:** indie, casual, real: highlights, short hair, artsy layers, big cardigans, a few piercings or tattoos (not excessive). Not the glammed-up influencer look.
 - **Props that read as current:** a small plain unbranded wireless clip mic held up near the mouth is a talking-head trend that sells "real creator". A creator shown with the finished result (dishes on the counter, a canvas on the desk) often reads better than a creator mid-task.
 - **Looking at the lens:** for talking-head stills, write `talks straight into the camera`; otherwise GPT Image 2 often looks just past it at a phone screen. Podcast and scene characters do the opposite: they never look at the lens.
+- **Office equipment is from this year, said in words.** Write "thin flat black monitors, slim laptops, smartphones, all from the 2020s; no old bulky monitors". Why: an office scene whose prompt did not say so came back with bulky monitors about 25 years old.
 - **Lived-in places:** a real, used office with stacks, sticky notes and cables, not an empty stock interior; things face their owner (the family photo on a desk faces the person, not the camera). Say the size: "a SMALL office, two desks".
 
 ### Editing and Stylised Pictures
@@ -465,6 +466,7 @@ Happy Wan runs the spoken lines a little earlier than the timestamps (see its se
 - Domain words can be mispronounced: Seedance once read a profession name as a different, unrelated word. Rewrite such words, or test them in one short take before a batch
 - For head-drop scenes: use `heavy and weighted, not dramatic` to avoid melodrama
 - For startle reactions: `his whole body jolts backward in his chair, shoulders shoot up, head snaps back — a real scare. Full body jump, not just a glance up`
+- **Calm and rage are two different clips.** A small movement (a phone buzzing on a desk) and an outburst (sweeping it off) come out better as two short clips from the same start frame, joined at a frame where nothing moves. Write how small the small one is. Never shake the whole picture in the edit to show a buzz: it reads as a hard rattle.
 - Things appearing from nowhere: name the objects that are already in the shot at the start ("her monitor is already framed with blank sticky notes"), and still check: in one clip loose papers faded in on a desk at about 9 s, and the cut had to start after them.
 
 ---

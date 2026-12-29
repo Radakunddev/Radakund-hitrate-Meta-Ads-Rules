@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+- Office scenes name this year's equipment. A calm movement and an outburst are two clips from one start frame.
 - Base rule for captions: all text stays inside the safe zone, close-ups included. Hook text sits on yellow and stays 1 to 2 seconds into the body.
 - Phone look by default: a wide phone main camera with everything sharp, never a long portrait lens.
 - Edit: alternate close and wide on the cuts of one-angle videos, and check that short words are audible, not only in the transcript.
