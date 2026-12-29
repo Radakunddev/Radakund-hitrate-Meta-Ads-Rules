@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+- UGC shots are wide but never fisheye: straight lines stay straight, no dark lens corners.
 - Office scenes name this year's equipment. A calm movement and an outburst are two clips from one start frame.
 - Base rule for captions: all text stays inside the safe zone, close-ups included. Hook text sits on yellow and stays 1 to 2 seconds into the body.
 - Phone look by default: a wide phone main camera with everything sharp, never a long portrait lens.

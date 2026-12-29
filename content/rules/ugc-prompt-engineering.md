@@ -84,7 +84,8 @@ An **element frame** is the one 9:16 picture of a fixed setup (a talking head at
 
 Every live-action picture and clip looks like a phone's **main camera** unless the brief asks for something else. "Handheld phone, slight natural movement, deep focus" is not enough: the video model still makes close, flattering portraits with a soft background.
 
-- **Lens:** `a phone's main camera, about 24 mm wide: the room and the ceiling are in the picture, straight lines bend a little at the edges, near things look big, everything near and far is equally sharp. No portrait mode, no background blur, no telephoto close-up.`
+- **Lens:** `a phone's main camera, about 24 mm wide: the room and the ceiling are in the picture, straight lines stay straight, no fisheye, near things look big, everything near and far is equally sharp. No portrait mode, no background blur, no telephoto close-up.`
+- **No fisheye.** UGC is wide but straight: walls, door frames and ceiling lines stay straight, with no barrel bend, no round image and no dark lens corners. Default is the phone's main camera, about 24 mm (full-frame equivalent). A wider shot may go to 12 to 18 mm, the phone's 0.5x range, but only rectilinear and undistorted. Write "wide phone lens, straight lines stay straight, no fisheye, no dark corners". Fisheye only when the shot is meant to be a fleet or security camera.
 - **Framing:** waist-up or wider, from two or three steps away. Off-centre, horizon tilted by a few degrees, something half in the way at the edge. For a tighter shot the person filming steps closer; the lens never gets longer.
 - **Movement:** `the picture jolts and dips, drifts, briefly loses the person and corrects, takes a quick step closer`. No smooth pan, no slow motion.
 - **Picture faults:** auto exposure pumping, slightly blown lights, motion blur on fast arms, video noise, heavy compression.
