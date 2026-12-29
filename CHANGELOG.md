@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29
+
+- Three cutting rules: voice lines run until real silence, list the script words the cut leaves out, and trim every picture piece to exact frames.
+
 ## 2026-12-28
 
 - Hook text has no full stops and no commas; a line break separates two ideas.

@@ -122,6 +122,9 @@ In Resolve or AE the same order holds: the script fills the timeline or comps fr
 - **Pace**: no fake laugh, no long pause that slows the cut. Hold a UI beat only as long as it takes to read. Dwell about half a second after a line that should land.
 - **Cut faults reviewers catch**, so check every cut for them: someone looking into the lens, a head jump at a cut, the same action twice, a prop that changes between shots, a picture that flips, someone standing up for no reason, a smile where the line needs a reaction, AI physics (a body through a table, paper appearing from nowhere).
 - Picture and words match: what a person does fits the line being said.
+- **A line cut from a one-take voice file runs until the take is really silent** (three 20 ms windows in a row under about -66 dB). Transcriber word ends come 0.1 to 0.5 s early on soft endings, and a cut there turns "taxes" into "tax" and "paperwork" into "paper". Transcribe the finished export, not only the take: that is where a lost ending shows.
+- **List the script words that no kept piece covers** before rendering. A word that falls just behind a picture cut ("that part's free") drops out without any other check noticing.
+- **Trim every picture piece to an exact frame count** after its frame-rate step, holding the last frame if it comes up short. One piece that is a frame long pushes the next full-screen card off its base and shows one black frame.
 - A re-voiced line is a new take over the same picture, matched in loudness to the old one. A beat that needs a new clip is regenerated as one whole take, not patched with an insert.
 - Draw all text and marks in post (time stamps, check marks, step arrows, cards). Never let the video model letter them.
 
