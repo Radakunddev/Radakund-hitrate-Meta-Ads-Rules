@@ -80,6 +80,19 @@ An **element frame** is the one 9:16 picture of a fixed setup (a talking head at
 - **Podcast pairs:** one speaker per frame, no table between them. One looks toward the right edge of the frame and the other toward the left, as if talking to each other; nobody looks into the camera. The second frame must not look like a mirror of the first: put him in the other corner of the same studio with a different lamp and different things behind him. Check every pair side by side.
 - **A variant of a frame** (the same desk at night) is one GPT Image 2 pass from the approved frame, describing only what changes.
 
+### Phone Look by Default, Not a 50 mm Film Look
+
+Every live-action picture and clip looks like a phone's **main camera** unless the brief asks for something else. "Handheld phone, slight natural movement, deep focus" is not enough: the video model still makes close, flattering portraits with a soft background.
+
+- **Lens:** `a phone's main camera, about 24 mm wide: the room and the ceiling are in the picture, straight lines bend a little at the edges, near things look big, everything near and far is equally sharp. No portrait mode, no background blur, no telephoto close-up.`
+- **Framing:** waist-up or wider, from two or three steps away. Off-centre, horizon tilted by a few degrees, something half in the way at the edge. For a tighter shot the person filming steps closer; the lens never gets longer.
+- **Movement:** `the picture jolts and dips, drifts, briefly loses the person and corrects, takes a quick step closer`. No smooth pan, no slow motion.
+- **Picture faults:** auto exposure pumping, slightly blown lights, motion blur on fast arms, video noise, heavy compression.
+- **Light:** the place's own ugly light (ceiling tubes, flat overcast), from the front or side.
+- **Physical conflict** (a tug of war, holding a door shut) always gets this look at full strength, and the struggle goes on under the whole line.
+- **A start frame carries the look best.** For a short hook, make one phone-look still first and animate it. For dialogue scenes only the sheets go in, so the lens text above goes into every prompt.
+- Don't write that somebody is filming on a phone, or a phone appears in the picture.
+
 #### Lighting — The #1 UGC Signal
 
 | Situation | Lighting Prompt Language |

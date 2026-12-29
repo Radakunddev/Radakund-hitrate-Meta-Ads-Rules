@@ -123,6 +123,8 @@ In Resolve or AE the same order holds: the script fills the timeline or comps fr
 - **Cut faults reviewers catch**, so check every cut for them: someone looking into the lens, a head jump at a cut, the same action twice, a prop that changes between shots, a picture that flips, someone standing up for no reason, a smile where the line needs a reaction, AI physics (a body through a table, paper appearing from nowhere).
 - Picture and words match: what a person does fits the line being said.
 - **A line cut from a one-take voice file runs until the take is really silent** (three 20 ms windows in a row under about -66 dB). Transcriber word ends come 0.1 to 0.5 s early on soft endings, and a cut there turns "taxes" into "tax" and "paperwork" into "paper". Transcribe the finished export, not only the take: that is where a lost ending shows.
+- **A word in the transcript can still be missing for the viewer.** A transcriber writes down words a person only mumbles with a closed mouth. Measure the level of short lines against their neighbours and look at the mouth; a mumbled line needs a new take.
+- **In a video shot from one angle, the cuts alternate between close and wide,** as plain cuts with no animated zoom. Why: the change of framing holds attention where nothing else changes.
 - **List the script words that no kept piece covers** before rendering. A word that falls just behind a picture cut ("that part's free") drops out without any other check noticing.
 - **Trim every picture piece to an exact frame count** after its frame-rate step, holding the last frame if it comes up short. One piece that is a frame long pushes the next full-screen card off its base and shows one black frame.
 - A re-voiced line is a new take over the same picture, matched in loudness to the old one. A beat that needs a new clip is regenerated as one whole take, not patched with an insert.
@@ -144,7 +146,8 @@ In Resolve or AE the same order holds: the script fills the timeline or comps fr
 
 ### Default look
 
-- A heavy sans in white with a dark stroke, centred, auto-shrunk to fit about 960 px.
+- **Base rule: every piece of text stays inside the safe zone,** y 270 to 1250 and x 65 to 1015 on 1080×1920: captions, hook text, lists and time labels. Let the edit script stop with an error when a box is outside. In a close-up where the face fills the zone, the text goes on the hair, the hat or above the forehead, never down below the zone.
+- A heavy sans in white with a dark stroke, centred, auto-shrunk to fit about 950 px.
 - Body captions at one height (about y 1110 to 1190 on 1920). A hook can have its own height so it clears the faces.
 - Over a screen or monitor in the shot, put the line just above the screen's top edge, not over its content.
 
@@ -182,8 +185,8 @@ The platform's own text look: each phrase in sentence case, dark text on a white
 ## Hook text and on-screen text
 
 - The hook text overlay is there from frame 1, static, with no animation and no sound.
-- Its box wraps the text tightly: one box per line, as wide as that line, lines touching (the native TikTok and Instagram text style).
-- Hold it long enough to read (a reviewer once asked for 6–7 s), and keep it out of the top and bottom danger zones.
+- Its box wraps the text tightly: one box per line, as wide as that line, lines touching (the native TikTok and Instagram text style). The box is yellow (about `#FFD60A`) with black letters. Why: a white box is easy to overlook on a bright picture.
+- It stays 1 to 2 seconds into the body, over the first body shot, so it can be read to the end. If captions run at the same time, they go right under it. Keep it out of the top and bottom danger zones.
 - **One visual element in the hook**: a meme or a text overlay, never both, never two of either. A meme in the hook is big. Inside one concept, keep one recurring meme rather than a new one per hook.
 - No logo in the hook: it breaks the curiosity gap. The logo lives on the end card.
 - Word wall format: the text fills 40–50 % of the picture, inside the text safe zone.

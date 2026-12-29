@@ -2,6 +2,10 @@
 
 ## 2026-12-29
 
+- Base rule for captions: all text stays inside the safe zone, close-ups included. Hook text sits on yellow and stays 1 to 2 seconds into the body.
+- Phone look by default: a wide phone main camera with everything sharp, never a long portrait lens.
+- Edit: alternate close and wide on the cuts of one-angle videos, and check that short words are audible, not only in the transcript.
+- Scripts: the line that names the product talks about it, with an audible pause before the name. Text on a prop needs a reason in the story.
 - Three cutting rules: voice lines run until real silence, list the script words the cut leaves out, and trim every picture piece to exact frames.
 
 ## 2026-12-28
