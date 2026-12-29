@@ -47,7 +47,7 @@ The goal is to make AI-generated content indistinguishable from real phone foota
 1. **Always 9:16.** Pass `aspect: "9:16"` on every video and still call (some hubs default to 16:9). Open the prompt with "Vertical 9:16 video" or "Vertical 9:16 photo". Measure every clip with `ffprobe` (720x1280 at 720p) before using it, and regenerate one that isn't vertical; never crop a landscape clip. Character sheets are the only 16:9 pictures, and they are references.
 2. **Character sheets are references, never the starting frame.** A single attached picture is often read as the first frame, and the clip opens on the white-background sheet for 0.2–1 s. Attach at least two pictures (the sheet plus a location frame or a second sheet), say in the prompt that the sheet is "never shown as a picture, and its white background never appears", and check each clip's first second before cutting.
 3. **No golden hour, anywhere**: no sunset, dusk, low sun, orange or pink sky, warm evening glow. Use plain daylight, overcast daylight, fluorescent office light, or the raw mixed light below. Search every prompt for golden, sunset, dusk, low sun, orange sky, pink sky before queueing.
-4. **No generated text.** Screens, papers, signs, mugs and dashboards stay blank ("the monitor screen and all notes are blank", "no readable text, no logos"). All text, UI and captions go on in the edit. The one exception is a handwritten page that a hand works on.
+4. **No generated text.** Screens, papers, signs, mugs and dashboards stay blank ("the monitor screen and all notes are blank", "no readable text, no logos"). UI and captions go on in the edit. The one exception is writing on a prop in the scene (a page, a poster): it is generated with the scene from a reference picture of the finished sheet, never tracked on afterwards.
 5. **Exactly N people.** Name the count ("Exactly one person in frame", "only 3 people"). Happy Wan added extra people to the back of an office until the count was written out.
 6. **One take per still or clip** (`count: 1`); estimate credits before a batch; look before you queue more.
 7. **Hands:** empty unless the prompt names the one prop, and "nothing else ever appears in her hands". Reviewer note: no "two hands up" gesture; one small, casual hand wave instead.
@@ -79,6 +79,20 @@ An **element frame** is the one 9:16 picture of a fixed setup (a talking head at
 - **Moving, multi-place scenes (walk-arounds, skits, day-in-my-life) → no element frame and no starting frame**. Only the sheets go in, and the video model builds the place from the prompt. Describe the place word for word the same in every prompt, so it reads as one office.
 - **Podcast pairs:** one speaker per frame, no table between them. One looks toward the right edge of the frame and the other toward the left, as if talking to each other; nobody looks into the camera. The second frame must not look like a mirror of the first: put him in the other corner of the same studio with a different lamp and different things behind him. Check every pair side by side.
 - **A variant of a frame** (the same desk at night) is one GPT Image 2 pass from the approved frame, describing only what changes.
+
+### Phone Look by Default, Not a 50 mm Film Look
+
+Every live-action picture and clip looks like a phone's **main camera** unless the brief asks for something else. "Handheld phone, slight natural movement, deep focus" is not enough: the video model still makes close, flattering portraits with a soft background.
+
+- **Lens:** `a phone's main camera, about 24 mm wide: the room and the ceiling are in the picture, straight lines stay straight, no fisheye, near things look big, everything near and far is equally sharp. No portrait mode, no background blur, no telephoto close-up.`
+- **No fisheye.** UGC is wide but straight: walls, door frames and ceiling lines stay straight, with no barrel bend, no round image and no dark lens corners. Default is the phone's main camera, about 24 mm (full-frame equivalent). A wider shot may go to 12 to 18 mm, the phone's 0.5x range, but only rectilinear and undistorted. Write "wide phone lens, straight lines stay straight, no fisheye, no dark corners". Fisheye only when the shot is meant to be a fleet or security camera.
+- **Framing:** waist-up or wider, from two or three steps away. Off-centre, horizon tilted by a few degrees, something half in the way at the edge. For a tighter shot the person filming steps closer; the lens never gets longer.
+- **Movement:** `the picture jolts and dips, drifts, briefly loses the person and corrects, takes a quick step closer`. No smooth pan, no slow motion.
+- **Picture faults:** auto exposure pumping, slightly blown lights, motion blur on fast arms, video noise, heavy compression.
+- **Light:** the place's own ugly light (ceiling tubes, flat overcast), from the front or side.
+- **Physical conflict** (a tug of war, a chase, holding a door shut) always gets this look at full strength. The struggle is already going on in the first frame and goes on under the whole line. Whole bodies are in the picture, seen from the side, and `their eyes never go to the camera`; without that sentence one of them looks into the lens.
+- **A start frame carries the look best.** For a short hook, make one phone-look still first and animate it. For dialogue scenes only the sheets go in, so the lens text above goes into every prompt.
+- Don't write that somebody is filming on a phone, or a phone appears in the picture.
 
 #### Lighting — The #1 UGC Signal
 
@@ -173,6 +187,7 @@ In the prompt: `Same [gender] as reference image — same face, same hair, same 
 - **Styling:** indie, casual, real: highlights, short hair, artsy layers, big cardigans, a few piercings or tattoos (not excessive). Not the glammed-up influencer look.
 - **Props that read as current:** a small plain unbranded wireless clip mic held up near the mouth is a talking-head trend that sells "real creator". A creator shown with the finished result (dishes on the counter, a canvas on the desk) often reads better than a creator mid-task.
 - **Looking at the lens:** for talking-head stills, write `talks straight into the camera`; otherwise GPT Image 2 often looks just past it at a phone screen. Podcast and scene characters do the opposite: they never look at the lens.
+- **Office equipment is from this year, said in words.** Write "thin flat black monitors, slim laptops, smartphones, all from the 2020s; no old bulky monitors". Why: an office scene whose prompt did not say so came back with bulky monitors about 25 years old.
 - **Lived-in places:** a real, used office with stacks, sticky notes and cables, not an empty stock interior; things face their owner (the family photo on a desk faces the person, not the camera). Say the size: "a SMALL office, two desks".
 
 ### Editing and Stylised Pictures
@@ -452,6 +467,7 @@ Happy Wan runs the spoken lines a little earlier than the timestamps (see its se
 - Domain words can be mispronounced: Seedance once read a profession name as a different, unrelated word. Rewrite such words, or test them in one short take before a batch
 - For head-drop scenes: use `heavy and weighted, not dramatic` to avoid melodrama
 - For startle reactions: `his whole body jolts backward in his chair, shoulders shoot up, head snaps back — a real scare. Full body jump, not just a glance up`
+- **Calm and rage are two different clips.** A small movement (a phone buzzing on a desk) and an outburst (sweeping it off) come out better as two short clips from the same start frame, joined at a frame where nothing moves. Write how small the small one is. Never shake the whole picture in the edit to show a buzz: it reads as a hard rattle.
 - Things appearing from nowhere: name the objects that are already in the shot at the start ("her monitor is already framed with blank sticky notes"), and still check: in one clip loose papers faded in on a desk at about 9 s, and the cut had to start after them.
 
 ---
@@ -520,7 +536,7 @@ One GPT Image 2 element frame (propped phone not in the picture, raw mixed light
 Always in a small studio, never a café or office. One element frame per speaker (facing each other, not mirrored), one fixed camera each, one speaker per clip, nobody ever looks into the lens, small laughs only. B-roll is UI inserts added in the edit, never generated.
 
 ### Driver in the Car (Happy Wan)
-The vehicle's always-on, driver-facing dash camera, plain overcast morning daylight, the dashboard screen blank, "He looks forward at the road and never looks into the camera." Short clips per line; listening beats with the mouth closed.
+The vehicle's always-on, driver-facing dash camera, plain overcast morning daylight, the dashboard screen blank, "He looks forward at the road and never looks into the camera." Describe the seat too, or the model sits him sideways or on the passenger side: upright in the driver's seat, back against the seat, belt across the chest, the wheel right in front of him with a hand on it. Short clips per line; listening beats with the mouth closed.
 
 ### Day in My Life / Walk-Around (Happy Wan, sheets only)
 Handheld phone vlog movement, no element frame, the same place description in every clip, the character's full outfit repeated each time. Silent shots say the mouth stays closed; a narrator or the person's own spoken takes carry the words.
