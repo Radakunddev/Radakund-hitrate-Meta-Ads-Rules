@@ -146,7 +146,7 @@ In Resolve or AE the same order holds: the script fills the timeline or comps fr
 
 ### Default look
 
-- **Base rule: every piece of text stays inside the safe zone,** y 270 to 1250 and x 65 to 1015 on 1080×1920: captions, hook text, lists and time labels. Let the edit script stop with an error when a box is outside. In a close-up where the face fills the zone, the text goes on the hair, the hat or above the forehead, never down below the zone.
+- **Base rule: every piece of text stays inside the safe zone,** y 270 to 1250 and x 65 to 1015 on 1080×1920: captions, hook text, lists and time labels. Let the edit script stop with an error when a box is outside. In a close-up where the face fills the zone, move the picture up so the text fits under the chin (cut the top, stretch the strip hidden by the app's buttons); if that isn't enough, the text goes on the hair, the hat or above the forehead, never down below the zone.
 - A heavy sans in white with a dark stroke, centred, auto-shrunk to fit about 950 px.
 - Body captions at one height (about y 1110 to 1190 on 1920). A hook can have its own height so it clears the faces.
 - Over a screen or monitor in the shot, put the line just above the screen's top edge, not over its content.

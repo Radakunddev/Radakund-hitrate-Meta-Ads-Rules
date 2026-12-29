@@ -38,8 +38,8 @@ Title: [task] RANKED, bold white sans, top left.
 Five rows, each about 120 px high, on dark grey #1A1A17 with thin black lines between them. A coloured label cell on the left, about 155 px wide: S #FF7F7F, A #FFBF7F, B #FFDF7F, C #FFFF7F, D #BFFF7F, with the letter in small dark text.
 Under the board, a row of square logo tiles, about 120 px: [logo files I attach], in mixed order.
 The moves, timed to my voice file: [option → tier → the second its verdict is said].
-For each move a mouse pointer comes in, picks up the tile, drags it in a slight curve and drops it in its row in about 0.6 seconds. A see-through copy stays in the old place until the drop. The tile lands on the word of the verdict, then the pointer leaves. The tiles left below close the gap.
-Tiles in one row stand side by side from the left. Nothing else moves.
+For each move a mouse pointer comes in, picks up the tile, drags it in a curve and drops it in its row in about 0.6 to 0.9 seconds. It moves like a hand: it speeds up and slows down, overshoots a little and corrects, hesitates between two rows, and never sits perfectly still. The dragged tile lags slightly and tilts. A see-through copy stays in the old place until the drop. The tile lands on the word of the verdict, then the pointer wanders off to rest near what is being talked about. The tiles left below close the gap.
+Tiles in one row stand side by side from the left. Each tile is only the logo, with no name label. Nothing else moves.
 Use only the logo files I give you. Do not redraw a logo. Show me four stills before you render.
 ```
 

@@ -53,7 +53,7 @@ summary: What people say, who says it, and why the viewer believes them.
 - **Teach in the imperative once the product is named.** "Fill the tray. Wait an hour." Why: viewers can follow and repeat it.
 - **Make the call to action fit the landing page.** Why: a promise the page doesn't keep loses the click you paid for.
 
-- **The line that names the product talks about it, not to it.** Leave an audible pause before the name and let the speaker look or point at the product, not at the other person. Why: "try this new tool, Sam" sounds as if Sam were the listener.
+- **The line that names the product talks about it, not to it.** Put "called" before the name ("this new tool called Sam") and have the line said in one flow to the person who hears it, or let the speaker look or point at the product. A pause belongs only after "called". Why: "try this new tool, Sam" sounds as if Sam were the listener.
 - **Text on a sign or a banner needs a reason in the story.** If the scene works without it, leave it out instead of moving it. Why: a sign nobody would hang up looks staged.
 
 ## Casting

@@ -6,7 +6,11 @@
 - Phone look by default: a wide phone main camera with everything sharp, never a long portrait lens.
 - Edit: alternate close and wide on the cuts of one-angle videos, and check that short words are audible, not only in the transcript.
 - Scripts: the line that names the product talks about it, with an audible pause before the name. Text on a prop needs a reason in the story.
+- Writing on a paper or a poster is generated with the scene from a reference picture, never tracked on in the edit.
 - Physical-conflict hooks: phone look at full strength, whole bodies from the side, nobody looks at the camera.
+- The line that names a product uses "called".
+- Close-ups move up so the caption fits under the chin. Measure the first clip's sound before a batch, and describe the seat in driver shots.
+- Screens in the edit: app logos where tools are ranked, and a cursor that moves like a hand.
 - Three cutting rules: voice lines run until real silence, list the script words the cut leaves out, and trim every picture piece to exact frames.
 
 ## 2026-12-28

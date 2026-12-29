@@ -234,6 +234,11 @@ If you work in Lumen Brain:
 - Cut samples only from clean lines: a mispronounced word in a sample came back in the next take.
 - Two pieces at once: make each one's all-voices take first, then run the rest of both side by side.
 
+### Measure the first clip's sound before the batch
+
+- Some talking-head models return sound with almost nothing above 8 kHz, and viewers hear a dull, cheap recording. Measure the 8 to 16 kHz band and the noise floor on the first clip, not after the last one.
+- A dull batch doesn't have to be remade: running all of that person's clips through the voice changer, with one voice for all, brings the top end back and lowers the noise. Check the shortest clip first, because the changer refuses clips under about 4.6 s. Make even a three-word take 5 s long.
+
 ### After a voice change
 
 - Transcribe again (Whisper large-v3) and compare word for word. The changer once turned a name into another word and mangled a product name. Listen to every brand word.
@@ -274,10 +279,10 @@ Video models learned from footage described in camera terms, so the prompt names
 
 ## No generated text
 
-- No captions, UI, signs, screen content, mug prints, title cards or logos inside any generation. Prompts ask for blank screens and surfaces; all text goes on in the edit. The one exception is a prop whose own lettering must move with it, such as a handwritten page.
+- No captions, UI, signs, screen content, mug prints, title cards or logos inside any generation. Prompts ask for blank screens and surfaces; all text goes on in the edit. The one exception is writing on a prop in the scene, such as a page or a poster.
 - A reference that carries text gets it redrawn as gibberish. Paint it out on a copy, or remake the picture without it when it cannot be painted out cleanly (name tags over faces).
-- **A still may carry text, a clip may not.** A phone screen insert is a still made for the edit.
-- Text that must appear on a prop mid-shot: generate the start frame with the text already on it, then animate it.
+- A phone screen insert is a still made for the edit.
+- **Writing on a prop is in the base generation, never tracked or laid on afterwards.** Why: a tracked sheet slides, ignores the light and the fingers, and looks fake. Make the finished sheet as its own flat still first (few words, big letters) and add it to every clip as a reference picture next to the character sheets, or put it in the start frame. Say in the prompt what the picture is and where it hangs. Look at every cut: a sheet that comes back blank needs a new take, not a repair in the edit.
 - A phone held up comes back with a made-up interface. Write "its screen never faces the camera".
 - Props in the foreground grow letters. Write "nothing stands in the foreground"; a zoom in the edit can crop one out.
 - Objects that appear from nowhere (loose papers fading in on a desk): name what is already in the shot at the start, and still check.
