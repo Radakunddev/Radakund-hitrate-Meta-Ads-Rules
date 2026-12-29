@@ -38,10 +38,6 @@ export const STYLES: readonly VideoStyle[] = [
 export const STYLE_MUSIC: Readonly<Record<string, string>> = {
   "front-page": "Meanwhile",
   "foggy-glass": "Cirrus",
-  "block-world": "Ice Cream",
   "evidence-board": "Katabasis I",
   "liquid-chrome": "Hyperion",
-  "window-light": "Last and First Light",
-  "tiny-planet": "Adrift Among Infinite Stars",
-  wireframe: "In This Moment",
 };

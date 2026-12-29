@@ -1,6 +1,6 @@
 import type { BuiltStyle } from "./types";
 
-/** Styles 1 to 9. Frames are at 30 fps, counted from the moment a word is spoken. */
+/** Built styles. Frames are at 30 fps, counted from the moment a word is spoken. */
 export const STYLES_1: readonly BuiltStyle[] = [
   {
     id: "stone-block",
@@ -116,45 +116,6 @@ export const STYLES_1: readonly BuiltStyle[] = [
     resolve:
       "In Fusion the fog is Blur, ColorCorrector and faint FastNoise. The letters are thick Polygon strokes with Length animated from 0 to 1, and that mask cuts the fog. A Displace node driven by the same mask refracts the edges.",
     code: "One fragment shader over the video: sample a blurred and a sharp copy and mix them by a stroke mask drawn to a canvas with stroke-dashoffset timing. Offset the UVs by the mask's gradient for refraction, and add drops as moving circles in the same mask.",
-  },
-  {
-    id: "block-world",
-    name: "Block World",
-    tagline: "Words build from cubes in a tiny voxel world, and you are made of cubes too.",
-    theme: "Eras & worlds",
-    placement: "Full frame",
-    bestFor: ["Gaming", "Kids", "Learning", "Nostalgia"],
-    fonts: ["Custom 5×7 pixel letters", "Press Start 2P"],
-    palette: ["#f7c325", "#38cfc4", "#d8402a", "#6fae45", "#ff8a1f", "#efeae0"],
-    grade: { exposure: 0.42, contrast: 1.06, saturation: 1.32, temperature: 0.1, tint: 0 },
-    builds:
-      "The whole picture is a landscape of building blocks and the speaker is made of blocks as well. The blocks of one phrase leap across to form the next, while the second line of each phrase pushes up out of the ground. Day turns to sunset and then night, and at the end every letter bursts into the camera.",
-    material:
-      "Matte blocks with a 16 px pixel texture, no metal or gloss. Give each word its own block: gold (#f7c325), quartz (#efeae0), turquoise (#38cfc4), red and white stripes (#d8402a / #f3efe6). The main word uses a different block per letter: grass (#6fae45), stripes, gold, turquoise, lava (#ff8a1f); the last words glow (#ffcf6b). Rear words are 12 blocks tall and 3 deep. Use original textures, not a game's.",
-    type: "Your own thickened 5×7 pixel letters, stretched to 12 rows for large words. Every pixel is a real 3D cube.",
-    light:
-      "Three lights that follow the time of day. Key: day from the upper left (#fff1d2, 3.0), sunset low from the right (#ff9a50, 3.1), night weak from the left (#93b0ff, 1.15). Sky light goes #cfe2ff → #b48fb5 → #50659f. At night the letters glow, from 0.15 up to 0.9.",
-    camera:
-      "40.6° field of view, creeping in 7.8% overall. It pans from −4.9° to 5.7° by frame 40 and ends at 1.1°, starting 5.7° above and ending just below. Light depth of field.",
-    speaker:
-      "A relief of 9 px blocks: colour from the footage, depth from the matte, standing between the rear and front words.",
-    motion: [
-      "Leap: blocks fly in arcs for at least 5 frames and land on the word, setting off 2–2.5 frames before the next line with up to 2.2 frames of random delay. Spare blocks fly up and out.",
-      "Second lines push up from 13 blocks below in 5.5 frames with 4.5% overshoot, cubic-bezier(0.33, 1.37, 0.67, 1), starting 4 frames before the word.",
-      "The main word comes from 17 blocks below, sweeping left to right over 3.4 frames, starting 5 frames early.",
-      "On a change the front words sink back into the ground in 4 frames, accelerating.",
-      "Time of day: day to sunset on frames 14–24, sunset to night on 38–49, easy ease.",
-      "The camera jolts 0.35–0.55 block when a heavy word lands and settles in 6 frames.",
-    ],
-    exit: "In the last 3.8 frames the letters burst into the camera, scattering and spinning. The cut lands inside the burst.",
-    titles:
-      "Blocks fall into place on the wall behind the speaker in 8–10 frames, landing on the word. In a list the same blocks rebuild each new word. The title collapses over the last 4.5 frames; the closing one stays.",
-    captions:
-      "A floating grassy island, 15 blocks wide (870 px), carries pixel letters of 9 px cubes. Letters drop 176 px in 4 frames and bounce once by 9 px, 0.8 frame apart, 1 frame early. Up to 4 words on 2 lines; the keyword is coloured, the rest cream.",
-    ae: "Build the block letters and landscape in Cinema 4D Lite and bring them in as a Cineware layer. Cut the speaker out with Roto Brush and pixelate them with Mosaic (120 × 213 blocks). Curve the Position paths of the leaps, push the letters into the camera over the last 4 frames, shutter angle 115°.",
-    resolve:
-      "In Fusion, turn a low-resolution pixel font into particles with pImageEmitter and put a Shape3D cube on each with Replicate3D. Key the DirectionalLight and Background colours for the time of day. Cut the speaker out with Magic Mask and use Mosaic Blur with blocks of about 9 px.",
-    code: "Three.js InstancedMesh of cubes: compute each word's cube positions, match the cubes of one word to the next, and interpolate along arcs. Sample the video into a small canvas to colour and displace the speaker's cubes, and key the lights by frame.",
   },
   {
     id: "letter-corridor",

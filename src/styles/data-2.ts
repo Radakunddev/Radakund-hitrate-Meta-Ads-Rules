@@ -1,6 +1,6 @@
 import type { BuiltStyle } from "./types";
 
-/** Styles 10 to 17. Frames are at 30 fps, counted from the moment a word is spoken. */
+/** Built styles. Frames are at 30 fps, counted from the moment a word is spoken. */
 export const STYLES_2: readonly BuiltStyle[] = [
   {
     id: "pop-up-book",
@@ -76,44 +76,6 @@ export const STYLES_2: readonly BuiltStyle[] = [
     resolve:
       "In Fusion put a Dissolve between two Text+ nodes, then Blur and BrightnessContrast on the alpha so the letters flow together. Ripple with FastNoise and Displace. For chrome use Text3D with a round bevel, a Reflect material and a SphereMap studio photo.",
     code: "Turn both words into signed distance fields and interpolate them in a fragment shader with a smooth-min for the droplets. Derive a normal from the field, then look up a small studio environment for the reflection. Add noise to the distance for the ripple.",
-  },
-  {
-    id: "window-light",
-    name: "Window Light",
-    tagline: "Sun through the blinds draws the words on the wall and falls across you too.",
-    theme: "Space & light",
-    placement: "Full frame",
-    bestFor: ["Emotional", "Lifestyle", "Travel", "Premium"],
-    fonts: ["Roboto Slab"],
-    palette: ["#ffe0b4", "#ff4326", "#ffc21a", "#26d07c", "#2a8cff", "#c04bff", "#ff5fa2"],
-    grade: { exposure: -0.02, contrast: 1.12, saturation: 0.88, temperature: 0.42, tint: 0 },
-    builds:
-      "The room is dark from the first frame and sunlight through blinds writes the words on the wall, one light pattern per phrase. On a change the blinds shut, the text swaps while they are closed, and they open again. The main word is coloured stained glass.",
-    material:
-      "The letters have no body, only light on the wall: soft-edged sunlight (#ffe0b4) cut into slat stripes every 41 px. The room drops to 20% of its light. The main word is stained glass, 46 pieces between black lead lines (#ff4326, #ffc21a, #26d07c, #2a8cff, #c04bff, #ff5fa2, #19d3e0). Dust hangs in the beam.",
-    type: "Roboto Slab Bold, all caps, flat. Main words up to 880 px wide, small ones up to 112 px. The slanted light leans verticals 5.7° and horizontals 2.6°.",
-    light:
-      "One light, the sun, from beyond the upper left. It stripes the wall and falls on the speaker too, there 70–130 px lower, slightly right and softer. Any practical light in the room is off.",
-    camera:
-      "Locked to the wall, moving with the footage, which pulls back 5% over 30 frames. A faint handheld drift throughout: 2 px, 0.15°, 0.6 Hz.",
-    speaker:
-      "Stands before the wall with the words behind and the same striped sunlight across them.",
-    motion: [
-      "Blinds: shut in 1.7 frames, 4 frames before the new line, and open again from 2.3 frames before it, over 3.4 frames, outCubic.",
-      "The first word is there when they open. Others slide in 90 px from the left while brightening, 4 frames, outCubic, 3 frames early.",
-      "The sun drifts slowly: 0.32 px right and 0.12 px up each frame.",
-      "Beams enter from beyond the upper left corner with floating dust.",
-      "No spring and no per-letter delay.",
-    ],
-    exit: "Large 96 px slats open onto the bright real picture over the last 4.9 frames, smoothstep.",
-    titles:
-      "The room darkens in 7 frames, starting 2 frames early, and each line slides in on its word. The main word is stained glass again; the closing title stays.",
-    captions:
-      "An evening patch of sun on the chest, 900 px wide, orange (#ff9e3e, 30%) with blind stripes, opening in 9 frames and closing in 5. Words open in 13 px stripes, 6 frames each, 0.35 frame apart, 1 frame early, in Roboto Slab Bold up to 112 px. Up to 3 words, 1 line.",
-    ae: "Darken the footage with Exposure at −2.3, put the text over it in Add with a 2–3 px Gaussian Blur, and stripe it with Venetian Blinds (41 px). CC Light Rays makes the beams. Isolate the speaker with Roto Brush and offset the light on them by 100 px down with more blur.",
-    resolve:
-      "In Fusion, Text+ and Blur merged in Screen over the darkened picture. Draw the blinds with sRectangle, sGrid and sRender, use them as a mask and animate the rectangle height. Magic Mask the speaker and give them an offset, softer copy; ResolveFX Light Rays for the beams.",
-    code: "Draw the light pattern (text × slat stripes) to a canvas, skew it, blur it slightly, and in a shader multiply the darkened footage by 1 + light. Sample the same pattern with an offset and larger blur inside the speaker matte. Slat height is one animated number.",
   },
   {
     id: "keycaps",
@@ -287,43 +249,5 @@ export const STYLES_2: readonly BuiltStyle[] = [
     resolve:
       "In Fusion each letter is four Backgrounds with Polygon masks of ever smaller Border Width; Write On draws the line. Shadow for the steps, all on an ImagePlane3D. The Camera3D travels down the wall and ends on the footage's ImagePlane3D.",
     code: "SVG paths stacked four times with decreasing stroke-width and stroke-dashoffset by frame, inner copies offset by 9%. Put the wall on a Three.js plane, or use a CSS 3D camera, and place the live video in a rounded frame at its foot.",
-  },
-  {
-    id: "eighties",
-    name: "Eighties",
-    tagline: "Chrome words shoot out of a grid horizon in neon light, on a worn VHS picture.",
-    theme: "Eras & worlds",
-    placement: "Full frame",
-    bestFor: ["Music", "Nightlife", "Gaming", "Nostalgia"],
-    fonts: ["Exo", "Molle"],
-    palette: ["#c4164a", "#0f49d8", "#2f8dff", "#ff4fae", "#6eb2ff", "#f0faff", "#02040c"],
-    grade: { exposure: 0.05, contrast: 0.8, saturation: 1, temperature: 0.08, tint: 0.06 },
-    builds:
-      "Night space, a glowing blue horizon and a running blue grid with the cut-out speaker in front. Chrome words shoot out of the horizon and stop behind the speaker, one screen per phrase; on a change the old ones rush past the camera. At the end the real room arrives from the horizon in the same way, as a tile.",
-    material:
-      "Painted chrome: blue sky, white horizon line and sand desert as a gradient on the face, bevelled edges. Sides red (#c4164a), blue for the main word (#0f49d8). Large words are 1–1.5 times as deep as tall. They reflect in the grid at 42%.",
-    type: "Exo Black Italic capitals, extruded with a bevel. The main word is a script: Molle Italic.",
-    light:
-      "The chrome is painted, not lit. Two painted rims outline the speaker, blue left (#57a4ff) and pinkish red right (#ff4e94), brighter on every big word.",
-    camera: "Holds its distance without turning or zooming, drifting slightly sideways.",
-    speaker:
-      "Cut out before the grid with a night grade and rims on both sides; words stop above and behind the head. The night light fades off in the last 5 frames.",
-    motion: [
-      "Fly-in: a word arrives from far depth in 8 frames, outExpo, starting 5 frames early; when it is spoken almost no distance is left.",
-      "Word by word, no spring or per-letter delay, creeping towards the viewer once in place.",
-      "A blue streak (#2f8dff) trails back to the horizon and catches up in 11 frames, outCubic.",
-      "A white glint crosses the word in 8.5 frames, starting half a frame after it is spoken; a star flares at the end of big words 4.5 frames after.",
-      "Screen change: old words fly past the camera in 5 frames, inCubic, starting 3.5 frames before the next line.",
-      "The grid surges forward on every arrival over 11 frames, smoothstep.",
-    ],
-    exit: "The last words fly out past the camera in 5 frames, inCubic, while the real room arrives from the horizon in 8.4 frames as a tile, straightening from 17°.",
-    titles:
-      "The room darkens in 4 frames (#02040c, 74%) and words arrive from the camera's side onto the wall, the same 8 frames outExpo. Light returns over the last 2 frames; the closing title stays.",
-    captions:
-      "Chrome Exo Black Italic up to 146 px: blue sky above, pink ground below, a 9 px pink side. It flies in from 240% and 270 px lower in 7 frames, outQuint, about 3 frames early, with 12 ghost copies. A tape counter, CRT lines and colour split over the footage. Up to 3 words, 1 line.",
-    ae: "Exo Black Italic extruded and bevelled in the Advanced 3D renderer, with an Environment light made from a blue, white and sand gradient. Z Position arrives in 8 frames, exponential ease-out, Motion Blur on; CC Radial Fast Blur makes the streak. The grid is the Grid effect on a 3D plane with Glow.",
-    resolve:
-      "In Fusion, Text3D with extrusion and bevel and a gradient Background as the face material; Transform3D carries Z over 8 frames. Draw the grid with sRectangle, sGrid and sRender on a flat ImagePlane3D. SoftGlow for light, DirectionalBlur in Zoom mode for the streak, Magic Mask for the speaker.",
-    code: "Three.js extruded letters with a matcap or gradient shader for the painted chrome, a shader grid plane scrolling to the horizon, and bloom. Key z with an exponential ease. Finish with a VHS pass: scanlines, chroma offset, slight noise.",
   },
 ];

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29
+
+- Ten editing styles are gone: Window Light, Point Cloud, Nineties Game, Tiny Planet, Pencil Drawing, Wireframe, Departure Board, Eighties, Comic Page and Block World.
+
 ## 2026-12-28
 
 - Hook text has no full stops and no commas; a line break separates two ideas.

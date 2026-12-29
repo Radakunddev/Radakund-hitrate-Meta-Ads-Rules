@@ -13,13 +13,6 @@ export const SAMPLE_SOUNDS: Readonly<Record<string, readonly string[]>> = {
     "deep boom, 9 dB under the voice, at 1.9, 18.1 s (“style”)",
     "keyboard typing, 22 dB under the voice, at 15.1 s (“another”)",
   ],
-  "block-world": [
-    "mechanical clunk, 17 dB under the voice, at 0.0, 0.7, 1.1, 4.7, 5.1, 11.1, 11.9, 12.6, 17.8, 18.2 s (the first frame, “edit”, “videos”, “Lumen”, “Brain”, “captions” …)",
-    "soft thud, 15 dB under the voice, at 2.0 s (“style”)",
-    "deep boom, 14 dB under the voice, at 2.7 s (“styles”)",
-    "light finger tap, 22 dB under the voice, at 5.8, 7.8 s (“in”, “click”)",
-    "paper slide, 16 dB under the voice, at 15.2 s (“another”)",
-  ],
   "blush-rise": [
     "quick light swish, 20 dB under the voice, at 0.6, 1.5, 3.4, 4.6, 6.1, 7.6, 9.7, 13.1, 14.1, 15.3, 16.5, 17.7 s (“edit”, “any”, “inside”, “Lumen”, “raw”, “one” …)",
     "soft chime, 18 dB under the voice, at 1.7, 4.7, 6.0, 18.0 s (“any”, “Lumen”, “raw”, “every”)",
@@ -29,22 +22,6 @@ export const SAMPLE_SOUNDS: Readonly<Record<string, readonly string[]>> = {
     "marker stroke, 19 dB under the voice, at 14.4 s (“look”)",
   ],
   "clean-outline": ["light finger tap, 14 dB under the voice, at 0.0 s (the first frame)"],
-  "comic-page": [
-    "paper slide, 13 dB under the voice, at 0.6, 0.9, 1.4, 4.7, 5.0, 11.1, 11.8, 12.6 s (“edit”, “your”, “in”, “Lumen”, “Brain”, “captions” …)",
-    "bright pop, 10 dB under the voice, at 1.9, 18.2 s (“style”)",
-  ],
-  "departure-board": [
-    "keyboard typing, 22 dB under the voice, at 0.0, 0.2, 0.5, 0.8, 1.0, 1.3, 1.8, 2.1, 4.6, 5.0, 11.0, 11.8, 12.5, 17.7 … s (the first frame, “can”, “edit”, “your”, “videos”, “in” …)",
-    "mouse click, 21 dB under the voice, at 5.8, 7.8 s (“in”, “click”)",
-    "paper slide, 15 dB under the voice, at 15.2 s (“another”)",
-  ],
-  eighties: [
-    "long breathy whoosh, 10 dB under the voice, at 0.0, 0.6, 1.0, 1.4, 4.7, 5.0, 11.1, 11.8, 12.6, 17.8 s (the first frame, “edit”, “videos”, “in”, “Lumen”, “Brain” …)",
-    "deep whoosh, 9 dB under the voice, at 1.9, 18.1 s (“style”)",
-    "tape stop, 10 dB under the voice, at 2.8, 16.0, 19.5 s (“styles”, “watch”, the end)",
-    "mouse click, 20 dB under the voice, at 5.8, 7.8 s (“in”, “click”)",
-    "paper slide, 13 dB under the voice, at 15.2 s (“another”)",
-  ],
   "evidence-board": [
     "keyboard typing, 22 dB under the voice, at 0.0, 0.6, 1.6, 2.2, 11.1, 17.8 s (the first frame, “edit”, “any”, “you”, “captions”, “every”)",
     "low wood knock, 21 dB under the voice, at 0.3, 0.9, 1.4, 11.9, 18.5 s (“now”, “your”, “in”, “zooms”, “on”)",
@@ -138,24 +115,7 @@ export const SAMPLE_SOUNDS: Readonly<Record<string, readonly string[]>> = {
     "blade slash, 14 dB under the voice, at 8.7 s (“the”)",
     "mouse click, 13 dB under the voice, at 15.1, 15.3, 15.5, 15.7 s (“click”, “another”, “one”)",
   ],
-  "nineties-game": [
-    "bright chime, 16 dB under the voice, at 0.0, 2.0 s (the first frame, “style”)",
-    "soft airy whoosh, 9 dB under the voice, at 0.6, 1.5 s (“edit”, “in”)",
-    "soft round pop, 12 dB under the voice, at 4.8, 5.1, 11.2, 11.9, 12.7, 17.9, 18.2 s (“Lumen”, “Brain”, “captions”, “zooms”, “pacing”, “every” …)",
-    "mouse click, 21 dB under the voice, at 5.8, 7.8, 15.1 s (“in”, “click”)",
-    "desk bell ding, 19 dB under the voice, at 15.3 s (“another”)",
-  ],
-  "pencil-drawing": [
-    "marker stroke, 13 dB under the voice, at 0.0, 0.6, 1.0, 1.6, 1.9, 4.6, 5.0, 11.1, 11.8, 12.5, 17.8, 18.1 s (the first frame, “edit”, “videos”, “any”, “style”, “Lumen” …)",
-    "light finger tap, 22 dB under the voice, at 5.8, 7.8 s (“in”, “click”)",
-    "punch hit, 13 dB under the voice, at 15.2 s (“another”)",
-  ],
   "plain-text": [],
-  "point-cloud": [
-    "long breathy whoosh, 15 dB under the voice, at 0.0, 0.5, 1.0, 1.5, 1.8, 4.6, 5.0, 11.0, 11.8, 12.5, 17.7, 18.1 s (the first frame, “edit”, “videos”, “any”, “style”, “Lumen” …)",
-    "static glitch, 9 dB under the voice, at 2.8, 15.3, 16.0, 19.5 s (“styles”, “another”, “watch”, the end)",
-    "mouse click, 19 dB under the voice, at 5.8, 7.8, 15.1 s (“in”, “click”)",
-  ],
   "pop-up-book": [
     "paper slide, 13 dB under the voice, at 0.0, 0.7, 1.5, 4.7, 11.1, 11.9, 12.6, 17.8, 18.5 s (the first frame, “edit”, “in”, “Lumen”, “captions”, “zooms” …)",
     "bright pop, 15 dB under the voice, at 1.1 s (“videos”)",
@@ -248,23 +208,7 @@ export const SAMPLE_SOUNDS: Readonly<Record<string, readonly string[]>> = {
     "mouse click, 12 dB under the voice, at 15.0 s (“click”)",
     "soft chime, 17 dB under the voice, at 18.5 s (“on”)",
   ],
-  "tiny-planet": [
-    "soft airy whoosh, 11 dB under the voice, at 0.6, 1.0, 1.4, 2.0, 4.7, 5.0, 11.1, 11.8, 12.6, 17.8, 18.2 s (“edit”, “videos”, “in”, “style”, “Lumen”, “Brain” …)",
-    "mouse click, 20 dB under the voice, at 5.8, 7.8 s (“in”, “click”)",
-    "keyboard typing, 22 dB under the voice, at 15.2 s (“another”)",
-  ],
   "torn-label": [
     "paper slide, 15 dB under the voice, at 1.7, 4.7, 7.4, 11.9, 15.3, 17.8 s (“any”, “Lumen”, “with”, “zooms”, “another”, “every”)",
-  ],
-  "window-light": [
-    "camera shutter, 23 dB under the voice, at 0.0, 0.5, 1.0, 1.8 s (the first frame, “edit”, “videos”, “style”)",
-    "mouse click, 22 dB under the voice, at 5.8, 7.8 s (“in”, “click”)",
-    "soft airy whoosh, 10 dB under the voice, at 15.2 s (“another”)",
-    "soft thud, 16 dB under the voice, at 19.5 s (the end)",
-  ],
-  wireframe: [
-    "long breathy whoosh, 17 dB under the voice, at 0.6, 1.0, 1.9 s (“edit”, “videos”, “style”)",
-    "small tick, 23 dB under the voice, at 6.8, 7.8 s (“pick”, “click”)",
-    "quick light swish, 18 dB under the voice, at 15.2 s (“another”)",
   ],
 };
