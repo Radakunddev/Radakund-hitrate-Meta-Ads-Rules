@@ -89,7 +89,7 @@ Every live-action picture and clip looks like a phone's **main camera** unless t
 - **Movement:** `the picture jolts and dips, drifts, briefly loses the person and corrects, takes a quick step closer`. No smooth pan, no slow motion.
 - **Picture faults:** auto exposure pumping, slightly blown lights, motion blur on fast arms, video noise, heavy compression.
 - **Light:** the place's own ugly light (ceiling tubes, flat overcast), from the front or side.
-- **Physical conflict** (a tug of war, holding a door shut) always gets this look at full strength, and the struggle goes on under the whole line.
+- **Physical conflict** (a tug of war, a chase, holding a door shut) always gets this look at full strength. The struggle is already going on in the first frame and goes on under the whole line. Whole bodies are in the picture, seen from the side, and `their eyes never go to the camera`; without that sentence one of them looks into the lens.
 - **A start frame carries the look best.** For a short hook, make one phone-look still first and animate it. For dialogue scenes only the sheets go in, so the lens text above goes into every prompt.
 - Don't write that somebody is filming on a phone, or a phone appears in the picture.
 
