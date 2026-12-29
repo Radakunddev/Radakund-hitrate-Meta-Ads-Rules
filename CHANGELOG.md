@@ -2,6 +2,7 @@
 
 ## 2026-12-29
 
+- Six new editing styles made as motion design: Mockup Reel, Clean Launch, Bento Board, Curved Screens, Cutting Mat and Block Headline. Three of them are in a new group, Apps & screens, for software.
 - Ten editing styles are gone: Window Light, Point Cloud, Nineties Game, Tiny Planet, Pencil Drawing, Wireframe, Departure Board, Eighties, Comic Page and Block World.
 - UGC shots are wide but never fisheye: straight lines stay straight, no dark lens corners.
 - Office scenes name this year's equipment. A calm movement and an outburst are two clips from one start frame.

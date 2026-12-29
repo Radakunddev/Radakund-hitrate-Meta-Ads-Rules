@@ -1,6 +1,6 @@
 /** The themes the wall is filtered by. */
 export type VideoStyleTheme =
-  "Simple captions" | "Objects & type" | "Paper & print" | "Space & light" | "Eras & worlds" | "Beauty & glam";
+  "Simple captions" | "Objects & type" | "Apps & screens" | "Paper & print" | "Space & light" | "Eras & worlds" | "Beauty & glam";
 
 /** Where the text stands compared with the person on camera. */
 export type VideoStylePlacement =

@@ -4,6 +4,7 @@ import { STYLES_3 } from "./data-3";
 import { ANIMATED_STYLES } from "./data-animated";
 import { BEAUTY_STYLES } from "./data-beauty";
 import { CAPTION_STYLES } from "./data-captions";
+import { MOTION_STYLES } from "./data-motion";
 import { STYLES_NEW } from "./data-new";
 import type { VideoStyle } from "./types";
 
@@ -12,6 +13,7 @@ export { stylePrompt } from "./prompt";
 
 const ALL: readonly VideoStyle[] = [
   ...CAPTION_STYLES,
+  ...MOTION_STYLES,
   ...STYLES_NEW,
   ...ANIMATED_STYLES,
   ...BEAUTY_STYLES,
@@ -22,11 +24,12 @@ const ALL: readonly VideoStyle[] = [
 
 /** The first rows of the wall; the rest follow in the order of the files. */
 const FIRST: readonly string[] = [
-  "soft-focus", "studio-collage", "silk-petals", "rotating-billboard", "rouge",
-  "lime-punch", "glow-diary", "museum-wall", "soft-glam", "red-documentary",
-  "accent-stack", "love-letter", "three-steps", "floating-phone", "blush-rise",
-  "side-notes", "clean-outline", "stretch-type", "gold-line", "torn-label",
-  "plain-text",
+  "mockup-reel", "soft-focus", "studio-collage", "clean-launch", "silk-petals",
+  "rotating-billboard", "bento-board", "rouge", "lime-punch", "curved-screens",
+  "glow-diary", "museum-wall", "cutting-mat", "soft-glam", "red-documentary",
+  "block-headline", "accent-stack", "love-letter", "three-steps", "floating-phone",
+  "blush-rise", "side-notes", "clean-outline", "stretch-type", "gold-line",
+  "torn-label", "plain-text",
 ];
 
 export const STYLES: readonly VideoStyle[] = [

@@ -7,6 +7,7 @@ import type { VideoStyleTheme } from "./types";
 export const VIDEO_STYLE_THEMES: readonly VideoStyleTheme[] = [
   "Simple captions",
   "Objects & type",
+  "Apps & screens",
   "Paper & print",
   "Space & light",
   "Eras & worlds",
