@@ -2,6 +2,8 @@
 
 ## 2026-12-30
 
+- Hooks and stories: people act the way people act (they walk up and say hello), and no sticky notes anywhere, as a hook, prop or set dressing.
+- Story check: a stick-figure demo before anything is generated, cut wide first and then close on whoever speaks.
 - New rule page, the story check: how to tell that a story is too complicated or that a scene doesn't follow from the last, with limits, a knowledge log, a cold reader and an order for cutting.
 - Base rule: stories a 10-year-old gets. One place, one stretch of time, about 40 seconds, one ending. The next-morning scene is no longer asked for in every story.
 - Edit: a pause that holds a reaction stays in the cut. How to tell it from dead air, how long it runs, how to mark it in the script, and a check of the pauses an edit threw away.

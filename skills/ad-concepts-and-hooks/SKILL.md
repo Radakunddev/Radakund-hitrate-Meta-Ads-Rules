@@ -63,6 +63,8 @@ Hook picture, overlay and spoken line are simple enough that a six-year-old unde
 - **The segment's own nouns may stay.** Abstract framings ("has one name on it", "larger animals") may not.
 - **One idea per hook line.** An "and" joining two ideas is too much: "Sir, your sink is leaking, and I think I heard a cat" becomes "Sir, I think I heard a cat."
 - **A physical gag is one gesture anyone reads at once on a phone screen** (shaking a fist, forehead on the desk). Not a hand touching a small object, which reads as knocking or hitting, and which video models rarely get right.
+- **People act the way people act.** Someone who wants to talk walks up and says hello. No peeking through a shelf, no message over the store's loudspeaker. Test: would this happen on an ordinary Tuesday?
+- **No sticky notes, anywhere.** Not as a hook, a prop, set dressing or a line. The viewer has to work out what the pile means, and video models move paper badly. Use a text message, a phone call or a plain sentence.
 - **Bold, not mild.** A gentle "the family is surprised" hook is too weak. Push it ("I got home early. My husband thought I'd been fired.") while keeping it dead simple.
 - **Don't assume the viewer wants the category.** "Who gets good at AI first at a bakery?" invites "Does a bakery even need AI?" Either show why through the work, or say the doubt out loud and answer it.
 - **The first frame must make physical sense.** Viewers and commenters pick apart a picture that couldn't happen.

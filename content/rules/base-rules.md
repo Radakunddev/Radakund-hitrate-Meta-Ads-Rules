@@ -63,6 +63,8 @@ The hook is the opening picture, the text on it, the spoken line and the sound t
 
 - **Simple beats clever.** Pick an everyday situation, even a stock one, and tell it in one sentence: "[Someone] wants [an everyday thing], but [one obstacle]."
 - **One place, one unbroken stretch of time, about 40 seconds.** At most 105 spoken words and three people. The product does one thing, once.
+- **People act the way people act.** Someone who wants to talk walks up and says hello. No peeking through a shelf, no message over the store's loudspeaker. Test: would this happen on an ordinary Tuesday?
+- **No sticky notes, anywhere.** Not as a hook, a prop, set dressing or a line. The viewer has to work out what the pile means, and video models move paper badly. Use a text message, a phone call or a plain sentence.
 - **The first joke after the solution is the end.** No second day, no second message, no epilogue.
 - **Each scene follows from the last with "so" or "but".** If only "then" fits, cut the scene or give it a cause.
 - Run [the story check](story-check.md) on every skit and drama before any picture is made.

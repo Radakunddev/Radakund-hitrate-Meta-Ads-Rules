@@ -14,7 +14,7 @@ Run this on every skit and drama, on the script, before any picture is made. Sim
 - **The product does one thing, once.** It does not come back for a second message or a second day.
 - **Start from an everyday situation, even a stock one:** someone wants to go home, lost something, stands in a queue, waits for an answer. Why: the viewer already knows the scene, so nothing needs explaining.
 
-## Seven signs that it is too complicated
+## Eight signs that it is too complicated
 
 1. **It doesn't fit one sentence:** "[Someone] wants [an everyday thing], but [one obstacle]." If the sentence needs "meanwhile" or "actually", there are two stories.
 2. **The situation has to be explained** before it is funny.
@@ -23,6 +23,8 @@ Run this on every skit and drama, on the script, before any picture is made. Sim
 5. **The joke needs trade knowledge.** A trade word may stay when the joke works without it.
 6. **The offer talks over the story.** "The first look is free" in the middle of a scene stops it. Free belongs on the end card.
 7. **A line is clear only from the document.** Stage directions explain who and when; the viewer never sees them.
+
+8. **Nobody would do it that way.** Say the action with one plain verb: walks up, asks, sits down, calls. If you can't, it is too complicated.
 
 Two habits cause most of it: a product fact written as a scene, and a new line for every note with nothing taken out. A product fact goes into the brief. When a line goes in, another comes out.
 
@@ -48,6 +50,14 @@ Between every two beats write the word that joins them: **so**, **but**, or **qu
 ## The cold reader
 
 Give a new agent only what a viewer gets: the spoken lines and the visible action, with no title, no cast notes and no opinion of yours. Ask what happened in one sentence, who is who, where they got stuck and what is being sold. If their sentence isn't yours, the script isn't finished.
+
+## A stick-figure demo before anything is generated
+
+For skits and dramas, draw the script in code as a plain stick-figure video first: every line of dialogue in a readable voice, captions, simple music, all the hooks. Why: a missing name, job or reason shows up here for next to nothing, and on paper it stays hidden.
+
+- **Open each scene wide, then stay close on whoever speaks.** Stay wide on a silent beat or when the voice comes from a phone. The dialogue is what the demo tests.
+- No names or job titles above the figures: a missing introduction should look missing.
+- Show it to a cold viewer. Pay for footage only after the demo is approved.
 
 ## What to cut, in this order
 
