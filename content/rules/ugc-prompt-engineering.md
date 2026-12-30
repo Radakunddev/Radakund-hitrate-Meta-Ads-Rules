@@ -190,6 +190,7 @@ In the prompt: `Same [gender] as reference image — same face, same hair, same 
 - **Props that read as current:** a small plain unbranded wireless clip mic held up near the mouth is a talking-head trend that sells "real creator". A creator shown with the finished result (dishes on the counter, a canvas on the desk) often reads better than a creator mid-task.
 - **Looking at the lens:** for talking-head stills, write `talks straight into the camera`; otherwise GPT Image 2 often looks just past it at a phone screen. Podcast and scene characters do the opposite: they never look at the lens.
 - **Office equipment is from this year, said in words.** Write "thin flat black monitors, slim laptops, smartphones, all from the 2020s; no old bulky monitors". Why: an office scene whose prompt did not say so came back with bulky monitors about 25 years old.
+- **No loose or flying paper in the action.** Sheets that pour out of a printer, fly out of a truck or get thrown around melt, multiply and change shape in video models. Give the person one sheet and one plain move that everyone knows: taping it to a window, stapling it to a pole, holding it up.
 - **Lived-in places:** a real, used office with stacks of folders and cables, not an empty stock interior, and never sticky notes (write "no sticky notes anywhere" into office prompts); things face their owner (the family photo on a desk faces the person, not the camera). Say the size: "a SMALL office, two desks".
 
 ### Editing and Stylised Pictures
