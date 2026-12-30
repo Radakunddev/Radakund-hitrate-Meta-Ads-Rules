@@ -166,6 +166,13 @@ Watch-outs:
 - **On a fail:** move the cut into the silence or take the line from another take, and look at a flagged jump on a
   frame sheet. Where a word starts right after a cut, shorten the crossfade at that cut.
 
+### Grade-column QC
+- **When:** every card, screen or end card with two or more grades or scores under each other, before the videos render.
+- **Do:** enlarge a still of each card and draw one vertical line at the left edge of the first letter.
+- **Fail rule:** a letter that starts more than 2 px off the line at 1080 px width.
+- **On a fail:** fix the shared drawing code and redraw every card made with it, in every video. A fix in one video lets
+  the fault come back in the next batch.
+
 ### Reaction-pause QC
 - **When:** every edit with people on screen, after the word-boundary check.
 - **Do:** list every stretch without words longer than 0.35 s that the edit threw away, with the line before it. Flag

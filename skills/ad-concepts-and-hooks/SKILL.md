@@ -272,7 +272,7 @@ Every format:
 - Keep the end card voiceover tight.
 - Introduce the offer item in the body before the end card names it, or the CTA hangs without context.
 - The end card follows the brand's look: the official logo file, brand colours and fonts, the brand's own CTA button. Never redraw or generate a logo, and never deliver a text-only end card. With no brand guide, read the logo, colours and fonts off the brand's live landing page or earlier end cards.
-- Grades and scores in a column start on one left edge, with or without a plus or minus sign, on the end card and on every screen.
+- Grades and scores in a column are left-aligned, never centred: every letter starts on one left edge, with or without a plus or minus sign, a highlighted bigger one too. It holds on the end card and on every screen. Why: a centred "A−" shifts its letter away from the "B" under it, and the column looks crooked. Measure from the ink of the letter, not from its text box.
 - Use the logo that people know the product by. If the company and the product have separate logos, ask which one goes on chat avatars, tiles and the end card.
 - Word walls and before/after splits may end without one. Every other concept keeps it.
 
