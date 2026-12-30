@@ -2,6 +2,7 @@
 
 ## 2026-12-30
 
+- Edit: hook text is checked in the first body shot too, and moves off a face for its whole window. Production: what to do when a filter refuses a harmless prompt.
 - Story check: the stick-figure demo is required for every skit, and the newest demo of each hook is uploaded and linked under its concept.
 - UGC: no loose or flying paper in the action. One sheet, one plain move, such as taping it up.
 - UGC: when someone talks to the camera or teaches, the camera never moves. No handheld wobble in those prompts, a check of the background in every take, and how to lock a small drift in the edit.

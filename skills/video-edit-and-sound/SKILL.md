@@ -186,6 +186,7 @@ The platform's own text look: each phrase in sentence case, dark text on a white
 ## Hook text and on-screen text
 
 - The hook text overlay is there from frame 1, static, with no animation and no sound.
+- The hook text stays on into the first body shot, so check it over its whole window: several frames of the hook and several of that first shot. When a face is in the way, move the text sideways or to chest height for the whole window. It never jumps at the cut.
 - Its box wraps the text tightly: one box per line, as wide as that line, lines touching (the native TikTok and Instagram text style). The box is yellow (about `#FFD60A`) with black letters. Why: a white box is easy to overlook on a bright picture.
 - It stays 1 to 2 seconds into the body, over the first body shot, so it can be read to the end. If captions run at the same time, they go right under it. Keep it out of the top and bottom danger zones.
 - **One visual element in the hook**: a meme or a text overlay, never both, never two of either. A meme in the hook is big. Inside one concept, keep one recurring meme rather than a new one per hook.

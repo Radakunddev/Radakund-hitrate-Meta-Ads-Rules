@@ -358,7 +358,7 @@ Before a clip goes to the edit:
 - A replacement shot that must cut straight into old footage is made with a frame of the original take as its reference (upload the frame to the hub first). A new setting first gets a GPT Image 2 frame from the sheet or the old frame.
 - Swapping one shot in a finished video: make the new shot as a clip of about 4 s, cut it to the old cut's exact length, and keep the old sound where a narrator speaks over it. Everything else in the edit stays.
 - When the setting changes after takes were seen, keep every shot that still fits and remake only the shots that show the problem.
-- **Content filter refusal** (credits returned): soften the words, not the idea, and send it once more. A scene that read as a threat passed once its wording was made friendly.
+- **Content filter refusal** (credits returned): soften the words, not the idea, and send it once more. A scene that read as a threat passed once its wording was made friendly. A refusal can also be random: when the text is plainly harmless, reuse the wording of a sibling clip that already passed.
 - **On a budget:** when a reviewer asks for a different character, regenerate that character. Regenerate a whole piece only when its story fails.
 
 ## Handing over to the edit
