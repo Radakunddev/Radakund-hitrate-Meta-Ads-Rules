@@ -166,6 +166,15 @@ Watch-outs:
 - **On a fail:** move the cut into the silence or take the line from another take, and look at a flagged jump on a
   frame sheet. Where a word starts right after a cut, shorten the crossfade at that cut.
 
+### Reaction-pause QC
+- **When:** every edit with people on screen, after the word-boundary check.
+- **Do:** list every stretch without words longer than 0.35 s that the edit threw away, with the line before it. Flag
+  it when that line is a question, a shout or four words or fewer, and the picture shows movement beyond the camera's own or
+  cuts to a silent shot of at least half a second. Look at a strip of eight frames of each flagged one.
+- **Fail rule:** a beat marked in the script is missing, or a flagged strip shows a face that changes in answer to the line.
+- **On a fail:** put back the part in which the expression lands, 0.5 to 1 second, and check the captions and the music
+  cues after it. The numbers only find candidates; whether it is a reaction is decided by looking.
+
 ## 4. Same voice
 
 - **When:** anyone who speaks in more than one clip, and after every voice change.

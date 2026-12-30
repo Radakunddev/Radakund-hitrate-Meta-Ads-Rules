@@ -117,7 +117,7 @@ Real customer words beat the scan. Use them as a voice, never as a testimonial, 
 ## Edit defaults
 
 - **The spoken hook starts on frame 0.** No breath, pause or reaction before it.
-- Never cut inside a word. Close the silences between lines.
+- Never cut inside a word. Close the silences between lines, except the ones that hold a reaction the viewer is waiting for ([reaction pauses](/rules/edit-and-end-cards)).
 - Not one black frame at a cut.
 - **Captions on every video,** exact words, never on a face, never ahead of the voice. Check drawn and puppet heads by eye.
 - Good starting sizes at 1080×1920: hook text 54 px, boxed captions 64 px, outlined captions 74 px.

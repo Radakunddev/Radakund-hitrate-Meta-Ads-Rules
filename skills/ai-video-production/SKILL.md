@@ -159,7 +159,7 @@ A pipeline for a recurring AI presenter: one fixed presenter with the same face 
 - **Speed and pauses, every avatar clip:** 110% with the pitch kept, long pauses cut, never a cut inside a word.
   - Find the speech on the cleaned voice (10 ms RMS, threshold about 34 dB under the speech level).
   - Keep 0.06 s before the first sound and 0.14 s after the last, so the last word's decay stays.
-  - Inside a line, cut only pauses of 0.30 s or more, keeping 0.09 s after the sound and 0.07 s before the next one. Shorter pauses are breathing, not dead air.
+  - Inside a line, cut only pauses of 0.30 s or more, keeping 0.09 s after the sound and 0.07 s before the next one. Shorter pauses are breathing, not dead air. A longer one that holds a reaction stays too ([reaction pauses](https://github.com/Radakunddev/Radakund-hitrate-Meta-Ads-Rules/blob/main/content/rules/edit-and-end-cards.md)).
   - Snap every segment edge to the source frame grid (24 fps), widening, so picture and sound segments stay the same length and never drift.
   - Concat, then picture `setpts=PTS/1.1` to 30 fps and sound `atempo=1.1` (pitch kept), with 8 ms fades at every join. Output ProRes 422 HQ plus a 48 kHz WAV per clip.
   - QC: the transcript of the faster clip matches the script and the raw clip; the level at every join sits at least 20 dB under the speech level (a join inside a word shows speech-level energy); caption word times come from the faster clip, not the raw one.

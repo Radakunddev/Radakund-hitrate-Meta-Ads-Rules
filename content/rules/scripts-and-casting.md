@@ -17,7 +17,7 @@ summary: What people say, who says it, and why the viewer believes them.
 - **No characters who never come back.** Every face has a job in the story. Why: viewers wait for them to matter.
 - **Vary the objection across a batch.** Price, trust, setup effort, "my current tool does this", "who will explain it to my team". Why: the same fear in every script sounds scripted.
 - **Lock the claim lines, vary everything around them.** Offer and proof stay word for word; scene, messenger and payoff change. Why: it keeps claims safe and bodies fresh.
-- **Plan the pause after the big line.** Hold a deadpan moment after a line like "The dog has a better calendar than I do", and nowhere else. Why: the beat makes the joke, and a pause without a job loses viewers.
+- **Plan the pause after the big line.** Hold a deadpan moment after a line like "The dog has a better calendar than I do", and nowhere else. Mark it in the script as "[Beat: what we see]", so the edit keeps it. Why: the beat makes the joke, and a pause without a job loses viewers.
 - **Write product messages as two or three short texts,** one idea each. Why: one long block on a phone screen isn't read.
 - **Describe automated results truthfully.** A map or chatbot "suggested" or "recommended" a business; it didn't "choose" it. Why: it's more accurate and sounds more natural.
 - **Prefer common, easy surnames.** Why: voices and video models trip on hard ones, and every retake costs money.
