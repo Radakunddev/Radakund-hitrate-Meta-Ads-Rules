@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30
+
+- The line that names a product runs in one flow: "this new app called [product]". The older advice to pause before the name is dropped.
+
 ## 2026-12-29
 
 - Ten editing styles are gone: Window Light, Point Cloud, Nineties Game, Tiny Planet, Pencil Drawing, Wireframe, Departure Board, Eighties, Comic Page and Block World.

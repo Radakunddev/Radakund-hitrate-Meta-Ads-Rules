@@ -26,7 +26,7 @@ summary: What people say, who says it, and why the viewer believes them.
 - **Put niche detail in the picture and keep the spoken body broad.** Show the chain gauge; say "I could finally see what was wrong". Why: listeners lose the thread on technical numbers.
 - **Allow one plain product-truth line per script.** Never two feature lines in a row. Why: the second turns a person into a brochure.
 - **Say who does what.** "I pick the style of service; it sorts the bookings." Why: it keeps the person in charge and makes the product clear.
-- **Name the product flat and early in the body.** "It's called [product]." If the hook hides the name, the first body line gives it. Why: a grand reveal sounds like an ad.
+- **Name the product flat and early in the body.** "It's called [product]." In a longer line say "this new app called [product]" in one flow, with no comma or pause before the name, while looking at the person being told. If the hook hides the name, the first body line gives it. Why: a grand reveal sounds like an ad, and a pause turns the name into someone being spoken to.
 - **Include one honest correction where it is true.** "It was nearly right. I changed one thing." Why: a small flaw makes the result believable and shows control. In very short scripts, use the who-does-what line instead.
 - **Answer a hard-to-believe promise with order, not volume.** First it checks, then it confirms, then the guarantee applies. Why: a mechanism is evidence; repetition is not.
 - **Check the logic of every exchange.** Who sees whose post, who asks, what they open next. Why: small story errors survive because each line sounds fine alone.
