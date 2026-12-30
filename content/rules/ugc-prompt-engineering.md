@@ -87,7 +87,9 @@ Every live-action picture and clip looks like a phone's **main camera** unless t
 - **Lens:** `a phone's main camera, about 24 mm wide: the room and the ceiling are in the picture, straight lines stay straight, no fisheye, near things look big, everything near and far is equally sharp. No portrait mode, no background blur, no telephoto close-up.`
 - **No fisheye.** UGC is wide but straight: walls, door frames and ceiling lines stay straight, with no barrel bend, no round image and no dark lens corners. Default is the phone's main camera, about 24 mm (full-frame equivalent). A wider shot may go to 12 to 18 mm, the phone's 0.5x range, but only rectilinear and undistorted. Write "wide phone lens, straight lines stay straight, no fisheye, no dark corners". Fisheye only when the shot is meant to be a fleet or security camera.
 - **Framing:** waist-up or wider, from two or three steps away. Off-centre, horizon tilted by a few degrees, something half in the way at the edge. For a tighter shot the person filming steps closer; the lens never gets longer.
-- **Movement:** `the picture jolts and dips, drifts, briefly loses the person and corrects, takes a quick step closer`. No smooth pan, no slow motion.
+- **The camera never moves when someone talks to it**. A person who teaches, explains or talks into the lens has put the phone down: the camera stands on something for the whole clip. Never ask for "slight handheld wobble" or "handheld" there. Write: `The camera is completely still for the whole clip, as if it stood on the desk by itself: no pan, no tilt, no zoom, no drift, no shake, no wobble. The wall, the monitor, the lamp and the desk stay on exactly the same pixels from the first frame to the last. Only [name] moves.`
+- **Check it, and lock what drifts.** Look at one still thing in the background (the corner of a monitor or a door frame) in the first and the last frame of every take. A small sideways drift can be frozen in the edit: track that corner and shift each frame back, which costs a few percent of zoom. When the camera travels around the person, near and far things slide apart and no edit fixes it: generate the take again.
+- **Movement, only in a scene that somebody else films** (a skit, a struggle, a walk-around): `the picture jolts and dips, drifts, briefly loses the person and corrects, takes a quick step closer`. No smooth pan, no slow motion.
 - **Picture faults:** auto exposure pumping, slightly blown lights, motion blur on fast arms, video noise, heavy compression.
 - **Light:** the place's own ugly light (ceiling tubes, flat overcast), from the front or side.
 - **Physical conflict** (a tug of war, a chase, holding a door shut) always gets this look at full strength. The struggle is already going on in the first frame and goes on under the whole line. Whole bodies are in the picture, seen from the side, and `their eyes never go to the camera`; without that sentence one of them looks into the lens.
@@ -227,7 +229,9 @@ at the end. Nothing added to the line. Natural, slightly uneven teeth.
 Her gaze drifts to the side in the middle of the line and comes back to the lens on the
 last words. Body language natural and alive: a small shoulder drop, eyebrows moving with
 her words; after the line her hands rest on the desk, empty.
-Static locked-off shot, very slight handheld wobble. Raw mixed light as in the picture:
+The camera is completely still for the whole clip, as if it stood on the desk by itself: no pan, no tilt, no zoom, no drift, no shake, no wobble.
+The wall, the monitor, the lamp and the desk stay on exactly the same pixels from the first frame to the last. Only [name] moves.
+Raw mixed light as in the picture:
 cool window daylight on one side, warm desk lamp on the other, a little underexposed,
 phone sensor noise; no golden hour.
 Audio: [the room-sound paragraph for this room]. Absolutely no music.
@@ -435,7 +439,7 @@ Kling 3.0 is retired (see MODEL PICKS); this wording works in Happy Wan and Seed
 
 | Movement Type | Prompt Language |
 |---------------|-----------------|
-| Handheld wobble | `static locked-off shot with very slight handheld wobble` |
+| Talking to camera, teaching (always) | `The camera is completely still, as if it stood on the desk by itself: no pan, no zoom, no drift, no shake, no wobble.` |
 | Phone vlog | `handheld phone camera with slight natural movement, like a real phone video` |
 | Fixed camera | `The camera never moves.` |
 | Shaky selfie | `very shaky and unstable — real handheld selfie energy. Camera moves a lot — dips, tilts, sways side to side` |
@@ -606,8 +610,8 @@ No golden hour. Raw authentic UGC feel. NO text, NO logos.
 
 Always end video prompts with:
 ```
-[Camera: static locked-off shot with very slight handheld wobble / the camera never moves /
-handheld phone with slight natural movement]. [Lighting condition], no golden hour.
+[Camera: completely still, no drift, no wobble (always when someone talks to the camera) /
+handheld phone with slight natural movement (only when somebody else films the scene)]. [Lighting condition], no golden hour.
 Exactly [N] people. Sound: [only what the phone would hear]; absolutely no music.
 Raw unpolished UGC phone video. NO text, NO logos, NO captions.
 ```

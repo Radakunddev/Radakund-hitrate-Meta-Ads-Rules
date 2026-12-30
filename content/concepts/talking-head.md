@@ -22,7 +22,7 @@ when: One clear problem and one change. Good as the plain, safe version in any s
 - One idea per line.
 - The product appears as something they use, not as a pitch.
 - No greeting, no pitch voice.
-- The phone stands on something. An outstretched selfie arm reads as generated.
+- The phone stands on something and never moves: no drift, no zoom, no handheld wobble. An outstretched selfie arm reads as generated.
 - Two short cuts a take: change the framing with each idea.
 
 ## Example
