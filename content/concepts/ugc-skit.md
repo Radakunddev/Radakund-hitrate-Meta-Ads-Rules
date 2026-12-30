@@ -14,11 +14,12 @@ seen: Our strongest format with home service owners: top watch time and conversi
 
 ## Structure
 
-Visible conflict, the scene plays out, a trusted insider asks a question, the insight, the product, a physical decision, the same place later.
+Visible conflict, the scene plays out, a trusted insider asks a question, the insight, the product, a physical decision or one last joke. It ends there.
 
 ## Rules
 
 - No brand early.
+- One place, one stretch of time, about 40 seconds. Run the story check (`content/rules/story-check.md`) before any picture.
 - Numbers come out in dialogue.
 - Hook and body share the place and people.
 - People you see speak their own lines. There is no narrator.

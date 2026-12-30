@@ -59,6 +59,14 @@ The hook is the opening picture, the text on it, the spoken line and the sound t
 - No tidy moral at the end. No joke that adds nothing or embarrasses anyone.
 - Never use an em dash in a line someone reads or hears.
 
+## Stories a 10-year-old gets
+
+- **Simple beats clever.** Pick an everyday situation, even a stock one, and tell it in one sentence: "[Someone] wants [an everyday thing], but [one obstacle]."
+- **One place, one unbroken stretch of time, about 40 seconds.** At most 105 spoken words and three people. The product does one thing, once.
+- **The first joke after the solution is the end.** No second day, no second message, no epilogue.
+- **Each scene follows from the last with "so" or "but".** If only "then" fits, cut the scene or give it a cause.
+- Run [the story check](story-check.md) on every skit and drama before any picture is made.
+
 ## Two openings that keep working
 
 - **"This is you."** "I'm a bakery owner. Here's my day." First who they are, then their real problems, and only then the product. The person on screen looks like a typical member of the segment.
@@ -119,6 +127,7 @@ Real customer words beat the scan. Use them as a voice, never as a testimonial, 
 
 ## Before you hand it over
 
+- Does the story pass the story check, and can a cold reader retell it in one sentence?
 - Four different ways in? Does each fit the body, and does the body answer it?
 - Is every text on a hook six words or fewer, and different from the voice?
 - Would a person say every line?

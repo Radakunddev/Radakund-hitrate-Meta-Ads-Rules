@@ -2,6 +2,9 @@
 
 ## 2026-12-30
 
+- New rule page, the story check: how to tell that a story is too complicated or that a scene doesn't follow from the last, with limits, a knowledge log, a cold reader and an order for cutting.
+- Base rule: stories a 10-year-old gets. One place, one stretch of time, about 40 seconds, one ending. The next-morning scene is no longer asked for in every story.
+- Edit: cut words are found by aligning the script to the sound letter by letter, not from a transcript.
 - The line that names a product runs in one flow: "this new app called [product]". The older advice to pause before the name is dropped.
 
 ## 2026-12-29
