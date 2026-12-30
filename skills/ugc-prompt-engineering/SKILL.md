@@ -546,6 +546,9 @@ The vehicle's always-on, driver-facing dash camera, plain overcast morning dayli
 ### Day in My Life / Walk-Around (Happy Wan, sheets only)
 Handheld phone vlog movement, no element frame, the same place description in every clip, the character's full outfit repeated each time. Silent shots say the mouth stays closed; a narrator or the person's own spoken takes carry the words.
 
+### Talking at a Party (Happy Wan)
+The speaker leans in close to the lens to be heard over the room, the way people do when they film at a party, then leans back. Behind them people chat, laugh and sip in small groups; they don't jump or dance in step, which reads as fake. The ceiling light is off: string lights, lamps and a coloured light do the work. Write the lean, the room and the light separately, or the model turns it into a crowd scene.
+
 ### Hidden Camera / Secretly Recorded
 ```
 Phone secretly propped in a corner or doorway — full body visible, slightly obscured angle,

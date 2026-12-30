@@ -164,6 +164,9 @@ Other on-screen text (body text, labels, cards, slides, carousel headers) is a w
 - **The big step gets one light line, not drama.** If the product needs a hard step from the viewer (handing over data, switching systems), give it a line and make it small ("Just, [both hands up, no big deal], to test it."). If the same gesture is in several concepts, check it looks human in the first cuts.
 - **Proof over a weak feature.** If the feature alone isn't strong enough, show the old, bad version next to the product's good one so the viewer trusts it.
 - **Introduce a new character, product or AI before it speaks.** Someone on screen says who or what it is. An unintroduced line loses the viewer. The same goes for a person a joke is about and for a group in a room: the body makes clear who they are, not only one of the hooks.
+- **Signpost the product before its name.** A turn word shows the viewer the story moves: "I asked it. It told me to look myself. But I got this new app called [product]." Without the "but", the name lands as a surprise.
+- **An answer says what happened, not only when.** "Done. Monday" makes the viewer stop and work it out. "Already done. It caught it on Monday" doesn't.
+- **End on the strongest line.** Once the best line is out, go to the end card. An exchange after it, even a nice one, weakens it.
 - **Characters don't pitch.** A testimonial speaker says "this other tool we're using". The brand name sits on the product's own UI and the end card. The hook doesn't name it either ("this site").
 - **The pitch comes from someone inside the story,** never an announcer over it.
 - **Believable numbers and knowledge.** Age fits tenure (32 with 7 years, not 11). Characters don't know everything. Use the trade's real inputs. An authentic side character helps (a cleaner speaking her own language).
@@ -269,6 +272,8 @@ Every format:
 - Keep the end card voiceover tight.
 - Introduce the offer item in the body before the end card names it, or the CTA hangs without context.
 - The end card follows the brand's look: the official logo file, brand colours and fonts, the brand's own CTA button. Never redraw or generate a logo, and never deliver a text-only end card. With no brand guide, read the logo, colours and fonts off the brand's live landing page or earlier end cards.
+- Grades and scores in a column start on one left edge, with or without a plus or minus sign, on the end card and on every screen.
+- Use the logo that people know the product by. If the company and the product have separate logos, ask which one goes on chat avatars, tiles and the end card.
 - Word walls and before/after splits may end without one. Every other concept keeps it.
 
 ## Writing a concept down
