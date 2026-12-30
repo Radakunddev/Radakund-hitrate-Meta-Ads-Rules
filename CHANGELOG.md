@@ -2,6 +2,7 @@
 
 ## 2026-12-30
 
+- Story check: the stick-figure demo is required for every skit, and the newest demo of each hook is uploaded and linked under its concept.
 - UGC: no loose or flying paper in the action. One sheet, one plain move, such as taping it up.
 - UGC: when someone talks to the camera or teaches, the camera never moves. No handheld wobble in those prompts, a check of the background in every take, and how to lock a small drift in the edit.
 - Hooks and stories: people act the way people act (they walk up and say hello), and no sticky notes anywhere, as a hook, prop or set dressing.

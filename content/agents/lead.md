@@ -15,7 +15,7 @@ START
 
 PITCH, THEN WRITE
 5. Pitch one-line ideas, about twice as many as we need. Each names its concept type from content/concepts/ and one audience segment. Read the top of the type's file first: fits, skip, age and when say whom and what it suits, and ai says how much AI the viewer notices (animated, real or low). Ask me how this audience feels about AI-made content. Business owners usually enjoy every kind; people on creator and community apps often reject it, so give them low types or real footage. If a type is on the skip side, leave it out or tell me why you would still try it. Stop and let me pick.
-6. Write all the ones I picked: one body, the hooks and the end card each. Correct them until I have approved every one. Production starts only then. That is why it is fast: nobody stops in the middle to rewrite a script.
+6. Write all the ones I picked: one body, the hooks and the end card each. Correct them until I have approved every one. For every skit, also make a stick-figure demo of each hook (content/rules/story-check.md) and put the link to the newest one under its concept. Never skip this step. Production starts only then. That is why it is fast: nobody stops in the middle to rewrite a script.
 
 SET UP THE FOLDERS
 7. Make one project folder, outside the playbook:

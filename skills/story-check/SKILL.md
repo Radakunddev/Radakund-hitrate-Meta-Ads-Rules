@@ -58,6 +58,8 @@ For skits and dramas, draw the script in code as a plain stick-figure video firs
 - **Open each scene wide, then stay close on whoever speaks.** Stay wide on a silent beat or when the voice comes from a phone. The dialogue is what the demo tests.
 - No names or job titles above the figures: a missing introduction should look missing.
 - Show it to a cold viewer. Pay for footage only after the demo is approved.
+- **Never skip it, and always link it.** Upload the newest demo of every hook to the team's shared library and put its link under the concept in the script document. When a demo changes, upload it again and swap the link, so the document never points to an old one. The lines in the script match the approved demo word for word.
+- A small spend on good demo voices is worth it: a line fixed in the demo is footage that doesn't have to be made twice.
 
 ## What to cut, in this order
 

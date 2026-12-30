@@ -67,7 +67,7 @@ The hook is the opening picture, the text on it, the spoken line and the sound t
 - **No sticky notes, anywhere.** Not as a hook, a prop, set dressing or a line. The viewer has to work out what the pile means, and video models move paper badly. Use a text message, a phone call or a plain sentence.
 - **The first joke after the solution is the end.** No second day, no second message, no epilogue.
 - **Each scene follows from the last with "so" or "but".** If only "then" fits, cut the scene or give it a cause.
-- Run [the story check](story-check.md) on every skit and drama before any picture is made.
+- Run [the story check](story-check.md) on every skit and drama before any picture is made. Every skit gets a stick-figure demo, and the newest demo of each hook is linked under its concept in the script document. This step is never skipped.
 
 ## Two openings that keep working
 
